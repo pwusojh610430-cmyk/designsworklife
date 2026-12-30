@@ -206,21 +206,7 @@ function loadArticleDraft(storageKey: string, article: NewsArticle): NewsArticle
     const saved = JSON.parse(localStorage.getItem(storageKey) || '') as NewsArticle
     if (!Array.isArray(saved.body)) return structuredClone(article)
 
-    // Content releases may add substantive sections after a local editor draft was
-    // created. Keep user-controlled presentation fields, but migrate editorial copy
-    // whenever the published article has a newer, longer body.
-    if (saved.contentRevision !== article.contentRevision || saved.body.length < article.body.length) {
-      return {
-        ...article,
-        ...saved,
-        body: structuredClone(article.body),
-        read: article.read,
-        keyFindings: structuredClone(article.keyFindings),
-        ourTake: article.ourTake,
-        contentRevision: article.contentRevision,
-      }
-    }
-
+    if (saved.slug !== article.slug || saved.contentRevision !== article.contentRevision) return structuredClone(article)
     return saved
   } catch {
     return structuredClone(article)
@@ -230,16 +216,17 @@ function loadArticleDraft(storageKey: string, article: NewsArticle): NewsArticle
 export function NewsArticlePage() {
   const { slug = '' } = useParams()
   const article = newsArticles.find((n) => n.slug === slug) ?? newsArticles[0]
-  const storageKey = `designsworklife-article-draft-v3-${article.slug}`
+  return <ArticleDetail key={article.slug} article={article} />
+}
+
+function ArticleDetail({ article }: { article: NewsArticle }) {
+  const storageKey = `designsworklife-article-draft-v${article.contentRevision}-${article.slug}`
   const [editorOpen, setEditorOpen] = useState(() => new URLSearchParams(window.location.search).get('article-editor') === '1')
   const [interactionStatus, setInteractionStatus] = useState('')
   const [reaction, setReaction] = useState('')
-  const [draft, setDraft] = useState<NewsArticle>(() => loadArticleDraft(storageKey, article))
+  const [localDraft, setDraft] = useState<NewsArticle>(() => loadArticleDraft(storageKey, article))
 
-  useEffect(() => {
-    // oxlint-disable-next-line react/set-state-in-effect -- route changes must load the matching saved draft
-    setDraft(loadArticleDraft(storageKey, article))
-  }, [article, storageKey])
+  const draft = editorOpen ? localDraft : article
 
   useEffect(() => {
     const toggle = (event: globalThis.KeyboardEvent) => {
@@ -252,7 +239,11 @@ export function NewsArticlePage() {
     return () => window.removeEventListener('keydown', toggle)
   }, [])
 
-  useEffect(() => { localStorage.setItem(storageKey, JSON.stringify(draft)) }, [draft, storageKey])
+  useEffect(() => {
+    if (!editorOpen) return
+    try { localStorage.setItem(storageKey, JSON.stringify(localDraft)) }
+    catch { setInteractionStatus('Draft could not be saved. Export a copy before leaving.') }
+  }, [editorOpen, localDraft, storageKey])
 
   const updateBlock = (index: number, block: ArticleBlock) => setDraft((current) => ({ ...current, body: current.body.map((item, i) => i === index ? block : item) }))
   const exportDraft = () => {
@@ -299,6 +290,7 @@ export function NewsArticlePage() {
     setInteractionStatus('Thanks — your feedback selection has been noted.')
   }
 
+  const hasFindings = article.keyFindings.length > 0
   const sections = draft.body.filter((b) => b.type === 'h2') as { type: 'h2'; text: string }[]
   const others = newsArticles.filter((n) => n.slug !== article.slug)
   const related = others
@@ -368,35 +360,40 @@ export function NewsArticlePage() {
             {sections.length > 1 && (
               <nav className="article-toc" aria-label="In this article">
                 <p className="article-toc-title">In this article</p>
-                <ol>
+                <ol onClick={event => {
+                  const link = (event.target as HTMLElement).closest('a')
+                  if (!link) return
+                  event.preventDefault()
+                  document.getElementById(link.hash.slice(1))?.scrollIntoView()
+                }}>
                   {sections.map((s) => (
                     <li key={s.text}>
                       <a href={`#${slugifyHeading(s.text)}`}>{s.text}</a>
                     </li>
                   ))}
-                  <li>
+                  {hasFindings && <li>
                     <a href="#key-findings">Key Findings</a>
-                  </li>
-                  <li>
+                  </li>}
+                  {article.ourTake && <li>
                     <a href="#our-take">Our Take</a>
-                  </li>
+                  </li>}
                 </ol>
               </nav>
             )}
 
             <ArticleBody blocks={draft.body} editing={editorOpen} onChange={updateBlock} />
 
-            <div className="article-callout" id="key-findings">
+            {hasFindings && <div className="article-callout" id="key-findings">
               <h2>Key Findings</h2>
               <ul>
                 {article.keyFindings.map((f) => (
                   <li key={f}>{f}</li>
                 ))}
               </ul>
-            </div>
+            </div>}
 
-            <h2 id="our-take">Our Take</h2>
-            <p>{article.ourTake}</p>
+            {article.ourTake && <><h2 id="our-take">Our Take</h2>
+            <p>{article.ourTake}</p></>}
 
             <div className="article-cta">
               <div>

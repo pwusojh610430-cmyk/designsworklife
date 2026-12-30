@@ -34,93 +34,7 @@ export type NewsArticle = {
   contentRevision?: number
 }
 
-type EditorialLens = {
-  context: string
-  value: string
-  execution: string[]
-  measurement: string
-  risk: string
-}
 
-const editorialLenses: Record<string, EditorialLens> = {
-  brand: {
-    context: 'Launch week is the easy part. The harder job is making sure someone can still recognize the idea months later—on a crowded shelf, in a short video, or without the campaign headline sitting beside it. That is where packaging, service and media either start reinforcing one another or drift into separate stories.',
-    value: 'Familiarity helps, but familiarity without a reason to care is just wallpaper. A useful brand asset does two jobs at once: it identifies who is speaking and reminds the buyer why this option is different. Newness can sit on top of that system; it should not wipe the system clean every season.',
-    execution: ['Identify the one brand asset that must remain recognizable in every format.', 'Separate short-lived campaign novelty from the identity elements that should compound over time.', 'Give packaging, retail, social, and partnerships distinct roles inside one connected story.', 'Check whether the idea is understandable without relying on celebrity reach or paid-media repetition.'],
-    measurement: 'Reach tells the team how far the work travelled. It does not say what stuck. Recall, branded search, consideration and the words customers use when they describe the product are more revealing. If people remember the guest star but not the brand, the campaign bought attention for somebody else.',
-    risk: 'Cultural relevance can become a side project with a logo attached. Collaborations are especially prone to this: plenty of conversation, very little that survives at the buying moment. The product needs a real part in the story, not a cameo at the end.',
-  },
-  marketing: {
-    context: 'People rarely move through a campaign in the order shown on a media plan. They may see a clip, forget it, search the brand two days later and buy somewhere the original campaign cannot track. Arguing over which channel “won” misses the more practical question: did each contact help the next one happen?',
-    value: 'Attention is only the opening. The work still has to feel relevant, offer proof and make the next step obvious. When one of those pieces is missing, media has to keep paying to recover the interest the idea already earned once.',
-    execution: ['Define the audience behavior the campaign is trying to start, change, or reinforce.', 'Assign every channel one primary job instead of publishing the same asset everywhere.', 'Build proof and product demonstration into the idea rather than adding them after launch.', 'Plan follow-up experiences for people who show interest but are not ready to convert immediately.'],
-    measurement: 'Impressions and likes are useful delivery checks, not a verdict. Qualified visits, participation, assisted conversion, incremental demand and repeat behaviour get closer to the business question. The numbers do not need to be forced into one dashboard score; they do need to tell a coherent story.',
-    risk: 'Channel teams can each hit their targets while the customer journey still falls apart. A good video may lead to a bad page. Cheap retargeting may harvest demand the campaign never created. Someone has to look across the handoffs rather than celebrate each report separately.',
-  },
-  design: {
-    context: 'A polished screen can still leave people unsure what to do. Design has to survive the ordinary moments: a small phone, rushed copy, a missing image, a new team member building the next version. The launch mock-up is only the most controlled version of the problem.',
-    value: 'The value is often mundane and measurable. People find the important thing faster. They make fewer mistakes. Teams stop rebuilding the same pattern from scratch. A clear system leaves room for variation because the basic decisions have already been made.',
-    execution: ['Write the hierarchy and user decision before polishing the visual treatment.', 'Test the concept in its smallest, busiest, and least-controlled real-world formats.', 'Document reusable rules for type, spacing, motion, imagery, and interaction.', 'Include accessibility, content behavior, and error states in the definition of finished work.'],
-    measurement: 'Ask whether people understood the hierarchy, completed the task and felt sure about the result. Error rates, accessibility findings and component reuse expose problems that preference surveys miss. “Users liked it” is encouraging; it is not the same as “users could use it.”',
-    risk: 'Some systems only look coherent while the original agency is watching. If the work needs perfect photography, generous space and expert supervision, it will unravel in daily production. The less glamorous templates are often the better stress test.',
-  },
-  technology: {
-    context: 'Product demos begin with capability because capability photographs well. Daily use is less dramatic. A tool has to fit the existing workflow, save enough time to justify the switch and make its mistakes recoverable. A longer feature list does not settle any of those questions.',
-    value: 'Technical power becomes useful only when the outcome is dependable. Clear defaults and understandable controls matter more than another button. So does knowing where automation stops and a person is expected to decide.',
-    execution: ['Describe the user decision improved by the technology, not only the underlying feature.', 'Make permissions, provenance, reversibility, and failure states visible.', 'Integrate with the existing workflow before asking users to adopt a new one.', 'Use progressive disclosure so advanced capability does not overwhelm routine tasks.'],
-    measurement: 'Trial numbers can make a launch look healthy while retained use tells a different story. Completion, correction rate, support demand and time saved show whether the feature became part of the job. Curiosity is not adoption.',
-    risk: 'The demo may hide unclear inputs, brittle integrations or hours of review pushed onto the customer. Automation is not efficient if the saved work returns as supervision and cleanup. The full cost appears after the launch team leaves.',
-  },
-  agency: {
-    context: 'Clients can find a list of capabilities in minutes. The scarce part is diagnosis: deciding what problem is worth solving, which people need to solve it and what can actually ship inside the budget. That work is less visible than a case-study reel, but it is usually where the fee earns its keep.',
-    value: 'Talent matters. A repeatable way of using that talent matters more. Good agencies shorten arguments, surface difficult decisions early and prevent expensive revisions later. Process should make judgment easier to access, not wrap it in meetings.',
-    execution: ['Define the client decision the engagement must improve before listing deliverables.', 'Make senior ownership, specialist roles, and escalation paths explicit.', 'Connect creative recommendations to implementation requirements and commercial constraints.', 'Transfer enough knowledge that the client can sustain the work after launch.'],
-    measurement: 'Revision cycles, speed to alignment, adoption by the client team and implementation quality say more than the number of files delivered. The commercial measures should come from the brief. Utilisation belongs in the agency’s operating report, not the client’s definition of success.',
-    risk: 'Integrated positioning means little if delivery is a chain of awkward handoffs. Unclear ownership and senior people vanishing after the pitch can undo a strong idea quickly. Clients experience the operating model whether or not it appears in the case study.',
-  },
-}
-
-function lensFor(article: NewsArticle): EditorialLens {
-  const tags = [article.category, ...article.topics].join(' ').toLowerCase()
-  if (/agency|agencies|interview|podcast/.test(tags)) return editorialLenses.agency
-  if (/tech|technology|ai|software|app|ecommerce/.test(tags)) return editorialLenses.technology
-  if (/design|creative/.test(tags)) return editorialLenses.design
-  if (/marketing|advertising/.test(tags)) return editorialLenses.marketing
-  return editorialLenses.brand
-}
-
-function deepenArticle(article: NewsArticle): NewsArticle {
-  const lens = lensFor(article)
-  const headingSets = [
-    ['The Part That Is Easy to Miss', 'What Has to Work in Practice', 'What We Would Watch Next'],
-    ['Why This Is More Than a Launch Story', 'The Questions Behind the Execution', 'The Test Comes After Attention'],
-    ['Look Past the Headline', 'What the Team Still Has to Get Right', 'Where the Idea Meets Reality'],
-    ['The Decision Underneath the Creative', 'Before Other Teams Copy the Tactic', 'The Result That Actually Matters'],
-    ['What Changes Once the Campaign Is Live', 'A Short Checklist for the Team', 'The Weak Point in the Plan'],
-  ]
-  const hash = [...article.slug].reduce((total, character) => total + character.charCodeAt(0), 0)
-  const headings = headingSets[hash % headingSets.length]
-  const listOffset = hash % lens.execution.length
-  const execution = [...lens.execution.slice(listOffset), ...lens.execution.slice(0, listOffset)].slice(0, 3)
-
-  return {
-    ...article,
-    read: `${Math.max(7, Number.parseInt(article.read, 10) || 7)} min read`,
-    contentRevision: 3,
-    body: [
-      ...article.body,
-      { type: 'h2', text: headings[0] },
-      { type: 'p', text: lens.context },
-      { type: 'p', text: lens.value },
-      { type: 'h2', text: headings[1] },
-      { type: 'ul', items: execution },
-      { type: 'h2', text: headings[2] },
-      { type: 'p', text: `${lens.risk} ${lens.measurement}` },
-    ],
-  }
-}
-
-/** All images: Pixabay CDN, free under Pixabay Content License */
 const baseNewsArticles: NewsArticle[] = [
   ...currentNewsArticles,
   {
@@ -671,7 +585,13 @@ const baseNewsArticles: NewsArticle[] = [
   ...expandedNewsArticles,
 ]
 
-export const newsArticles: NewsArticle[] = baseNewsArticles.map(deepenArticle)
+export const newsArticles: NewsArticle[] = baseNewsArticles.map(article => {
+  const words = article.body.flatMap(block => {
+    if (block.type === 'image') return []
+    return block.type === 'ul' ? block.items : [block.text]
+  }).join(' ').match(/\S+/g)?.length ?? 0
+  return { ...article, contentRevision: 4, read: `${Math.max(1, Math.ceil(words / 220))} min read` }
+})
 
 export const partnerArticles = [
   {
