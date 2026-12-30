@@ -52,7 +52,7 @@ export const currentNewsArticles: NewsArticle[] = [
     category: 'Creative',
     topics: ['creative', 'tech', 'advertising', 'ai'],
     hero: '/designsworklife/images/pixabay/computer-768696_1280.jpg',
-    heroAlt: 'Compact computer workstation with displays and creative software',
+    heroAlt: 'Laptop and phone beside a coffee pot',
     opening: 'Apple introduced the Mac mini M6 with “The Mighty Mac Mini,” a claymation film that gives the small desktop an exaggerated bodybuilder physique. The visual joke is immediate: a compact box can carry far more power than its footprint suggests.',
     context: 'TBWA\\Media Arts Lab developed the campaign with Blinkink and Stoopid Buddy Stoodios. Director Nicos Livesey and the production team translated performance claims into handmade scenes, including a muscular figure, racing imagery, a mechanical brain, and a rocket-like burst of speed.',
     analysis: 'The craft choice is the strategy, not decoration. By emphasizing physical materials and visible imperfection, Apple gives viewers a sensory counterpoint to abstract AI benchmarks. The campaign also protects the product from the interchangeable glowing-interface language that now dominates technology advertising.',

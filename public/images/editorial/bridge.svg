@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img">
+<title>Building a bridge from toy bricks</title>
+<rect width="960" height="540" fill="#e8efff"/>
+<path d="M400 0h160l110 540H290Z" fill="#62bbff"/>
+<g stroke="#152b64" stroke-width="5" stroke-linejoin="round">
+<rect x="210" y="268" width="120" height="54" fill="#ffca42"/><rect x="210" y="322" width="120" height="54" fill="#ff715b"/><rect x="210" y="376" width="120" height="54" fill="#526df2"/><rect x="630" y="268" width="120" height="54" fill="#ffca42"/><rect x="630" y="322" width="120" height="54" fill="#ff715b"/><rect x="630" y="376" width="120" height="54" fill="#526df2"/>
+<rect x="150" y="212" width="660" height="56" rx="6" fill="#ffca42"/>
+<rect x="166" y="198" width="29" height="14" fill="#ffca42"/><rect x="226" y="198" width="29" height="14" fill="#ffca42"/><rect x="286" y="198" width="29" height="14" fill="#ffca42"/><rect x="346" y="198" width="29" height="14" fill="#ffca42"/><rect x="406" y="198" width="29" height="14" fill="#ffca42"/><rect x="466" y="198" width="29" height="14" fill="#ffca42"/><rect x="526" y="198" width="29" height="14" fill="#ffca42"/><rect x="586" y="198" width="29" height="14" fill="#ffca42"/><rect x="646" y="198" width="29" height="14" fill="#ffca42"/><rect x="706" y="198" width="29" height="14" fill="#ffca42"/><rect x="766" y="198" width="29" height="14" fill="#ffca42"/>
+<path fill="#ff6156" d="M383 168v-32h43l24-40h71l27 40h36v32Z"/>
+<path fill="white" d="M448 136l15-26h49l16 26Z"/>
+<circle cx="428" cy="174" r="21" fill="#152b64"/><circle cx="544" cy="174" r="21" fill="#152b64"/></g>
+</svg>

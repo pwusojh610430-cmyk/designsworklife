@@ -1,28 +1,37 @@
 import fs from 'node:fs'
+import { createHash } from 'node:crypto'
+import { createServer } from 'vite'
 
-const files = [
-  'src/content/articles.ts',
-  'src/content/extraArticles.ts',
-  'src/content/moreArticles.ts',
-]
-
-for (const file of files) {
-  const text = fs.readFileSync(file, 'utf8')
-  // split on slug boundaries
-  const chunks = text.split(/\n  \{\n    slug: /).slice(1)
-  console.log('\n=============== ' + file + ' ===============')
-  for (const chunk of chunks) {
-    const slug = chunk.match(/^'([^']+)'/)?.[1] ?? '?'
-    const title = chunk.match(/title: (?:'([^']*)'|"([^"]*)")/)
-    const heroAlt = chunk.match(/heroAlt: (?:'([^']*)'|"([^"]*)")/)
-    const hero = chunk.match(/hero: '([^']+)'/)
-    console.log('\n--- ' + slug)
-    console.log('  TITLE : ' + (title?.[1] ?? title?.[2] ?? '?'))
-    console.log('  HERO  : ' + (heroAlt?.[1] ?? heroAlt?.[2] ?? '?'))
-    console.log('        > ' + (hero?.[1] ?? '?'))
-    for (const m of chunk.matchAll(/type: 'image',\s*\n\s*src: '([^']+)',\s*\n\s*alt: (?:'([^']*)'|"([^"]*)")/g)) {
-      console.log('  IMG   : ' + (m[2] ?? m[3]))
-      console.log('        > ' + m[1])
+const vite = await createServer({
+  configFile: false,
+  server: { middlewareMode: true, hmr: false, watch: null },
+  optimizeDeps: { noDiscovery: true },
+})
+try {
+  const { newsArticles } = await vite.ssrLoadModule('/src/content/articles.ts')
+  const seen = new Map()
+  const errors = []
+  for (const article of newsArticles) {
+    const images = [
+      { src: article.hero, alt: article.heroAlt },
+      ...article.body.filter(block => block.type === 'image'),
+    ]
+    for (const { src, alt } of images) {
+      if (!alt?.trim()) errors.push(article.slug + ' missing alt')
+      const file = src.replace(/^\/designsworklife\//, 'public/')
+      if (!file.startsWith('public/images/') || !fs.existsSync(file)) {
+        errors.push(article.slug + ' missing or external: ' + src)
+        continue
+      }
+      const bytes = fs.readFileSync(file)
+      if (!bytes.length) errors.push(file + ' empty')
+      const hash = createHash('sha256').update(bytes).digest('hex')
+      if (seen.has(hash)) errors.push(article.slug + ' duplicates ' + seen.get(hash))
+      seen.set(hash, article.slug)
     }
   }
+  console.log(newsArticles.length, 'articles,', seen.size, 'distinct local images')
+  if (errors.length) throw new Error(errors.join('\n'))
+} finally {
+  await vite.close()
 }

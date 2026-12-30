@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img">
+<title>How to match a refill to its dispenser</title>
+<rect width="960" height="540" fill="#e8efff"/>
+<circle cx="480" cy="270" r="238" fill="#c4ddff"/>
+<g stroke="#132d62" stroke-width="7" stroke-linejoin="round"><path d="M312 181v-70h-42v-30h161v30h-82v70" fill="#fff"/>
+<rect x="231" y="157" width="201" height="304" rx="50" fill="#307be8"/>
+<path d="M503 170h121l42-42 44 44-33 38 32 251H488Z" fill="#ffdb74"/>
+<path d="m655 129 29-29 48 48-28 29Z" fill="#fff"/></g>
+<circle cx="331" cy="310" r="70" fill="white"/><path d="M331 262q-75 88 0 96 75-8 0-96" fill="#1465c5"/><circle cx="596" cy="310" r="70" fill="white"/><path d="M596 262q-75 88 0 96 75-8 0-96" fill="#1465c5"/>
+</svg>

@@ -7,6 +7,8 @@ type Seed = {
   category: string
   topics: string[]
   image: string
+  alt: string
+  credit?: string
   opening: string
   heading: string
   example: string
@@ -16,7 +18,8 @@ type Seed = {
 const seeds: Seed[] = [
   {
     slug: 'lego-retail-play-labs',
-    category: 'Brands', topics: ['branding', 'marketing', 'business', 'design'], image: '/designsworklife/images/pixabay/bright-1851267_1280.jpg',
+    category: 'Brands', topics: ['branding', 'marketing', 'business', 'design'], image: '/designsworklife/images/editorial/bridge.svg',
+    alt: 'Toy car crossing a bridge built from colorful bricks', credit: 'DesignsWorkLife',
     title: "What a LEGO Store Can Learn From a Broken Bridge",
     excerpt: "Count how often someone starts a second build without help. Then try moving the spare parts closer and watch what happens.",
     opening: "A child spans a gap between two piles of bricks, rolls a car across and watches the middle give way. A minute later the same child is back with a longer plate. In a shop full of finished LEGO models, that second attempt is worth watching.",
@@ -26,7 +29,8 @@ const seeds: Seed[] = [
   },
   {
     slug: 'adobe-ai-creative-approval',
-    category: 'AI', topics: ['tech', 'creative', 'design', 'business'], image: '/designsworklife/images/pixabay/keyboard-5017973_1280.jpg',
+    category: 'AI', topics: ['tech', 'creative', 'design', 'business'], image: '/designsworklife/images/editorial/photo-1558655146-9f40138edfeb.jpg',
+    alt: 'Hands at a laptop keyboard', credit: 'Unsplash',
     title: "Where an AI Edit Can Slip Past an Adobe Review",
     excerpt: "A useful review note names the alteration and its boundary. “Extended sky above roofline” gives the next editor a place to look.",
     opening: "Imagine a photographer hands over a picture of a hotel terrace. A designer extends the sky to fit a vertical ad. In the new strip of background a sliver of ocean appears. The hotel is inland.",
@@ -37,6 +41,7 @@ const seeds: Seed[] = [
   {
     slug: 'nike-membership-local-runs',
     category: 'Marketing', topics: ['marketing', 'branding', 'creative', 'business'], image: '/designsworklife/images/pixabay/feet-1838767_1280.jpg',
+    alt: 'Woodland trail in autumn',
     title: "The Hardest Nike Run Club Visit Is the Second One",
     excerpt: "Look separately at first-timers who come back on a night without a product preview. Their return says something about the club itself.",
     opening: "For someone turning up alone, a listing that says “easy 5K” leaves a fairly personal question unanswered. What happens if everyone else disappears round the first bend?",
@@ -46,7 +51,8 @@ const seeds: Seed[] = [
   },
   {
     slug: 'etsy-seller-story-pages',
-    category: 'Ecommerce', topics: ['ecommerce', 'design', 'branding', 'marketing'], image: '/designsworklife/images/pixabay/manufacture-791202_1280.jpg',
+    category: 'Ecommerce', topics: ['ecommerce', 'design', 'branding', 'marketing'], image: '/designsworklife/images/pixabay/cup-829527_1280.jpg',
+    alt: 'Ceramic cup of herbal tea',
     title: "The Etsy Seller Story That Belongs Beside the Buy Button",
     excerpt: "Read the last ten questions buyers sent before ordering. The one that keeps coming back deserves a photograph of its own.",
     opening: "A buyer choosing a pair of handmade mugs might welcome a small difference in the glaze. A buyer ordering eight for a wedding might desperately want them to match. Both are looking at the same photograph.",
@@ -56,7 +62,8 @@ const seeds: Seed[] = [
   },
   {
     slug: 'spotify-podcast-discovery-cards',
-    category: 'Tech', topics: ['tech', 'design', 'podcast', 'creative'], image: '/designsworklife/images/pixabay/audio-1867121_1280.jpg',
+    category: 'Tech', topics: ['tech', 'design', 'podcast', 'creative'], image: '/designsworklife/images/editorial/photo-1531297484001-80022131f5a1.jpg',
+    alt: 'Illuminated screens on a dark background', credit: 'Unsplash',
     title: "A Spotify Podcast Cover Has Two Jobs at Thumbnail Size",
     excerpt: "Listen to the opening minute with the thumbnail still visible. If the key takes twenty minutes to turn up, the episode may have a better hook.",
     opening: "A regular listener scrolling past a familiar yellow square knows the show in an instant. Someone who has never heard it needs a reason to stop. Giving both readers the same tiny reproduction of a studio portrait wastes an opportunity.",
@@ -66,7 +73,8 @@ const seeds: Seed[] = [
   },
   {
     slug: 'unilever-refill-label-system',
-    category: 'Design', topics: ['design', 'branding', 'ecommerce', 'business'], image: '/designsworklife/images/pixabay/household-2605106_1280.jpg',
+    category: 'Design', topics: ['design', 'branding', 'ecommerce', 'business'], image: '/designsworklife/images/editorial/refill.svg',
+    alt: 'Pump bottle and refill pouch with matching labels', credit: 'DesignsWorkLife',
     title: "How to Tell a Refill From a Ready-to-Use Bottle",
     excerpt: "Ask shoppers to pair the packs unaided. Record which two they confuse before spending another round on the front illustration.",
     opening: "Line up a concentrate, an empty dispenser and a pouch of ready-mixed cleaner. Give them the same fragrance, color and oversized brand name. A shopper can pick the right scent and still take the wrong product home.",
@@ -77,6 +85,7 @@ const seeds: Seed[] = [
   {
     slug: 'independent-agencies-shared-production',
     category: 'Agencies', topics: ['agencies', 'business', 'creative', 'marketing'], image: '/designsworklife/images/pixabay/people-2557396_1280.jpg',
+    alt: 'Colleagues working around a table',
     title: "Two Agencies, One Shoot and a Missing Pickup Shot",
     excerpt: "Put one name beside each handoff on the call sheet. The client should never have to reconstruct the partnership to get a corrected cut.",
     opening: "Two independent studios share a camera crew for a restaurant campaign. The first cut goes out on Friday. On Monday the client spots last season’s menu in the background. Who calls the restaurant to book another morning?",
@@ -87,6 +96,7 @@ const seeds: Seed[] = [
   {
     slug: 'creator-contract-usage-rights',
     category: 'Influencers', topics: ['interviews', 'advertising', 'creative', 'business'], image: '/designsworklife/images/pixabay/people-2591874_1280.jpg',
+    alt: 'Person looking out over the hills',
     title: "When a Creator’s Fifteen Seconds Outlast the Campaign",
     excerpt: "Try searching the archive by creator and campaign end date. If the team cannot find every live version, retiring an ad will be harder than launching it.",
     opening: "A creator records a breakfast routine for a spring launch. Six months later the brand wants the same voice over a winter promotion. The production team calls it a refresh. The creator may see an entirely new endorsement.",
@@ -97,6 +107,7 @@ const seeds: Seed[] = [
   {
     slug: 'walmart-marketplace-brand-pages',
     category: 'Ecommerce', topics: ['ecommerce', 'branding', 'design', 'marketing'], image: '/designsworklife/images/pixabay/people-2581913_1280.jpg',
+    alt: 'Shopper carrying paper bags',
     title: "What a Walmart Storefront Can Do for a Replacement Filter",
     excerpt: "Read return reasons alongside storefront clicks. A rise in orders paired with more “wrong size” returns is an expensive way to grow.",
     opening: "Someone looking for a replacement filter may have a model number, a blurred photo of a box and very little interest in the history of the manufacturer. A marketplace brand page can make that search surprisingly short.",
@@ -107,6 +118,7 @@ const seeds: Seed[] = [
   {
     slug: 'cannes-short-form-ad-editing',
     category: 'Advertising', topics: ['advertising', 'creative', 'marketing', 'design'], image: '/designsworklife/images/pixabay/hand-1850120_1280.jpg',
+    alt: 'DJ at a mixing desk',
     title: "Why a Six-Second Spot Might Start With the Last Frame",
     excerpt: "Bring the phone mockup to the shoot. Moving a wine glass a few inches is cheaper while the table is still set.",
     opening: "The best shot in a thirty-second stain remover commercial could be the last one. A white cuff slides out from beneath a jacket sleeve just as the wearer reaches across a dinner table. Cut the first six seconds for social and all viewers see is someone pouring wine.",
@@ -117,6 +129,7 @@ const seeds: Seed[] = [
   {
     slug: 'banking-app-confidence-states',
     category: 'App Design', topics: ['design', 'tech', 'business', 'ecommerce'], image: '/designsworklife/images/pixabay/entrepreneur-593358_1280.jpg',
+    alt: 'Man checking his smartphone',
     title: "The Long Pause After Tapping Send in a Banking App",
     excerpt: "Walk through a prototype with the connection interrupted at each step. Listen for the first moment someone asks whether the money moved.",
     opening: "A wheel spins, the connection drops and the transfer screen comes back. The amount is still there. So is the Send button. Anyone who has wondered whether to tap again knows exactly where the interface lost them.",
@@ -127,6 +140,7 @@ const seeds: Seed[] = [
   {
     slug: 'b2b-websites-proof-library',
     category: 'Marketing', topics: ['marketing', 'design', 'business', 'agencies'], image: '/designsworklife/images/pixabay/teamwork-3213924_1280.jpg',
+    alt: 'Hands joined over a work table',
     title: "The Case Study a B2B Buyer Can Forward to Operations",
     excerpt: "Copy one paragraph into a blank email. If a colleague can tell what changed and under which conditions, the case study travels well.",
     opening: "A software buyer has found a customer logo the finance director recognizes. Operations has a different question. Did that customer have to close the warehouse during installation?",
@@ -136,7 +150,8 @@ const seeds: Seed[] = [
   },
   {
     slug: 'museum-audio-guide-personalization',
-    category: 'Creative', topics: ['creative', 'design', 'tech', 'branding'], image: '/designsworklife/images/pixabay/art-1867071_1280.jpg',
+    category: 'Creative', topics: ['creative', 'design', 'tech', 'branding'], image: '/designsworklife/images/editorial/museum-audio.svg',
+    alt: 'Headphones in front of a framed painting', credit: 'DesignsWorkLife',
     title: "A Museum Audio Guide for the Visitor Who Has Twelve Minutes",
     excerpt: "Watch where people look when the recording begins. If they spend the whole introduction searching the screen for a skip button, the painting has lost its audience.",
     opening: "The person holding the headphones may have an afternoon to spend on one painting. Their companion might already be in the next room. Choosing English or French tells a museum very little about how much time either visitor has.",
@@ -147,6 +162,7 @@ const seeds: Seed[] = [
   {
     slug: 'retail-media-creative-standards',
     category: 'Advertising', topics: ['advertising', 'ecommerce', 'marketing', 'business'], image: '/designsworklife/images/pixabay/code-1839406_1280.jpg',
+    alt: 'Computer code on a monitor',
     title: "How a Retail Ad Loses Its Product Behind a Price Badge",
     excerpt: "Save the rejected previews with the brief. The next studio will understand the safe area faster from one covered flavor name than from a page of dimensions.",
     opening: "A cereal box fills the left side of a banner. On the designer’s screen the flavor is perfectly clear. On the store app a promotional badge sits over the only word distinguishing chocolate from cinnamon.",
@@ -157,6 +173,7 @@ const seeds: Seed[] = [
   {
     slug: 'design-leadership-interview-roadmaps',
     category: 'Interviews', topics: ['interviews', 'design', 'agencies', 'business'], image: '/designsworklife/images/pixabay/adult-1868750_1280.jpg',
+    alt: 'Speaker gesturing during a presentation',
     title: "What Designers Hear When a Roadmap Says September",
     excerpt: "At the end of planning, ask two people to describe what was promised. Different answers are a reason to edit the roadmap while everyone is still there.",
     opening: "A designer puts a rough sketch of a shared inbox under September. Sales remembers the month. Engineering remembers that permissions are unresolved. By the next planning meeting the sketch has quietly become a delivery date.",
@@ -167,6 +184,7 @@ const seeds: Seed[] = [
   {
     slug: 'saas-pricing-page-scenarios',
     category: 'Business', topics: ['business', 'marketing', 'design', 'tech'], image: '/designsworklife/images/pixabay/startup-594090_1280.jpg',
+    alt: 'Colleagues working with a notebook and laptop',
     title: "How Much Does a Guest Seat Cost? A Pricing Page Should Know",
     excerpt: "Ask a prospective customer to price the studio twice, once before and once after a client requests editing access. The hesitation tells you which term needs work.",
     opening: "Consider a studio with six employees and fourteen clients who open proofs twice a month. A price per user leaves the studio with two plausible totals. One is more than three times the other.",
@@ -177,6 +195,7 @@ const seeds: Seed[] = [
   {
     slug: 'brand-podcast-season-planning',
     category: 'Podcast', topics: ['podcast', 'branding', 'marketing', 'business'], image: '/designsworklife/images/pixabay/microphone-2562325_1280.jpg',
+    alt: 'Microphone beside a notebook',
     title: "One Lost Parcel Could Carry a Whole Podcast Season",
     excerpt: "Before booking guests, write down the sound each person could bring to the episode. That exercise quickly exposes an outline built entirely around job titles.",
     opening: "Where did the parcel go between the warehouse scan and the empty doorstep? A delivery company could spend a season answering that question without asking a single guest to describe the future of logistics.",
@@ -187,6 +206,7 @@ const seeds: Seed[] = [
   {
     slug: 'motion-systems-product-launches',
     category: 'Creative', topics: ['creative', 'design', 'branding', 'tech'], image: '/designsworklife/images/pixabay/laptop-2619482_1280.jpg',
+    alt: 'Open laptop with a colorful display',
     title: "What Happens to a Product Reveal When the Screen Gets Smaller",
     excerpt: "Put the stage frame, phone crop and still side by side. Cover the wordmark and look for the detail that survives all three.",
     opening: "On stage a new speaker emerges slowly from darkness. In a shopping feed the same move can look like a broken video. A black opening frame is a risky place to put the only view a passing shopper may see.",
@@ -208,8 +228,8 @@ export const expandedNewsArticles: NewsArticle[] = seeds.map((seed, index) => ({
   category: seed.category,
   topics: seed.topics,
   hero: seed.image,
-  heroAlt: '',
-  heroCredit: 'Pixabay',
+  heroAlt: seed.alt,
+  heroCredit: seed.credit ?? 'Pixabay',
   body: [
     { type: 'p', text: seed.opening },
     { type: 'h2', text: seed.heading },

@@ -62,12 +62,7 @@ const baseNewsArticles: NewsArticle[] = [
         type: 'p',
         text: 'The launch pairs with Double Crispy Hot Wings and a paid partnership with streamer IShowSpeed, who has filmed KFC runs across countries for years without a brand deal. The 60-second spot “KFC Hot Ranch” sends him to a literal ranch in red-and-white cowboy gear, then pivots into the sauce reveal — a joke that only works because audiences already believe he eats the food.',
       },
-      {
-        type: 'image',
-        src: '/designsworklife/images/pixabay/hamburger-1238246_1280.jpg',
-        alt: 'Fast-food burger meal with fries on a tray',
-        caption: 'QSR launches still win when the product is the punchline, not the fine print. Image: Pixabay',
-      },
+
       {
         type: 'h2',
         text: 'Why a sauce cup beats a logo deck',
@@ -85,12 +80,7 @@ const baseNewsArticles: NewsArticle[] = [
         type: 'p',
         text: 'Creator investment in quick-service restaurant marketing continues to grow. Speed’s online reach gives KFC access to a younger audience traditional spot buys struggle to hold. Extending the partnership across later activations could turn one product launch into a longer stream of recognizable content.',
       },
-      {
-        type: 'image',
-        src: 'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1280&q=80',
-        alt: 'Creamy dressing being poured over a fresh salad',
-        caption: 'Hot Ranch Big Dip sells abundance — more sauce, less rationing. Image: Pixabay',
-      },
+
       {
         type: 'h2',
         text: 'What marketers can copy',
@@ -125,7 +115,7 @@ const baseNewsArticles: NewsArticle[] = [
     authorBio: 'Coral writes about advertising creative systems and brand IP strategy.',
     category: 'Advertising',
     topics: ['advertising', 'creative', 'branding'],
-    hero: 'https://cdn.stocksnap.io/img-thumbs/960w/2659B518FA.jpg',
+    hero: '/designsworklife/images/editorial/2659B518FA.jpg',
     heroAlt: 'A carved jack-o-lantern glowing next to an old lantern at night',
     heroCredit: 'Photo via StockSnap',
     body: [
@@ -139,7 +129,7 @@ const baseNewsArticles: NewsArticle[] = [
       },
       {
         type: 'image',
-        src: 'https://cdn.stocksnap.io/img-thumbs/960w/365A62JPZG.jpg',
+        src: '/designsworklife/images/editorial/365A62JPZG.jpg',
         alt: 'An assortment of pumpkins and gourds in different shapes and colors',
         caption: 'Four distinct characters give packaging, retail, and social a single cast to share. Image: StockSnap',
       },
@@ -171,7 +161,7 @@ const baseNewsArticles: NewsArticle[] = [
       },
       {
         type: 'image',
-        src: 'https://cdn.stocksnap.io/img-thumbs/960w/BYUZOL58JC.jpg',
+        src: '/designsworklife/images/editorial/BYUZOL58JC.jpg',
         alt: 'A carved pumpkin on a log with the word Halloween spelled out beneath it',
         caption: 'Owning a season means the same cast has to come back every October. Image: StockSnap',
       },
@@ -236,12 +226,7 @@ const baseNewsArticles: NewsArticle[] = [
         type: 'p',
         text: 'Duolingo’s owl built a personality empire on guilt, memes, and late-night push notifications. That voice works until the cultural room goes quiet. In a recent storyline, the brand softens the sass to help a sick boy protect a 301-day streak — turning a retention mechanic into an empathy narrative.',
       },
-      {
-        type: 'image',
-        src: 'https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1280&q=80',
-        alt: 'Stack of books suggesting learning and study streaks',
-        caption: 'Streaks are product features. Stories make them human. Image: Pixabay',
-      },
+
       {
         type: 'h2',
         text: 'When menace becomes a liability',
@@ -296,12 +281,7 @@ const baseNewsArticles: NewsArticle[] = [
         type: 'p',
         text: 'The brand’s red-roof memory is stronger than any holding-company logo. That is both an asset and a constraint. Identity systems can modernize menus, delivery apps, and loyalty programs without pretending the pizza is new. The risk is over-communicating corporate language in consumer channels.',
       },
-      {
-        type: 'image',
-        src: '/designsworklife/images/pixabay/hamburger-494706_1280.jpg',
-        alt: 'Casual dining meal representing QSR brand familiarity',
-        caption: 'Franchise brands survive ownership changes when the meal stays recognizable. Image: Pixabay',
-      },
+
       {
         type: 'h2',
         text: 'What to say — and what to keep quiet',
@@ -348,12 +328,7 @@ const baseNewsArticles: NewsArticle[] = [
         type: 'p',
         text: 'Year seven is usually when brand partnerships get stale. Dunkin and BARK are doing the opposite: adding a dog-specific drive-thru moment that treats pets as passengers with purchasing power — or at least with persuasive eyes.',
       },
-      {
-        type: 'image',
-        src: '/designsworklife/images/pixabay/coffee-4618705_1280.jpg',
-        alt: 'Coffee cup on a cafe table',
-        caption: 'Coffee runs already include a silent second customer in the back seat. Image: Pixabay',
-      },
+
       {
         type: 'h2',
         text: 'Why long partnerships still invent new rituals',
@@ -362,12 +337,7 @@ const baseNewsArticles: NewsArticle[] = [
         type: 'p',
         text: 'Most collabs launch with packaging and die with a sell-through chart. Dunkin’s BARK relationship survives because it keeps inventing rituals: seasonal treats, social challenges, and now a drive-thru behavior change. Rituals train customers to expect the brand in a life context — morning coffee with the dog — not just in an endcap.',
       },
-      {
-        type: 'image',
-        src: '/designsworklife/images/pixabay/puppy-1903313_1280.jpg',
-        alt: 'Puppy outdoors, representing pet-focused retail moments',
-        caption: 'Pet retail works when it feels like hospitality, not a gimmick aisle. Image: Pixabay',
-      },
+
       {
         type: 'ul',
         items: [
@@ -399,7 +369,7 @@ const baseNewsArticles: NewsArticle[] = [
     category: 'Brands',
     topics: ['business', 'ecommerce', 'marketing'],
     hero: '/designsworklife/images/pixabay/woman-3083383_1280.jpg',
-    heroAlt: 'Woman applying makeup, representing beauty product testing',
+    heroAlt: 'Woman holding a phone beside a window',
     heroCredit: 'Photo via Pixabay',
     body: [
       {
@@ -408,9 +378,9 @@ const baseNewsArticles: NewsArticle[] = [
       },
       {
         type: 'image',
-        src: 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1280&q=80',
+        src: '/designsworklife/images/editorial/photo-1552664730-d307ca884978.jpg',
         alt: 'People collaborating, suggesting community-powered product feedback',
-        caption: 'Community data becomes a product when feedback loops are operationalized. Image: Pixabay',
+        caption: 'Product feedback discussion. Image: Unsplash',
       },
       {
         type: 'h2',
@@ -462,12 +432,7 @@ const baseNewsArticles: NewsArticle[] = [
         type: 'p',
         text: 'Pumpkin Spice Latte season is a national holiday with better PR. Starbucks knows the return cannot be subtle — and it also knows one SKU cannot carry an entire weekend of media. Stacking Martha Stewart with a Unicorn Weekend activation densifies the calendar: nostalgia for one audience, playful spectacle for another.',
       },
-      {
-        type: 'image',
-        src: '/designsworklife/images/pixabay/cup-829527_1280.jpg',
-        alt: 'Coffee cup with warm drink, seasonal cafe mood',
-        caption: 'PSL works because it is ritual first, beverage second. Image: Pixabay',
-      },
+
       {
         type: 'h2',
         text: 'How to stack without blur',
@@ -478,7 +443,7 @@ const baseNewsArticles: NewsArticle[] = [
       },
       {
         type: 'image',
-        src: 'https://cdn.stocksnap.io/img-thumbs/960w/PAO8SL0NJE.jpg',
+        src: '/designsworklife/images/editorial/PAO8SL0NJE.jpg',
         alt: 'Autumn flat lay with a coffee cup, felt hat, and fallen leaves',
         caption: 'The PSL trades on autumn ritual; the unicorn drop trades on novelty. Image: StockSnap',
       },
@@ -512,9 +477,9 @@ const baseNewsArticles: NewsArticle[] = [
     authorBio: 'Coral writes about advertising creative systems and brand IP strategy.',
     category: 'Tech',
     topics: ['tech', 'business', 'agencies'],
-    hero: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1280&q=80',
-    heroAlt: 'Abstract artificial intelligence visualization',
-    heroCredit: 'Photo via Pixabay',
+    hero: '/designsworklife/images/editorial/photo-1531482615713-2afd69097998.jpg',
+    heroAlt: 'Colleagues working at desktop computers',
+    heroCredit: 'Unsplash',
     body: [
       {
         type: 'p',
@@ -522,9 +487,9 @@ const baseNewsArticles: NewsArticle[] = [
       },
       {
         type: 'image',
-        src: 'https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1280&q=80',
-        alt: 'Code on a screen representing AI tooling in creative workflows',
-        caption: 'Disclosure without detection is policy theater. Image: Pixabay',
+        src: '/designsworklife/images/editorial/photo-1531403009284-440f080d1e12.jpg',
+        alt: 'Designer reviewing a board of interface sketches',
+        caption: 'Design review. Image: Unsplash',
       },
       {
         type: 'p',
@@ -562,7 +527,7 @@ const baseNewsArticles: NewsArticle[] = [
       },
       {
         type: 'image',
-        src: 'https://cdn.stocksnap.io/img-thumbs/960w/EDD56D3A69.jpg',
+        src: '/designsworklife/images/editorial/EDD56D3A69.jpg',
         alt: 'A game controller lit in the dark with its D-pad in view',
         caption: 'Collabs land when the object improves a daily ritual, not when it prints a logo louder. Image: StockSnap',
       },
@@ -590,7 +555,7 @@ export const newsArticles: NewsArticle[] = baseNewsArticles.map(article => {
     if (block.type === 'image') return []
     return block.type === 'ul' ? block.items : [block.text]
   }).join(' ').match(/\S+/g)?.length ?? 0
-  return { ...article, contentRevision: 4, read: `${Math.max(1, Math.ceil(words / 220))} min read` }
+  return { ...article, contentRevision: 5, read: `${Math.max(1, Math.ceil(words / 220))} min read` }
 })
 
 export const partnerArticles = [

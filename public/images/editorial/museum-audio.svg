@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img">
+<title>Audio tracks for a museum visit</title>
+<rect width="960" height="540" fill="#e8efff"/>
+<rect x="187" y="65" width="498" height="400" fill="#152d65"/><rect x="205" y="83" width="462" height="364" fill="#fff"/><rect x="237" y="115" width="398" height="300" fill="#f6c868"/><circle cx="403" cy="230" r="78" fill="#ef6662"/><path d="M237 415V275l398 140M302 415l333-197v197" fill="#3067db"/>
+<path d="M555 353v-71a116 116 0 0 1 232 0v71" fill="none" stroke="#192451" stroke-width="26"/>
+<g fill="#7545fb" stroke="#192451" stroke-width="9"><rect x="514" y="303" width="83" height="133" rx="35"/><rect x="744" y="303" width="83" height="133" rx="35"/></g>
+</svg>

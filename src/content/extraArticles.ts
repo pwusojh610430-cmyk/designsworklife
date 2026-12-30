@@ -62,13 +62,14 @@ export const extraNewsArticles: NewsArticle[] = [
       "label": "Browse branding agencies",
       "to": "/agency/logo-branding"
     },
-    "verificationStatus": "editorial-analysis"
+    "verificationStatus": "editorial-analysis",
+    "contentRevision": 4
   },
   {
     "slug": "cmo-podcast-retail-media-wars",
     "title": "What a Retail Media Sales Report Leaves Out",
     "excerpt": "A retailer can match an ad impression to a grocery basket. How much credit should the ad get for a purchase that happens every Friday?",
-    "read": "1 min read",
+    "read": "2 min read",
     "ago": "",
     "published": "Aug 26, 2026",
     "author": "DesignsWorkLife Editorial Desk",
@@ -80,8 +81,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "ecommerce",
       "business"
     ],
-    "hero": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1280&q=80",
-    "heroAlt": "Studio microphone for a podcast recording",
+    "hero": "/designsworklife/images/editorial/photo-1551288049-bebda4e38f71.jpg",
+    "heroAlt": "Charts on a reporting dashboard",
     "heroCredit": "Unsplash",
     "body": [
       {
@@ -126,13 +127,14 @@ export const extraNewsArticles: NewsArticle[] = [
       "label": "Find digital marketing agencies",
       "to": "/agency/digital-marketing"
     },
-    "verificationStatus": "editorial-analysis"
+    "verificationStatus": "editorial-analysis",
+    "contentRevision": 4
   },
   {
     "slug": "shopify-checkout-extensibility-brands",
     "title": "Where Should a Shopify Store Ask About Gift Wrapping?",
     "excerpt": "A shopper wants one of three items wrapped. A single checkbox at checkout leaves the warehouse guessing.",
-    "read": "1 min read",
+    "read": "2 min read",
     "ago": "",
     "published": "Aug 26, 2026",
     "author": "DesignsWorkLife Editorial Desk",
@@ -145,7 +147,7 @@ export const extraNewsArticles: NewsArticle[] = [
       "marketing"
     ],
     "hero": "/designsworklife/images/pixabay/adult-1850177_1280.jpg",
-    "heroAlt": "Person shopping with a credit card",
+    "heroAlt": "Person writing in a notebook",
     "heroCredit": "Pixabay",
     "body": [
       {
@@ -190,7 +192,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "label": "Find ecommerce agencies",
       "to": "/agency/ecommerce"
     },
-    "verificationStatus": "editorial-analysis"
+    "verificationStatus": "editorial-analysis",
+    "contentRevision": 4
   },
   {
     "slug": "holding-company-ai-lab-reorg",
@@ -208,8 +211,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "business",
       "advertising"
     ],
-    "hero": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=1280&q=80",
-    "heroAlt": "Abstract AI visualization",
+    "hero": "/designsworklife/images/editorial/photo-1557804506-669a67965ba0.jpg",
+    "heroAlt": "Team gathered for a discussion",
     "heroCredit": "Unsplash",
     "body": [
       {
@@ -254,7 +257,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "label": "Explore digital agencies",
       "to": "/agency/digital-marketing"
     },
-    "verificationStatus": "editorial-analysis"
+    "verificationStatus": "editorial-analysis",
+    "contentRevision": 4
   },
   {
     "slug": "museum-digital-exhibition-ux",
@@ -272,9 +276,9 @@ export const extraNewsArticles: NewsArticle[] = [
       "creative",
       "business"
     ],
-    "hero": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1280&q=80",
-    "heroAlt": "Modern architectural interior",
-    "heroCredit": "Unsplash",
+    "hero": "/designsworklife/images/pixabay/architecture-1868667_1280.jpg",
+    "heroAlt": "City skyline at night",
+    "heroCredit": "Pixabay",
     "body": [
       {
         "type": "p",
@@ -318,7 +322,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "label": "Find UX agencies",
       "to": "/agency/ui-ux-design"
     },
-    "verificationStatus": "editorial-analysis"
+    "verificationStatus": "editorial-analysis",
+    "contentRevision": 4
   },
   {
     "slug": "independent-creative-director-interview",
@@ -336,7 +341,7 @@ export const extraNewsArticles: NewsArticle[] = [
       "advertising"
     ],
     "hero": "/designsworklife/images/pixabay/woman-2564660_1280.jpg",
-    "heroAlt": "Creative professional with phone",
+    "heroAlt": "Young woman wearing a backpack",
     "heroCredit": "Pixabay",
     "body": [
       {
@@ -381,7 +386,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "label": "Browse creative agencies",
       "to": "/agency/creative"
     },
-    "verificationStatus": "editorial-analysis"
+    "verificationStatus": "editorial-analysis",
+    "contentRevision": 4
   },
   {
     "slug": "b2b-podcast-agency-margins",
@@ -444,13 +450,14 @@ export const extraNewsArticles: NewsArticle[] = [
       "label": "List your agency",
       "to": "/benefits"
     },
-    "verificationStatus": "editorial-analysis"
+    "verificationStatus": "editorial-analysis",
+    "contentRevision": 4
   },
   {
     "slug": "luxury-packaging-refill-systems",
     "title": "The Second Bottle Is the Real Test of Luxury Packaging",
     "excerpt": "A refillable perfume bottle has to look good after months on a bathroom shelf. The first unboxing tells a designer very little about that.",
-    "read": "1 min read",
+    "read": "2 min read",
     "ago": "",
     "published": "Aug 24, 2026",
     "author": "DesignsWorkLife Editorial Desk",
@@ -462,8 +469,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "branding",
       "creative"
     ],
-    "hero": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1280&q=80",
-    "heroAlt": "Premium product packaging aesthetic",
+    "hero": "/designsworklife/images/editorial/photo-1523275335684-37898b6baf30.jpg",
+    "heroAlt": "Two versions of a wristwatch on a plain background",
     "heroCredit": "Unsplash",
     "body": [
       {
@@ -508,7 +515,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "label": "Find packaging agencies",
       "to": "/agency/packaging-design"
     },
-    "verificationStatus": "editorial-analysis"
+    "verificationStatus": "editorial-analysis",
+    "contentRevision": 4
   },
   {
     "slug": "founder-story-boutique-media-agency",
@@ -525,9 +533,9 @@ export const extraNewsArticles: NewsArticle[] = [
       "agencies",
       "business"
     ],
-    "hero": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1280&q=80",
-    "heroAlt": "Founder working at a laptop",
-    "heroCredit": "Unsplash",
+    "hero": "/designsworklife/images/editorial/stock-624712_1280.jpg",
+    "heroAlt": "Phone showing market figures beside a laptop",
+    "heroCredit": "Pixabay",
     "body": [
       {
         "type": "p",
@@ -571,7 +579,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "label": "Find media agencies",
       "to": "/agency/paid-media-pay-per-click"
     },
-    "verificationStatus": "editorial-analysis"
+    "verificationStatus": "editorial-analysis",
+    "contentRevision": 4
   },
   {
     "slug": "creator-commerce-storefront-fatigue",
@@ -589,9 +598,9 @@ export const extraNewsArticles: NewsArticle[] = [
       "tech",
       "creative"
     ],
-    "hero": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1280&q=80",
-    "heroAlt": "Shopper browsing products",
-    "heroCredit": "Unsplash",
+    "hero": "/designsworklife/images/editorial/man-791049_1280.jpg",
+    "heroAlt": "Browsing a website on a tablet",
+    "heroCredit": "Pixabay",
     "body": [
       {
         "type": "p",
@@ -635,7 +644,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "label": "Find ecommerce agencies",
       "to": "/agency/ecommerce"
     },
-    "verificationStatus": "editorial-analysis"
+    "verificationStatus": "editorial-analysis",
+    "contentRevision": 4
   },
   {
     "slug": "city-branding-tourism-boards",
@@ -653,8 +663,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "business",
       "creative"
     ],
-    "hero": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=1280&q=80",
-    "heroAlt": "City architecture skyline",
+    "hero": "/designsworklife/images/editorial/photo-1551650975-87deedd944c3.jpg",
+    "heroAlt": "Phone displaying a street map",
     "heroCredit": "Unsplash",
     "body": [
       {
@@ -699,7 +709,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "label": "Find branding agencies",
       "to": "/agency/logo-branding"
     },
-    "verificationStatus": "editorial-analysis"
+    "verificationStatus": "editorial-analysis",
+    "contentRevision": 4
   },
   {
     "slug": "motion-design-brand-guidelines",
@@ -717,8 +728,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "branding",
       "advertising"
     ],
-    "hero": "https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1280&q=80",
-    "heroAlt": "People creating video content",
+    "hero": "/designsworklife/images/editorial/photo-1542751371-adc38448a05e.jpg",
+    "heroAlt": "Video production equipment",
     "heroCredit": "Unsplash",
     "body": [
       {
@@ -763,7 +774,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "label": "Find motion design agencies",
       "to": "/agency/video-production"
     },
-    "verificationStatus": "editorial-analysis"
+    "verificationStatus": "editorial-analysis",
+    "contentRevision": 4
   },
   {
     "slug": "saas-website-narrative-shift",
@@ -781,8 +793,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "marketing",
       "business"
     ],
-    "hero": "https://images.unsplash.com/photo-1504384764586-bb4cdc1707b0?auto=format&fit=crop&w=1280&q=80",
-    "heroAlt": "Startup workspace with laptop",
+    "hero": "/designsworklife/images/editorial/photo-1498050108023-c5249f4df085.jpg",
+    "heroAlt": "Computer screen on a desk",
     "heroCredit": "Unsplash",
     "body": [
       {
@@ -827,7 +839,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "label": "Find web design agencies",
       "to": "/agency/web-design"
     },
-    "verificationStatus": "editorial-analysis"
+    "verificationStatus": "editorial-analysis",
+    "contentRevision": 4
   },
   {
     "slug": "agency-new-business-podcast-rfp",
@@ -844,8 +857,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "business",
       "marketing"
     ],
-    "hero": "https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1280&q=80",
-    "heroAlt": "Notebook and planning materials",
+    "hero": "/designsworklife/images/editorial/photo-1517048676732-d65bc937f952.jpg",
+    "heroAlt": "People reviewing paperwork at a table",
     "heroCredit": "Unsplash",
     "body": [
       {
@@ -890,7 +903,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "label": "Get matched with agencies",
       "to": "/marketplace/project-brief"
     },
-    "verificationStatus": "editorial-analysis"
+    "verificationStatus": "editorial-analysis",
+    "contentRevision": 4
   },
   {
     "slug": "print-still-matters-direct-mail",
@@ -908,8 +922,8 @@ export const extraNewsArticles: NewsArticle[] = [
       "ecommerce",
       "creative"
     ],
-    "hero": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=1280&q=80",
-    "heroAlt": "Printed books and paper materials",
+    "hero": "/designsworklife/images/editorial/photo-1434030216411-0b793f4b4173.jpg",
+    "heroAlt": "Taking notes on paper",
     "heroCredit": "Unsplash",
     "body": [
       {
@@ -954,6 +968,7 @@ export const extraNewsArticles: NewsArticle[] = [
       "label": "Find print design agencies",
       "to": "/agency/print-design"
     },
-    "verificationStatus": "editorial-analysis"
+    "verificationStatus": "editorial-analysis",
+    "contentRevision": 4
   }
 ]
