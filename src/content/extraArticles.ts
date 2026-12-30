@@ -206,6 +206,7 @@ export const extraNewsArticles: NewsArticle[] = [
     "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
     "category": "Agencies",
     "topics": [
+      "ai",
       "agencies",
       "tech",
       "business",
@@ -400,6 +401,7 @@ export const extraNewsArticles: NewsArticle[] = [
     "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
     "category": "Analysis",
     "topics": [
+      "ai",
       "agencies",
       "business",
       "tech"

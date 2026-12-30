@@ -9,7 +9,7 @@ import { openNewsletter } from '../components/Layout'
 
 const newsTabs = [
   { id: 'latest', label: 'Latest', topicPath: '/news' },
-  { id: 'ai', label: 'AI', topicPath: '/news/topic/tech' },
+  { id: 'ai', label: 'AI', topicPath: '/news/topic/ai' },
   { id: 'creative', label: 'Creative', topicPath: '/news/topic/creative' },
   { id: 'marketing', label: 'Marketing', topicPath: '/news/topic/marketing' },
   { id: 'ecommerce', label: 'Ecommerce', topicPath: '/news/topic/ecommerce' },
@@ -18,18 +18,8 @@ const newsTabs = [
 
 function filterNews(tab: string) {
   if (tab === 'latest') return newsArticles
-  if (tab === 'ai') {
-    return newsArticles.filter((n) =>
-      /\bai\b|artificial intelligence|automation|machine learning|advantage\+|model ops|prompt engineer|generative/i.test(
-        `${n.title} ${n.excerpt} ${n.category} ${n.topics.join(' ')}`,
-      ),
-    )
-  }
-  if (tab === 'technology') return newsArticles.filter((n) => n.topics.includes('tech'))
-  if (tab === 'ecommerce') return newsArticles.filter((n) => n.topics.includes('ecommerce'))
-  if (tab === 'creative') return newsArticles.filter((n) => n.topics.includes('creative'))
-  if (tab === 'marketing') return newsArticles.filter((n) => n.topics.includes('marketing'))
-  return newsArticles.filter((n) => n.topics.includes(tab))
+  const topic = tab === 'technology' ? 'tech' : tab
+  return newsArticles.filter(n => n.topics.includes(topic) || n.category.toLowerCase() === topic)
 }
 
 function projectTypeIcon(type: string) {
@@ -68,7 +58,7 @@ export function HomePage() {
   const filtered = filterNews(tab)
   const list = filtered.length ? filtered : newsArticles
   const featured = list[0]
-  const side = list.slice(1, 5)
+  const side = list.slice(1, 7)
 
   function onTabKeyDown(e: KeyboardEvent<HTMLDivElement>) {
     const idx = newsTabs.findIndex((t) => t.id === tab)
@@ -92,9 +82,9 @@ export function HomePage() {
           <p className="hero-kicker">B2B Discovery Platform for Brands & Agencies</p>
           <h1 id="home-hero-title">Helping Brands Find the Right Creative Partners</h1>
           <ul className="hero-pill">
-            <li>Showcase Strong Work</li>
-            <li>Grow Visibility</li>
-            <li>Win Better Leads</li>
+            <li>Showcase Your Work</li>
+            <li>Build Visibility</li>
+            <li>Find Partners</li>
           </ul>
         </div>
       </section>
@@ -149,7 +139,8 @@ export function HomePage() {
                     src={featured.hero}
                     alt={featured.heroAlt}
                     width={800}
-                    height={500}
+                    height={450}
+                    fetchPriority="high"
                     decoding="async"
                   />
                 </div>
@@ -189,12 +180,12 @@ export function HomePage() {
               <span>Editorial analysis</span>
             </div>
             <div className="stats-banner-item">
-              <strong>Cross-sector</strong>
-              <span>Creative coverage</span>
+              <strong>Industry</strong>
+              <span>News & trends</span>
             </div>
             <div className="stats-banner-item">
-              <strong>Weekly</strong>
-              <span>Strategy briefings</span>
+              <strong>Practical</strong>
+              <span>Strategy guides</span>
             </div>
           </div>
           <Link to="/benefits" className="btn btn-green">

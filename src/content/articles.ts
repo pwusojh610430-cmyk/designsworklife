@@ -476,7 +476,7 @@ const baseNewsArticles: NewsArticle[] = [
     author: 'Coral Cripps',
     authorBio: 'Coral writes about advertising creative systems and brand IP strategy.',
     category: 'Tech',
-    topics: ['tech', 'business', 'agencies'],
+    topics: ['ai', 'tech', 'business', 'agencies'],
     hero: '/designsworklife/images/editorial/photo-1531482615713-2afd69097998.jpg',
     heroAlt: 'Colleagues working at desktop computers',
     heroCredit: 'Unsplash',
