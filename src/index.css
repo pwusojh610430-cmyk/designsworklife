@@ -5190,6 +5190,9 @@ textarea {
 
 .submission { min-width: 0; }
 .submission fieldset { display: contents; }
-.submission .draft-notice { padding: 12px 16px; margin-bottom: 20px; background: #f3f5ff; color: #142d64; border-left: 3px solid #4b01ff; }
+.submission .email-note { margin: 10px 0 0; font-size: .88rem; overflow-wrap: anywhere; }
+.submission .email-note a { color: inherit; text-decoration: underline; }
+.submission textarea[readonly] { width: 100%; font-size: 1rem; }
+.newsletter { max-height: 90dvh; overflow-y: auto; }
 .submission [role="alert"] { color: #a31b31; }
 .submission button:disabled { cursor: wait; opacity: .7; }

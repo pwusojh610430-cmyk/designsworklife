@@ -35,6 +35,6 @@ GitHub Pages: `https://pwusojh610430-cmyk.github.io/designsworklife/`
 
 ## Submission delivery
 
-Set public GitHub Actions repository variables VITE_FORM_ENDPOINT (contact, project, agency, judge, design) and VITE_NEWSLETTER_ENDPOINT (newsletter) to trusted HTTPS endpoints and rebuild. Never put credentials in Vite variables. Without configuration, requests stay on the device as downloadable drafts and newsletter signup is unavailable.
+Set public GitHub Actions repository variables VITE_FORM_ENDPOINT (contact, project, agency, judge, design) and VITE_NEWSLETTER_ENDPOINT (newsletter) to trusted HTTPS endpoints and rebuild. Never put credentials in Vite variables. Without configuration, forms open a prefilled email to admin@designsworklife.com for the visitor to review and send. Long messages use a manual copy fallback.
 
 Endpoints must allow JSON POST from the Pages origin, validate kind and fields server-side, limit abuse and return HTTP 2xx with {"ok":true} only after accepting the request. Example request: {"kind":"newsletter","fields":{"email":"reader@example.org"}}. Redirects, timeouts and missing acknowledgment leave the form available for retry. Handle duplicate requests on the server, including retries after a timeout.
