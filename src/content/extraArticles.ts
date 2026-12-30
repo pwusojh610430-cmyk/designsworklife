@@ -1,686 +1,959 @@
 import type { NewsArticle } from './articles'
 
-/** Second wave of topic fill — Pixabay images only */
 export const extraNewsArticles: NewsArticle[] = [
   {
-    slug: 'pentagram-partner-exit-studio-culture',
-    title: 'Interview: A Pentagram Partner Makes the Case Against Solo Stardom',
-    excerpt:
-      'A candid conversation on collaboration, client politics, and why the next decade of design will reward institutions over influencers.',
-    read: '7 min read',
-    ago: '5 hours ago',
-    published: 'Aug 26, 2026',
-    author: 'Karen Sosoban',
-    authorBio: 'Karen leads editorial interviews with agency founders and creative directors.',
-    category: 'Interviews',
-    topics: ['interviews', 'agencies', 'design', 'creative'],
-    hero: '/designsworklife/images/pixabay/student-849825_1280.jpg',
-    heroAlt: 'Designer reviewing work at a desk',
-    heroCredit: 'Photo via Pixabay',
-    body: [
-      {
-        type: 'p',
-        text: 'In an industry obsessed with personal brands, one longtime network partner argues the opposite: the studio that can hold tension — between craft and commerce, ego and ensemble — will outlast the feed.',
-      },
-      {
-        type: 'quote',
-        text: 'If your best work only happens when you are in the room, you built a personality, not a practice.',
-        cite: 'Anonymous network partner',
-      },
-      {
-        type: 'image',
-        src: 'https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1280&q=80',
-        alt: 'Creative meeting in progress',
-        caption: 'Institutions scale judgment. Personal brands scale applause. Image: Pixabay',
-      },
-      {
-        type: 'h2',
-        text: 'What founders should steal from network studios',
-      },
-      {
-        type: 'ul',
-        items: [
-          'Critique rituals that survive partner turnover.',
-          'Client education written into the proposal, not improvised mid-project.',
-          'Credit systems that make juniors visible without diluting authorship.',
-        ],
-      },
+    "slug": "pentagram-partner-exit-studio-culture",
+    "title": "Who Can Defend a Studio’s Design When the Partner Is Away?",
+    "excerpt": "A client wants a bigger logo. The person who persuaded them to make it smaller is on a plane. What survives of the original argument?",
+    "read": "1 min read",
+    "ago": "",
+    "published": "Aug 26, 2026",
+    "author": "DesignsWorkLife Editorial Desk",
+    "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
+    "category": "Analysis",
+    "topics": [
+      "agencies",
+      "design",
+      "creative"
     ],
-    keyFindings: [
-      'Studio culture is being reframed as a competitive moat, not soft HR.',
-      'Partners warn that influencer-led shops struggle to transfer craft.',
-      'Durable practices invest in critique systems over personal mythology.',
+    "hero": "/designsworklife/images/pixabay/student-849825_1280.jpg",
+    "heroAlt": "Designer reviewing work at a desk",
+    "heroCredit": "Pixabay",
+    "body": [
+      {
+        "type": "p",
+        "text": "In the project folder are four beautifully arranged presentations, a final artwork file and a message saying “approved.” None explains why the mark sits so low on the page. The account lead remembers a conversation about the fold. The designer remembers a dispute over the sponsor’s logo. Both might be right."
+      },
+      {
+        "type": "p",
+        "text": "The next morning, the client needs a decision before the printer starts. A studio can spend years building a reputation for judgment and still leave the person answering that email with nothing useful to say."
+      },
+      {
+        "type": "h2",
+        "text": "Keep the rejected proof"
+      },
+      {
+        "type": "p",
+        "text": "Imagine finding one extra sheet in that folder. On the left is a printout folded to fit the actual envelope. On the right is the same letter with a larger mark. A handwritten note points to the return address that disappears behind the window on the second version."
+      },
+      {
+        "type": "p",
+        "text": "Now a junior designer can explain the constraint and offer a third layout. A partner can still decide to spend more on different envelopes, but the team knows exactly what that decision buys."
+      },
+      {
+        "type": "p",
+        "text": "At the next review, let someone who missed the original meeting present the chosen design. Notice where they have to guess. Those are the missing notes."
+      },
+      {
+        "type": "h2",
+        "text": "What belongs in a decision record?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Keep a rejected alternative beside the approved file.",
+          "Name the physical constraint that ruled it out."
+        ]
+      }
     ],
-    ourTake:
-      'The industry does not need fewer stars. It needs more rooms where stars still get edited.',
-    agencyCta: { label: 'Browse branding agencies', to: '/agency/logo-branding' },
+    "keyFindings": [],
+    "ourTake": "A studio passes on judgment when a colleague can disagree with an earlier decision for a specific reason.",
+    "agencyCta": {
+      "label": "Browse branding agencies",
+      "to": "/agency/logo-branding"
+    },
+    "verificationStatus": "editorial-analysis"
   },
   {
-    slug: 'cmo-podcast-retail-media-wars',
-    title: 'Podcast: Is Retail Media Quietly Replacing the TV Budget?',
-    excerpt:
-      'Episode notes from our B2B show: three marketers on closed-loop attribution, creative constraints inside retailer ecosystems, and when to walk away.',
-    read: '6 min read',
-    ago: '7 hours ago',
-    published: 'Aug 26, 2026',
-    author: 'Nikola Djuric',
-    authorBio: 'Nikola hosts agency and brand conversations for DesignsWorkLife.',
-    category: 'Podcast',
-    topics: ['podcast', 'marketing', 'advertising', 'ecommerce', 'business'],
-    hero: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1280&q=80',
-    heroAlt: 'Studio microphone for a podcast recording',
-    heroCredit: 'Photo via Pixabay',
-    body: [
-      {
-        type: 'p',
-        text: 'Retail media networks promise TV-like reach with checkout-level proof. Our guests agreed on the upside — and disagreed hard on creative freedom once you live inside a retailer’s ad stack.',
-      },
-      {
-        type: 'image',
-        src: 'https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=1280&q=80',
-        alt: 'People listening together',
-        caption: 'Closed-loop metrics change the creative brief. Image: Pixabay',
-      },
-      {
-        type: 'h2',
-        text: 'Takeaways from the episode',
-      },
-      {
-        type: 'ul',
-        items: [
-          'Treat retail media as a channel with house rules, not an open canvas.',
-          'Negotiate creative templates early — after launch is too late.',
-          'Keep a brand channel that retailers do not own, or you rent your identity.',
-        ],
-      },
+    "slug": "cmo-podcast-retail-media-wars",
+    "title": "What a Retail Media Sales Report Leaves Out",
+    "excerpt": "A retailer can match an ad impression to a grocery basket. How much credit should the ad get for a purchase that happens every Friday?",
+    "read": "1 min read",
+    "ago": "",
+    "published": "Aug 26, 2026",
+    "author": "DesignsWorkLife Editorial Desk",
+    "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
+    "category": "Analysis",
+    "topics": [
+      "marketing",
+      "advertising",
+      "ecommerce",
+      "business"
     ],
-    keyFindings: [
-      'Retail media is absorbing budgets formerly reserved for linear TV.',
-      'Attribution clarity comes with creative and data constraints.',
-      'Smart CMOs keep an owned brand surface outside retailer walls.',
+    "hero": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1280&q=80",
+    "heroAlt": "Studio microphone for a podcast recording",
+    "heroCredit": "Unsplash",
+    "body": [
+      {
+        "type": "p",
+        "text": "Consider a household that buys the same coffee each week. On Thursday the supermarket app displays a sponsored tile for that coffee. On Friday the bag goes into the basket. The sequence is easy to document. The difficult part is working out what would have happened without the tile."
+      },
+      {
+        "type": "p",
+        "text": "For a coffee brand, that distinction changes the next buy. Paying to remind an existing customer may make sense if a rival is offering a steep discount. It is a strange way to judge a campaign intended to win new households."
+      },
+      {
+        "type": "h2",
+        "text": "Two answers from the same baskets"
+      },
+      {
+        "type": "p",
+        "text": "Take a hypothetical test with two comparable groups of 10,000 customers assigned at random. In the group eligible for the ad, 420 buy the coffee. In the group held out, 400 do. The observed gap is 20 purchases, or 0.2 percentage points."
+      },
+      {
+        "type": "p",
+        "text": "That small difference could easily reflect chance. Before expanding the buy, ask for the uncertainty around the estimate, how long the test ran and whether the groups saw the same shelf price."
+      },
+      {
+        "type": "p",
+        "text": "Then split out people who bought the coffee last month. If regulars account for most of the orders, the next experiment might be a trial pack aimed at households that usually buy tea."
+      },
+      {
+        "type": "h2",
+        "text": "Questions for the media buyer"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Agree on a repeat-purchase window before launch.",
+          "Compare the same offer at the same price."
+        ]
+      }
     ],
-    ourTake:
-      'Retail media is powerful. It is also a landlord. Act like a tenant with an exit plan.',
-    agencyCta: { label: 'Find digital marketing agencies', to: '/agency/digital-marketing' },
+    "keyFindings": [],
+    "ourTake": "The most revealing slide may be the one showing what shoppers bought when the brand paid for no placement at all.",
+    "agencyCta": {
+      "label": "Find digital marketing agencies",
+      "to": "/agency/digital-marketing"
+    },
+    "verificationStatus": "editorial-analysis"
   },
   {
-    slug: 'shopify-checkout-extensibility-brands',
-    title: 'DTC Brand Systems Are Being Rebuilt Around Shopify Checkout Apps',
-    excerpt:
-      'Custom thank-you pages and post-purchase upsells are no longer plugin hacks — they are brand theater at the moment of highest intent.',
-    read: '5 min read',
-    ago: '9 hours ago',
-    published: 'Aug 26, 2026',
-    author: 'Ru Reid',
-    authorBio: 'Ru covers consumer tech brands and product-led marketing.',
-    category: 'eCommerce',
-    topics: ['ecommerce', 'design', 'tech', 'marketing'],
-    hero: '/designsworklife/images/pixabay/adult-1850177_1280.jpg',
-    heroAlt: 'Person shopping with a credit card',
-    heroCredit: 'Photo via Pixabay',
-    body: [
-      {
-        type: 'p',
-        text: 'Checkout used to be a conversion tunnel brands feared touching. Extensibility turns it into a designed chapter: loyalty enrollment, bundling, and editorial storytelling without bouncing users to a third-party upsell app.',
-      },
-      {
-        type: 'image',
-        src: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1280&q=80',
-        alt: 'Product still life suggesting premium ecommerce',
-        caption: 'Post-purchase is now part of the brand system. Image: Pixabay',
-      },
-      {
-        type: 'ul',
-        items: [
-          'Map brand voice into checkout microcopy, not only PDP headlines.',
-          'Use thank-you pages for education, not only coupons.',
-          'Measure second-order AOV, not only first-purchase conversion.',
-        ],
-      },
+    "slug": "shopify-checkout-extensibility-brands",
+    "title": "Where Should a Shopify Store Ask About Gift Wrapping?",
+    "excerpt": "A shopper wants one of three items wrapped. A single checkbox at checkout leaves the warehouse guessing.",
+    "read": "1 min read",
+    "ago": "",
+    "published": "Aug 26, 2026",
+    "author": "DesignsWorkLife Editorial Desk",
+    "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
+    "category": "eCommerce",
+    "topics": [
+      "ecommerce",
+      "design",
+      "tech",
+      "marketing"
     ],
-    keyFindings: [
-      'Checkout is becoming a design surface, not a payment form.',
-      'DTC brands are consolidating post-purchase journeys into owned UX.',
-      'Extensibility reduces plugin sprawl when governed like a design system.',
+    "hero": "/designsworklife/images/pixabay/adult-1850177_1280.jpg",
+    "heroAlt": "Person shopping with a credit card",
+    "heroCredit": "Pixabay",
+    "body": [
+      {
+        "type": "p",
+        "text": "Imagine an order containing a birthday mug, a packet of coffee and a replacement lid. The mug is going to a friend. The rest is for the buyer. A checkout prompt asks “Make this a gift?” and offers space for a note."
+      },
+      {
+        "type": "p",
+        "text": "The buyer ticks yes and types a message. At the packing bench, someone now has to decide whether to wrap the whole order, leave out the receipt or call the customer. Every field was completed correctly."
+      },
+      {
+        "type": "h2",
+        "text": "Follow the note to the packing bench"
+      },
+      {
+        "type": "p",
+        "text": "For a Shopify merchant sketching a new flow, the first prototype could be a paper packing slip. Put a gift flag beside the mug, print the message underneath it and show the wrapping fee once. Ask a colleague to pack the order using only that sheet."
+      },
+      {
+        "type": "p",
+        "text": "Work backward to the cart. A link below each item gives shoppers a place to choose wrapping while they can still see the products. The final review can summarize the selection without asking the question twice."
+      },
+      {
+        "type": "p",
+        "text": "Now remove the mug. If the charge or greeting survives, the option has been attached to the wrong thing. A second test with two identical mugs will reveal whether the design handles quantities."
+      },
+      {
+        "type": "h2",
+        "text": "Before accepting a gift order"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Show which item carries the wrapping charge.",
+          "Check that removing the item also removes its note."
+        ]
+      }
     ],
-    ourTake:
-      'If your brand ends at “Place order,” you abandoned the customer at the altar.',
-    agencyCta: { label: 'Find ecommerce agencies', to: '/agency/ecommerce' },
+    "keyFindings": [],
+    "ourTake": "The packing slip is a surprisingly good prototype for checkout. It exposes ambiguity while a change still costs a sheet of paper.",
+    "agencyCta": {
+      "label": "Find ecommerce agencies",
+      "to": "/agency/ecommerce"
+    },
+    "verificationStatus": "editorial-analysis"
   },
   {
-    slug: 'holding-company-ai-lab-reorg',
-    title: 'The Standalone AI Lab Is Disappearing Inside Holding Companies',
-    excerpt:
-      'After a year of center-of-excellence theater, networks are embedding model ops inside accounts. The pitch: less demo, more delivery.',
-    read: '5 min read',
-    ago: '11 hours ago',
-    published: 'Aug 25, 2026',
-    author: 'Roberto Orosa',
-    authorBio: 'Roberto covers brand launches and agency market moves.',
-    category: 'Agencies',
-    topics: ['agencies', 'tech', 'business', 'advertising'],
-    hero: 'https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=1280&q=80',
-    heroAlt: 'Abstract AI visualization',
-    heroCredit: 'Photo via Pixabay',
-    body: [
-      {
-        type: 'p',
-        text: 'Central AI labs made great keynotes and mediocre timelines. Networks are now attaching prompt engineers and data stewards to account pods — accepting that AI work only sticks when it lives next to the brief.',
-      },
-      {
-        type: 'image',
-        src: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1280&q=80',
-        alt: 'Modern office collaboration',
-        caption: 'Embedding beats showcasing. Image: Pixabay',
-      },
-      {
-        type: 'h2',
-        text: 'What independent shops should watch',
-      },
-      {
-        type: 'ul',
-        items: [
-          'Clients will ask who touches the model on their account, not who owns the lab.',
-          'Governance and brand safety will matter more than novelty demos.',
-          'Boutiques can compete by specializing in one workflow end-to-end.',
-        ],
-      },
+    "slug": "holding-company-ai-lab-reorg",
+    "title": "An Agency AI Lab Meets a Friday Packaging Deadline",
+    "excerpt": "One label, twelve markets and a last-minute ingredient change put the division of work between a central lab and a client team to the test.",
+    "read": "1 min read",
+    "ago": "",
+    "published": "Aug 25, 2026",
+    "author": "DesignsWorkLife Editorial Desk",
+    "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
+    "category": "Agencies",
+    "topics": [
+      "agencies",
+      "tech",
+      "business",
+      "advertising"
     ],
-    keyFindings: [
-      'Network AI strategy is shifting from central labs to embedded pods.',
-      'Clients want accountable delivery, not innovation theater.',
-      'Specialist independents still have room if they own a full workflow.',
+    "hero": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=1280&q=80",
+    "heroAlt": "Abstract AI visualization",
+    "heroCredit": "Unsplash",
+    "body": [
+      {
+        "type": "p",
+        "text": "At four on Friday a client sends a new ingredient list. The agency has twelve layouts in progress. A central team has built a tool that can compare versions of a document, but the account designer knows that one market uses a different product name and another has already approved a local exception."
+      },
+      {
+        "type": "p",
+        "text": "Sending the entire job to the lab means explaining those exceptions under time pressure. Asking every designer to build an independent comparison method leaves the producer with twelve different definitions of “checked.”"
+      },
+      {
+        "type": "h2",
+        "text": "Give the lab a deliberately bad file"
+      },
+      {
+        "type": "p",
+        "text": "Before the next release, prepare a pair of sample labels. Move a line break, delete a word and swap two numbers. Have the lab show what its tool flags, what it ignores and what happens when a file cannot be read."
+      },
+      {
+        "type": "p",
+        "text": "The account team can then annotate the result against the client’s approved copy. A designer who knows the local pack should be able to mark an intentional difference without hiding it from the final reviewer."
+      },
+      {
+        "type": "p",
+        "text": "Keep the marked-up pair for the next tool change. A faster comparison is of little comfort if last month’s missing word now gets through."
+      },
+      {
+        "type": "h2",
+        "text": "A small acceptance test"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Include an unreadable file in the rehearsal.",
+          "Give each exception a named reviewer."
+        ]
+      }
     ],
-    ourTake:
-      'The second AI reorg always looks like the first — until someone measures shipped work.',
-    agencyCta: { label: 'Explore digital agencies', to: '/agency/digital-marketing' },
+    "keyFindings": [],
+    "ourTake": "The most useful shared resource may be a folder of mistakes the agency has already paid to find once.",
+    "agencyCta": {
+      "label": "Explore digital agencies",
+      "to": "/agency/digital-marketing"
+    },
+    "verificationStatus": "editorial-analysis"
   },
   {
-    slug: 'museum-digital-exhibition-ux',
-    title: 'Product Designers Are Quietly Redrawing the Museum Visit',
-    excerpt:
-      'Ticketing, wayfinding, and collection apps are merging into one visitor OS — and cultural institutions are finally budgeting like product orgs.',
-    read: '5 min read',
-    ago: '14 hours ago',
-    published: 'Aug 25, 2026',
-    author: 'Lana Beciragic',
-    authorBio: 'Lana writes about design systems in public and cultural sectors.',
-    category: 'Design',
-    topics: ['design', 'tech', 'creative', 'business'],
-    hero: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1280&q=80',
-    heroAlt: 'Modern architectural interior',
-    heroCredit: 'Photo via Pixabay',
-    body: [
-      {
-        type: 'p',
-        text: 'A blockbuster show used to mean posters and an audio guide. Now it means a coherent product: timed entry, accessibility layers, AR labels, and membership conversion after the gift shop.',
-      },
-      {
-        type: 'image',
-        src: 'https://cdn.stocksnap.io/img-thumbs/960w/7B52AC0C5F.jpg',
-        alt: 'A visitor standing alone in front of framed paintings in a gallery',
-        caption: 'Culture brands are learning product roadmaps. Image: StockSnap',
-      },
-      {
-        type: 'ul',
-        items: [
-          'Unify ticketing and content CMS or accept a fractured visitor journey.',
-          'Design for school groups and solo tourists in the same IA.',
-          'Treat post-visit email as exhibition design, not CRM leftovers.',
-        ],
-      },
+    "slug": "museum-digital-exhibition-ux",
+    "title": "The Museum Ticket That Disappears at the Entrance",
+    "excerpt": "A digital exhibition begins on the pavement, where a visitor with a timed booking is trying to find the right door.",
+    "read": "1 min read",
+    "ago": "",
+    "published": "Aug 25, 2026",
+    "author": "DesignsWorkLife Editorial Desk",
+    "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
+    "category": "Design",
+    "topics": [
+      "design",
+      "tech",
+      "creative",
+      "business"
     ],
-    keyFindings: [
-      'Cultural institutions are adopting product-design hiring patterns.',
-      'Visitor experience is consolidating across apps and physical wayfinding.',
-      'Membership growth depends on digital continuity after the visit.',
+    "hero": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1280&q=80",
+    "heroAlt": "Modern architectural interior",
+    "heroCredit": "Unsplash",
+    "body": [
+      {
+        "type": "p",
+        "text": "Picture a family arriving at a museum ten minutes before its slot. The confirmation email opens a website. The website asks for a login. The password reset lands in a different inbox. Above the main steps, a sign directs pushchairs to a side entrance."
+      },
+      {
+        "type": "p",
+        "text": "The exhibition team may have spent months building an interactive gallery. The family’s first encounter with it is a queue moving faster than the password email."
+      },
+      {
+        "type": "h2",
+        "text": "Walk the route with a borrowed phone"
+      },
+      {
+        "type": "p",
+        "text": "Give a colleague the booking confirmation and start across the street. Ask them to find the accessible entrance, show the tickets for the entire party and tell you when the last admission is. Repeat with a weak connection and enlarged text."
+      },
+      {
+        "type": "p",
+        "text": "A short confirmation containing the date, door, booking reference and a ticket that can be saved ahead of time would solve several of those problems. A text description of the route can help even when a map tile fails to load."
+      },
+      {
+        "type": "p",
+        "text": "Inside, the priorities change. The first screen after admission could point to lockers and the start of the exhibition. A membership offer can wait until the visitor has seen enough to decide whether to come back."
+      },
+      {
+        "type": "h2",
+        "text": "Details worth testing outside"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Check the route from the nearest transit stop.",
+          "Try retrieving every ticket with poor reception."
+        ]
+      }
     ],
-    ourTake:
-      'The best museum website is not a brochure. It is the lobby that never closes.',
-    agencyCta: { label: 'Find UX agencies', to: '/agency/ui-ux-design' },
+    "keyFindings": [],
+    "ourTake": "A visitor who puts the phone away at the gallery door may have had an excellent digital experience.",
+    "agencyCta": {
+      "label": "Find UX agencies",
+      "to": "/agency/ui-ux-design"
+    },
+    "verificationStatus": "editorial-analysis"
   },
   {
-    slug: 'independent-creative-director-interview',
-    title: 'Interview: Going Independent Without Scaling Down the Ambition',
-    excerpt:
-      'How one creative director rebuilt a practice around fewer clients, sharper craft, and contracts that protect idea ownership.',
-    read: '6 min read',
-    ago: '1 day ago',
-    published: 'Aug 25, 2026',
-    author: 'Karen Sosoban',
-    authorBio: 'Karen leads editorial interviews with agency founders and creative directors.',
-    category: 'Interviews',
-    topics: ['interviews', 'creative', 'agencies', 'advertising'],
-    hero: '/designsworklife/images/pixabay/woman-2564660_1280.jpg',
-    heroAlt: 'Creative professional with phone',
-    heroCredit: 'Photo via Pixabay',
-    body: [
-      {
-        type: 'p',
-        text: 'Leaving a holding company is easy to romanticize. Surviving the second year — with payroll, pitches, and IP clauses — is the real story. This interview maps the unglamorous mechanics.',
-      },
-      {
-        type: 'quote',
-        text: 'I did not leave to do smaller work. I left to stop doing work that only existed to win the next pitch.',
-      },
-      {
-        type: 'image',
-        src: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1280&q=80',
-        alt: 'Small team collaboration',
-        caption: 'Ambition scales with clarity, not headcount. Image: Pixabay',
-      },
-      {
-        type: 'ul',
-        items: [
-          'Price for thinking days, not only production hours.',
-          'Write kill fees before the mood board romance begins.',
-          'Keep one speculative outlet so the portfolio stays alive.',
-        ],
-      },
+    "slug": "independent-creative-director-interview",
+    "title": "The First Client an Independent Creative Director Should Turn Down",
+    "excerpt": "A six-week commission looks big enough to launch a studio. The payment schedule tells a different story.",
+    "read": "1 min read",
+    "ago": "",
+    "published": "Aug 25, 2026",
+    "author": "DesignsWorkLife Editorial Desk",
+    "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
+    "category": "Analysis",
+    "topics": [
+      "creative",
+      "agencies",
+      "advertising"
     ],
-    keyFindings: [
-      'Independents are renegotiating IP and speculative pitch norms.',
-      'Craft-focused shops are winning by declining misaligned RFPs.',
-      'Sustainability depends on contract design as much as creative taste.',
+    "hero": "/designsworklife/images/pixabay/woman-2564660_1280.jpg",
+    "heroAlt": "Creative professional with phone",
+    "heroCredit": "Pixabay",
+    "body": [
+      {
+        "type": "p",
+        "text": "Imagine leaving an agency with a signed commission for $24,000. Half the fee will go to a photographer, a retoucher and a small production crew. They need paying during the shoot. The client pays only after final approval."
+      },
+      {
+        "type": "p",
+        "text": "On paper the difference is $12,000 before overhead and the director’s own time. In the bank account the project can be $12,000 underwater before the first invoice is due. A delayed approval stretches that gap without changing a single figure in the proposal."
+      },
+      {
+        "type": "h2",
+        "text": "Move the conversation to the calendar"
+      },
+      {
+        "type": "p",
+        "text": "Write each outgoing payment on its actual date. Beside it put the earliest date the client can pay under its normal process. Include the week needed to set up a new supplier if that step is still outstanding."
+      },
+      {
+        "type": "p",
+        "text": "There are several ways to reshape the job. The client might book the crew directly. A paid development phase could cover the first round of concepts. A smaller shoot could wait until the purchase order arrives."
+      },
+      {
+        "type": "p",
+        "text": "If none works, declining early gives the producer time to find a studio with the capacity to carry the cost. That is a better ending than calling a freelancer on payday to ask for another month."
+      },
+      {
+        "type": "h2",
+        "text": "Before reserving a crew"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Separate the fee from production expenses.",
+          "Confirm who can approve the final invoice."
+        ]
+      }
     ],
-    ourTake:
-      'Freedom is a pricing model. Everything else is a vibe.',
-    agencyCta: { label: 'Browse creative agencies', to: '/agency/creative' },
+    "keyFindings": [],
+    "ourTake": "A job can be profitable over six months and impossible to finance on Friday.",
+    "agencyCta": {
+      "label": "Browse creative agencies",
+      "to": "/agency/creative"
+    },
+    "verificationStatus": "editorial-analysis"
   },
   {
-    slug: 'b2b-podcast-agency-margins',
-    title: 'Podcast Recap: What AI Subscriptions Are Doing to Agency Margins',
-    excerpt:
-      'Software seats, training time, and client expectations are colliding. Operators share what they are cutting — and what they refuse to automate.',
-    read: '5 min read',
-    ago: '1 day ago',
-    published: 'Aug 24, 2026',
-    author: 'Nikola Djuric',
-    authorBio: 'Nikola hosts agency and brand conversations for DesignsWorkLife.',
-    category: 'Podcast',
-    topics: ['podcast', 'agencies', 'business', 'tech'],
-    hero: '/designsworklife/images/pixabay/startup-593341_1280.jpg',
-    heroAlt: 'Laptop and notebook for business planning',
-    heroCredit: 'Photo via Pixabay',
-    body: [
-      {
-        type: 'p',
-        text: 'AI promised leverage. Operators report a different spreadsheet: more seats, more review layers, and clients who want AI discounts without AI quality loss.',
-      },
-      {
-        type: 'image',
-        src: 'https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1280&q=80',
-        alt: 'Operators in a meeting',
-        caption: 'Margin is a culture decision dressed as a finance one. Image: Pixabay',
-      },
-      {
-        type: 'ul',
-        items: [
-          'Track tool cost per deliverable, not per employee.',
-          'Protect senior review time — that is where brand risk lives.',
-          'Productize one AI-assisted offer instead of discounting everything.',
-        ],
-      },
+    "slug": "b2b-podcast-agency-margins",
+    "title": "Where an Agency’s AI Time Savings Go After the First Draft",
+    "excerpt": "A faster first cut can leave a production team with a longer review queue. A sample timesheet shows where the hours go.",
+    "read": "1 min read",
+    "ago": "",
+    "published": "Aug 24, 2026",
+    "author": "DesignsWorkLife Editorial Desk",
+    "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
+    "category": "Analysis",
+    "topics": [
+      "agencies",
+      "business",
+      "tech"
     ],
-    keyFindings: [
-      'AI tooling is raising operating costs before it raises margins.',
-      'Clients expect efficiency discounts faster than quality gains appear.',
-      'Successful shops productize AI workflows rather than blanket discounting.',
+    "hero": "/designsworklife/images/pixabay/startup-593341_1280.jpg",
+    "heroAlt": "Laptop and notebook for business planning",
+    "heroCredit": "Pixabay",
+    "body": [
+      {
+        "type": "p",
+        "text": "A producer budgets eight hours for an edit and two for review. With a new tool the editor makes a first cut in three hours. The account lead sees five hours to spare and asks for two alternative openings."
+      },
+      {
+        "type": "p",
+        "text": "Each extra opening takes an hour. Three people then spend an hour each choosing between the versions. The editor spends another two hours combining the preferred voiceover with a different opening shot."
+      },
+      {
+        "type": "h2",
+        "text": "Count the people in the room"
+      },
+      {
+        "type": "p",
+        "text": "The revised job uses three hours for the cut, two for alternatives, three for review and two for revisions. That is ten person-hours, exactly the original allowance. The client has seen more options. The studio has recovered no time."
+      },
+      {
+        "type": "p",
+        "text": "Those options might be valuable if the client can test them. If only one film will ever run, a producer might get a better result by using the spare hours to clean up the soundtrack or finish captions earlier."
+      },
+      {
+        "type": "p",
+        "text": "For the next few jobs, separate time spent generating alternatives from time spent resolving them. A single entry called “editing” hides the decision that changed the cost."
+      },
+      {
+        "type": "h2",
+        "text": "What to put on the timesheet"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Count meeting time for each participant.",
+          "Distinguish a testable variant from a discarded draft."
+        ]
+      }
     ],
-    ourTake:
-      'If AI only shows up as a price cut, you trained the market to undervalue you.',
-    agencyCta: { label: 'List your agency', to: '/benefits' },
+    "keyFindings": [],
+    "ourTake": "A discount based on the speed of the first cut is difficult to justify until someone times the last approval.",
+    "agencyCta": {
+      "label": "List your agency",
+      "to": "/benefits"
+    },
+    "verificationStatus": "editorial-analysis"
   },
   {
-    slug: 'luxury-packaging-refill-systems',
-    title: 'Refills Are Coming to Luxury — Without Cheapening the Unboxing',
-    excerpt:
-      'Sustainability briefs used to mean less foil. Now they mean modular vessels, membership refills, and packaging that photographs like heirloom objects.',
-    read: '4 min read',
-    ago: '1 day ago',
-    published: 'Aug 24, 2026',
-    author: 'Coral Cripps',
-    authorBio: 'Coral writes about advertising creative systems and brand IP strategy.',
-    category: 'Design',
-    topics: ['design', 'ecommerce', 'branding', 'creative'],
-    hero: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1280&q=80',
-    heroAlt: 'Premium product packaging aesthetic',
-    heroCredit: 'Photo via Pixabay',
-    body: [
-      {
-        type: 'p',
-        text: 'Refill used to signal thrift. Luxury houses are flipping the cue: the durable vessel is the status object; the consumable is the subscription. Design has to make both feel intentional.',
-      },
-      {
-        type: 'image',
-        src: 'https://cdn.stocksnap.io/img-thumbs/960w/0BZ1W3NNQK.jpg',
-        alt: 'A faceted glass fragrance bottle on a soft pink surface',
-        caption: 'The vessel has to survive being refilled and still read as luxury. Image: StockSnap',
-      },
-      {
-        type: 'ul',
-        items: [
-          'Design the empty vessel as a display object, not a recycling chore.',
-          'Write refill UX that feels concierge, not cafeteria.',
-          'Photograph systems as rituals, not sustainability PSAs.',
-        ],
-      },
+    "slug": "luxury-packaging-refill-systems",
+    "title": "The Second Bottle Is the Real Test of Luxury Packaging",
+    "excerpt": "A refillable perfume bottle has to look good after months on a bathroom shelf. The first unboxing tells a designer very little about that.",
+    "read": "1 min read",
+    "ago": "",
+    "published": "Aug 24, 2026",
+    "author": "DesignsWorkLife Editorial Desk",
+    "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
+    "category": "Design",
+    "topics": [
+      "design",
+      "ecommerce",
+      "branding",
+      "creative"
     ],
-    keyFindings: [
-      'Luxury sustainability is shifting from material swaps to system design.',
-      'Refill memberships need brand theater to avoid feeling cheap.',
-      'Packaging photography is becoming as important as unboxing for circular SKUs.',
+    "hero": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1280&q=80",
+    "heroAlt": "Premium product packaging aesthetic",
+    "heroCredit": "Unsplash",
+    "body": [
+      {
+        "type": "p",
+        "text": "Look closely at a perfume bottle after the first refill. A faint ring may have formed beneath the collar. The lacquer on the cap may carry the mark of a fingernail. The owner may have kept the funnel in a drawer and forgotten which fragrance it belongs to."
+      },
+      {
+        "type": "p",
+        "text": "These small details become part of the object a customer has been asked to keep. A beautiful presentation box spends much of its life out of sight. The joint between the bottle and the pump is handled every time the fragrance runs out."
+      },
+      {
+        "type": "h2",
+        "text": "Prototype the second purchase"
+      },
+      {
+        "type": "p",
+        "text": "Give a tester an empty bottle, its original cap and two similar refill packs. Leave the launch booklet out of the room. Watch which markings they use to identify the match and where they put the cap while both hands are occupied."
+      },
+      {
+        "type": "p",
+        "text": "Try the same exercise over a white cloth with a harmless colored test liquid. A drip that disappears on a studio counter becomes obvious. So does a closure that needs an awkward final twist."
+      },
+      {
+        "type": "p",
+        "text": "The store experience belongs in this test too. A customer carrying a photograph of the old bottle should be able to find the right size without remembering the collection name."
+      },
+      {
+        "type": "h2",
+        "text": "What to inspect after use"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Look for wear around the closure.",
+          "Check whether the refill can be identified without the box."
+        ]
+      }
     ],
-    ourTake:
-      'If refill looks like homework, luxury customers will buy the disposable version again.',
-    agencyCta: { label: 'Find packaging agencies', to: '/agency/packaging-design' },
+    "keyFindings": [],
+    "ourTake": "A well-made refill system gives the owner a reason to keep displaying the oldest part of the product.",
+    "agencyCta": {
+      "label": "Find packaging agencies",
+      "to": "/agency/packaging-design"
+    },
+    "verificationStatus": "editorial-analysis"
   },
   {
-    slug: 'founder-story-boutique-media-agency',
-    title: 'Interview: A 12-Person Media Shop That Refuses to Perform Metrics',
-    excerpt:
-      'A founder on saying no to vanity dashboards, hiring generalists who can write, and why smaller retainers can mean healthier growth.',
-    read: '6 min read',
-    ago: '2 days ago',
-    published: 'Aug 24, 2026',
-    author: 'Karen Sosoban',
-    authorBio: 'Karen leads editorial interviews with agency founders and creative directors.',
-    category: 'Interviews',
-    topics: ['interviews', 'marketing', 'agencies', 'business'],
-    hero: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1280&q=80',
-    heroAlt: 'Founder working at a laptop',
-    heroCredit: 'Photo via Pixabay',
-    body: [
-      {
-        type: 'p',
-        text: 'Growth agency culture often rewards louder charts. This founder built the opposite: narrative reporting, slower hiring, and clients who stay because the story of the numbers makes sense.',
-      },
-      {
-        type: 'image',
-        src: 'https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=1280&q=80',
-        alt: 'Analytics and code on a screen',
-        caption: 'Clarity beats fireworks in the monthly report. Image: Pixabay',
-      },
-      {
-        type: 'ul',
-        items: [
-          'Replace vanity KPIs with decision-ready metrics.',
-          'Hire writers who can brief media, not only post it.',
-          'Publish a public no-list so mismatched RFPs self-select out.',
-        ],
-      },
+    "slug": "founder-story-boutique-media-agency",
+    "title": "The Question a Small Media Agency Should Put Above Its Charts",
+    "excerpt": "A monthly report shows cheaper leads and a quieter sales floor. The first page needs to explain why those two observations can coexist.",
+    "read": "1 min read",
+    "ago": "",
+    "published": "Aug 24, 2026",
+    "author": "DesignsWorkLife Editorial Desk",
+    "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
+    "category": "Analysis",
+    "topics": [
+      "marketing",
+      "agencies",
+      "business"
     ],
-    keyFindings: [
-      'Boutique media shops are differentiating on reporting culture.',
-      'Selective growth can outperform aggressive headcount plans.',
-      'Clients stay longer when they understand the narrative behind spend.',
+    "hero": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1280&q=80",
+    "heroAlt": "Founder working at a laptop",
+    "heroCredit": "Unsplash",
+    "body": [
+      {
+        "type": "p",
+        "text": "Imagine a client who reads the first page of a media report on the train. Cost per lead is down. The charts are green. By lunchtime the sales manager has called to ask why so few people are booking appointments."
+      },
+      {
+        "type": "p",
+        "text": "One possible explanation sits in the form. A required postcode became optional during a landing page refresh. Enquiries from outside the service area now reach the same inbox as local requests. The campaign can buy more names at a lower average cost while the diary stays empty."
+      },
+      {
+        "type": "h2",
+        "text": "Rebuild the first page around the next decision"
+      },
+      {
+        "type": "p",
+        "text": "Start with the number of appointments booked by people the business can actually serve. Show how many leads still await a call. Then mark the date of the form change on the chart. The reader can see why the newest group may need another week before comparison."
+      },
+      {
+        "type": "p",
+        "text": "The agency could test a short service-area note beside the form. The client could ask staff to record why each enquiry stops. Either action gives next month’s meeting something specific to resolve."
+      },
+      {
+        "type": "p",
+        "text": "Keep the channel breakdown available for the person who needs to adjust bids. The owner on the train needs to know whether to change the form today."
+      },
+      {
+        "type": "h2",
+        "text": "Two checks before the meeting"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Compare leads of the same age.",
+          "Separate out-of-area requests from unanswered calls."
+        ]
+      }
     ],
-    ourTake:
-      'The bravest agency product might be a quieter dashboard.',
-    agencyCta: { label: 'Find media agencies', to: '/agency/paid-media-pay-per-click' },
+    "keyFindings": [],
+    "ourTake": "A one-page report earns its place when the client can use it to make a decision before opening the spreadsheet.",
+    "agencyCta": {
+      "label": "Find media agencies",
+      "to": "/agency/paid-media-pay-per-click"
+    },
+    "verificationStatus": "editorial-analysis"
   },
   {
-    slug: 'creator-commerce-storefront-fatigue',
-    title: 'Too Many Storefronts: Creator Commerce Runs Into Its Own Sprawl',
-    excerpt:
-      'Too many link-in-bio shops, too little brand coherence. Platforms are collapsing checkout into content while creators demand fewer tabs.',
-    read: '4 min read',
-    ago: '2 days ago',
-    published: 'Aug 23, 2026',
-    author: 'Ru Reid',
-    authorBio: 'Ru covers consumer tech brands and product-led marketing.',
-    category: 'eCommerce',
-    topics: ['ecommerce', 'marketing', 'tech', 'creative'],
-    hero: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1280&q=80',
-    heroAlt: 'Shopper browsing products',
-    heroCredit: 'Photo via Pixabay',
-    body: [
-      {
-        type: 'p',
-        text: 'Creators are tired of being part-time ops managers. Platforms that win the next phase will hide logistics and surface identity — one coherent storefront, not seven affiliate dashboards.',
-      },
-      {
-        type: 'image',
-        src: 'https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=1280&q=80',
-        alt: 'Audience engaging with content',
-        caption: 'Commerce has to feel like content again. Image: Pixabay',
-      },
-      {
-        type: 'ul',
-        items: [
-          'Audit every selling link for brand consistency.',
-          'Prefer platforms that unify inventory and storytelling.',
-          'Measure trust signals (returns, reviews) as creatively as CTR.',
-        ],
-      },
+    "slug": "creator-commerce-storefront-fatigue",
+    "title": "When a Creator’s Best-Selling Link Goes Stale",
+    "excerpt": "An old kitchen video can keep sending shoppers to a pan that no longer exists. Replacing the link with the newest model can make matters worse.",
+    "read": "1 min read",
+    "ago": "",
+    "published": "Aug 23, 2026",
+    "author": "DesignsWorkLife Editorial Desk",
+    "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
+    "category": "eCommerce",
+    "topics": [
+      "ecommerce",
+      "marketing",
+      "tech",
+      "creative"
     ],
-    keyFindings: [
-      'Creator sellers are consolidating tools after years of stack sprawl.',
-      'Platforms compete on operational simplicity as much as audience size.',
-      'Brand coherence is becoming a conversion variable for influencer shops.',
+    "hero": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1280&q=80",
+    "heroAlt": "Shopper browsing products",
+    "heroCredit": "Unsplash",
+    "body": [
+      {
+        "type": "p",
+        "text": "A viewer pauses a cooking video to see which pan fits inside a small oven. The creator measures it on camera, handle included. Months later the retailer replaces the product with a newer version under the same listing. The handle is longer."
+      },
+      {
+        "type": "p",
+        "text": "From the storefront dashboard the link still works. From the viewer’s kitchen the recommendation has failed. An automatic check for broken pages would miss the change entirely."
+      },
+      {
+        "type": "h2",
+        "text": "Keep a record of what was tested"
+      },
+      {
+        "type": "p",
+        "text": "For products that turn up repeatedly in older videos, save the model number and the reason for recommending it. The pan’s length matters more here than its color. A microphone might depend on a particular connector. A travel bag might hinge on the size of its laptop sleeve."
+      },
+      {
+        "type": "p",
+        "text": "When a product changes, leave the old name visible and explain which part of the recommendation might no longer apply. A replacement the creator has handled can sit beside it with a fresh demonstration."
+      },
+      {
+        "type": "p",
+        "text": "Begin with the old videos that still generate questions. A comment asking whether the lid is included may be the first sign that the retailer quietly changed the bundle."
+      },
+      {
+        "type": "h2",
+        "text": "What deserves a manual check?"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Compare the model number with the one on camera.",
+          "Preserve the feature that made the original useful."
+        ]
+      }
     ],
-    ourTake:
-      'If your storefront needs a tutorial, it is not a storefront — it is a second job.',
-    agencyCta: { label: 'Find ecommerce agencies', to: '/agency/ecommerce' },
+    "keyFindings": [],
+    "ourTake": "A retired listing can still help a shopper if it explains exactly what to look for elsewhere.",
+    "agencyCta": {
+      "label": "Find ecommerce agencies",
+      "to": "/agency/ecommerce"
+    },
+    "verificationStatus": "editorial-analysis"
   },
   {
-    slug: 'city-branding-tourism-boards',
-    title: 'Tourism Boards Are Recruiting Brand Talent Straight From Startups',
-    excerpt:
-      'Place branding is no longer a logo and a tagline. Destinations want content systems, resident diplomacy, and year-round demand shaping.',
-    read: '5 min read',
-    ago: '2 days ago',
-    published: 'Aug 23, 2026',
-    author: 'Lana Beciragic',
-    authorBio: 'Lana writes about design systems in public and cultural sectors.',
-    category: 'Branding',
-    topics: ['branding', 'marketing', 'business', 'creative'],
-    hero: 'https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=1280&q=80',
-    heroAlt: 'City architecture skyline',
-    heroCredit: 'Photo via Pixabay',
-    body: [
-      {
-        type: 'p',
-        text: 'Overtourism backlash forced a rethink: destination brands now speak to residents as hard as visitors. That means strategy roles that look suspiciously like CPG brand management.',
-      },
-      {
-        type: 'image',
-        src: 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1280&q=80',
-        alt: 'Open road suggesting travel',
-        caption: 'Demand shaping beats volume chasing. Image: Pixabay',
-      },
-      {
-        type: 'ul',
-        items: [
-          'Build calendars for shoulder seasons, not only peak weekends.',
-          'Give residents a role in the brand story to reduce backlash.',
-          'Treat neighborhood identity as a product line, not a footnote.',
-        ],
-      },
+    "slug": "city-branding-tourism-boards",
+    "title": "The Residents Just Outside a Tourism Campaign’s Frame",
+    "excerpt": "A photograph of a quiet lane can become directions to someone’s front door. A destination brief should account for what happens once visitors arrive.",
+    "read": "1 min read",
+    "ago": "",
+    "published": "Aug 23, 2026",
+    "author": "DesignsWorkLife Editorial Desk",
+    "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
+    "category": "Branding",
+    "topics": [
+      "branding",
+      "marketing",
+      "business",
+      "creative"
     ],
-    keyFindings: [
-      'Place branding is professionalizing toward consumer-brand operating models.',
-      'Resident relations are now a core tourism KPI.',
-      'Year-round content systems matter more than one-off campaign films.',
+    "hero": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=1280&q=80",
+    "heroAlt": "City architecture skyline",
+    "heroCredit": "Unsplash",
+    "body": [
+      {
+        "type": "p",
+        "text": "In a photograph taken at sunrise, a narrow lane looks like an invitation to wander. At eight it becomes a delivery route. By nine families are walking to school. A tourism campaign built around the sunrise photograph can bring its largest crowd just as the street gets busiest."
+      },
+      {
+        "type": "p",
+        "text": "A location tag adds another complication. The navigation pin may sit at the photographer’s position, on a private step across from the landmark, rather than at the public entrance."
+      },
+      {
+        "type": "h2",
+        "text": "Take the proposed itinerary for a walk"
+      },
+      {
+        "type": "p",
+        "text": "Print the caption and follow the directions at the hour a visitor is likely to arrive. Where would a group stop to take the picture? Can a wheelchair still get past? Is there a public viewpoint a block away with a better angle?"
+      },
+      {
+        "type": "p",
+        "text": "A local shopkeeper might welcome morning trade but need the loading bay clear until ten. That detail can change the suggested route, the timing of a guided walk and the photograph selected for the next edition."
+      },
+      {
+        "type": "p",
+        "text": "After publication, ask residents which corners have become difficult to cross. Those answers give the tourism office a map of effects that booking figures cannot show."
+      },
+      {
+        "type": "h2",
+        "text": "Before tagging a location"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Confirm the pin leads to a public entrance.",
+          "Check the route at the advertised time."
+        ]
+      }
     ],
-    ourTake:
-      'A city brand that only speaks to tourists will eventually be edited by residents.',
-    agencyCta: { label: 'Find branding agencies', to: '/agency/logo-branding' },
+    "keyFindings": [],
+    "ourTake": "The most useful change to a tourism photograph may be taking it from the place where visitors can comfortably stand.",
+    "agencyCta": {
+      "label": "Find branding agencies",
+      "to": "/agency/logo-branding"
+    },
+    "verificationStatus": "editorial-analysis"
   },
   {
-    slug: 'motion-design-brand-guidelines',
-    title: 'Motion Finally Earned a Chapter in the Brand Book. Now What?',
-    excerpt:
-      'Static PDFs cannot govern Reels. Teams are writing tempo, easing, and sound rules so social edits stop improvising the brand.',
-    read: '4 min read',
-    ago: '3 days ago',
-    published: 'Aug 23, 2026',
-    author: 'Coral Cripps',
-    authorBio: 'Coral writes about advertising creative systems and brand IP strategy.',
-    category: 'Creative',
-    topics: ['creative', 'design', 'branding', 'advertising'],
-    hero: 'https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1280&q=80',
-    heroAlt: 'People creating video content',
-    heroCredit: 'Photo via Pixabay',
-    body: [
-      {
-        type: 'p',
-        text: 'If your guidelines stop at logo clearspace, social teams invent a second brand every Thursday. Motion chapters — timing, transitions, sonic cues — are becoming non-negotiable.',
-      },
-      {
-        type: 'image',
-        src: 'https://cdn.stocksnap.io/img-thumbs/960w/OQT16Q7SG7.jpg',
-        alt: 'A camera operator framing a shot on location',
-        caption: 'Motion is a brand asset now, and it needs written rules. Image: StockSnap',
-      },
-      {
-        type: 'ul',
-        items: [
-          'Specify tempo ranges, not only hex codes.',
-          'Provide editable After Effects / CapCut starters tied to the system.',
-          'Review social cuts against motion rules the way you review print proofs.',
-        ],
-      },
+    "slug": "motion-design-brand-guidelines",
+    "title": "A Motion Guide for the Editor With Five Names to Fit",
+    "excerpt": "A lower-third animation looks elegant with a short sample name. Then the production team receives a two-line job title and a list of speakers.",
+    "read": "1 min read",
+    "ago": "",
+    "published": "Aug 23, 2026",
+    "author": "DesignsWorkLife Editorial Desk",
+    "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
+    "category": "Creative",
+    "topics": [
+      "creative",
+      "design",
+      "branding",
+      "advertising"
     ],
-    keyFindings: [
-      'Motion governance is catching up to logo and type systems.',
-      'Social velocity exposed gaps in static-only brand books.',
-      'Sonic and tempo rules reduce off-brand improvisation at scale.',
+    "hero": "https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1280&q=80",
+    "heroAlt": "People creating video content",
+    "heroCredit": "Unsplash",
+    "body": [
+      {
+        "type": "p",
+        "text": "A designer presents an animated name strap. The line sweeps in, a name appears and the whole element slips away just before the cut. In the presentation the guest is “Alex Lee.” The first guest in production has a double surname, an academic title and an organization with a long name."
+      },
+      {
+        "type": "p",
+        "text": "The editor can shrink the type, cut the title or let the strap stay longer. Each option changes the finished film. Without a worked example, another editor on another shift will make a different choice."
+      },
+      {
+        "type": "h2",
+        "text": "Build the awkward version first"
+      },
+      {
+        "type": "p",
+        "text": "Set the longest approved name at the intended mobile size. Break the job description across two lines and let a colleague read it aloud at a comfortable pace. Start timing only when the letters stop moving."
+      },
+      {
+        "type": "p",
+        "text": "Now place the same strap over a speaker who uses their hands and a shot with subtitles. A fixed lower corner may cover the only visible gesture or compete with a translation."
+      },
+      {
+        "type": "p",
+        "text": "Deliver a static version alongside the motion file. It gives the editor a clean option for a short clip and a preview image when the animation cannot play."
+      },
+      {
+        "type": "h2",
+        "text": "Include the difficult frames"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Show a two-line title with subtitles enabled.",
+          "Mark the fully readable part of the animation."
+        ]
+      }
     ],
-    ourTake:
-      'A brand that moves without rules is just content with a logo stuck on.',
-    agencyCta: { label: 'Find motion design agencies', to: '/agency/video-production' },
+    "keyFindings": [],
+    "ourTake": "A good motion guide answers the question an editor would otherwise send at midnight.",
+    "agencyCta": {
+      "label": "Find motion design agencies",
+      "to": "/agency/video-production"
+    },
+    "verificationStatus": "editorial-analysis"
   },
   {
-    slug: 'saas-website-narrative-shift',
-    title: 'The Feature Grid Is Losing Its Place on B2B SaaS Homepages',
-    excerpt:
-      'Buyers skim. The winning pattern: one sharp problem story, proof modules, and a product tour that feels editorial — not a wallpaper of icons.',
-    read: '5 min read',
-    ago: '3 days ago',
-    published: 'Aug 22, 2026',
-    author: 'Roberto Orosa',
-    authorBio: 'Roberto covers brand launches and agency market moves.',
-    category: 'Tech',
-    topics: ['tech', 'design', 'marketing', 'business'],
-    hero: 'https://images.unsplash.com/photo-1504384764586-bb4cdc1707b0?auto=format&fit=crop&w=1280&q=80',
-    heroAlt: 'Startup workspace with laptop',
-    heroCredit: 'Photo via Pixabay',
-    body: [
-      {
-        type: 'p',
-        text: 'Feature grids made sense when buyers compared checklists. Now they compare conviction. Homepages that read like essays with receipts are outperforming icon walls in demo requests.',
-      },
-      {
-        type: 'image',
-        src: 'https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=1280&q=80',
-        alt: 'Code on screen',
-        caption: 'Narrative first, modules second. Image: Pixabay',
-      },
-      {
-        type: 'ul',
-        items: [
-          'Open with the costly problem, not the product category.',
-          'Use customer language in headlines before internal jargon.',
-          'Put interactive product proof above the fold on desktop.',
-        ],
-      },
+    "slug": "saas-website-narrative-shift",
+    "title": "The Software Homepage That Starts With a Failed Delivery",
+    "excerpt": "A dispatch product can advertise route planning, alerts and reporting in three boxes. One missed delivery gives a buyer a way to judge all three.",
+    "read": "1 min read",
+    "ago": "",
+    "published": "Aug 22, 2026",
+    "author": "DesignsWorkLife Editorial Desk",
+    "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
+    "category": "Tech",
+    "topics": [
+      "tech",
+      "design",
+      "marketing",
+      "business"
     ],
-    keyFindings: [
-      'SaaS marketing sites are shifting from feature catalogs to story systems.',
-      'Editorial structure correlates with higher-intent demo traffic.',
-      'Product proof is moving earlier in the page hierarchy.',
+    "hero": "https://images.unsplash.com/photo-1504384764586-bb4cdc1707b0?auto=format&fit=crop&w=1280&q=80",
+    "heroAlt": "Startup workspace with laptop",
+    "heroCredit": "Unsplash",
+    "body": [
+      {
+        "type": "p",
+        "text": "A driver reaches a locked loading bay. The customer has moved the delivery window. The next stop is twenty minutes away and the dispatcher is on another call. This is a useful opening for a software demonstration because the buyer can predict what should happen next."
+      },
+      {
+        "type": "p",
+        "text": "A homepage could show the driver marking the stop unavailable, the dispatcher moving it to the afternoon and the customer receiving a revised estimate. Each screen earns its place by answering a question raised by the last one."
+      },
+      {
+        "type": "h2",
+        "text": "Leave one complication in the demo"
+      },
+      {
+        "type": "p",
+        "text": "What happens if the customer changes the time again while the driver is offline? Showing the pending update gives an operations manager a more useful basis for a conversation than another promise about real-time visibility."
+      },
+      {
+        "type": "p",
+        "text": "A short sequence also gives different buyers a place to branch off. A dispatcher might want the full route view. An IT lead might need to know how updates reach the warehouse system. Put those links beside the relevant frame."
+      },
+      {
+        "type": "p",
+        "text": "Keep the feature table for people comparing vendors. After the delivery story, a row called “offline sync” has a consequence the reader can picture."
+      },
+      {
+        "type": "h2",
+        "text": "Test the story with a dispatcher"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Ask what they would do after the failed stop.",
+          "Compare their expectation with the next screen."
+        ]
+      }
     ],
-    ourTake:
-      'If your homepage needs a legend to explain the icons, you do not have a homepage — you have a sticker sheet.',
-    agencyCta: { label: 'Find web design agencies', to: '/agency/web-design' },
+    "keyFindings": [],
+    "ourTake": "The best detail to keep in a demo is often the one a salesperson would prefer to skip.",
+    "agencyCta": {
+      "label": "Find web design agencies",
+      "to": "/agency/web-design"
+    },
+    "verificationStatus": "editorial-analysis"
   },
   {
-    slug: 'agency-new-business-podcast-rfp',
-    title: 'Podcast: Sorting Real Opportunities From AI-Generated RFPs',
-    excerpt:
-      'Procurement teams are generating longer questionnaires overnight. Agency BD leaders share triage rules that protect senior time.',
-    read: '5 min read',
-    ago: '3 days ago',
-    published: 'Aug 22, 2026',
-    author: 'Nikola Djuric',
-    authorBio: 'Nikola hosts agency and brand conversations for DesignsWorkLife.',
-    category: 'Podcast',
-    topics: ['podcast', 'agencies', 'business', 'marketing'],
-    hero: 'https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1280&q=80',
-    heroAlt: 'Notebook and planning materials',
-    heroCredit: 'Photo via Pixabay',
-    body: [
-      {
-        type: 'p',
-        text: 'RFPs got longer while win rates got thinner. Our guests outlined a ruthless intake: score for fit in 20 minutes, decline politely, and only staff pitches that change the firm’s trajectory.',
-      },
-      {
-        type: 'image',
-        src: 'https://images.unsplash.com/photo-1561070791-36c11767b26a?auto=format&fit=crop&w=1280&q=80',
-        alt: 'Business development meeting',
-        caption: 'Triage is a creative act. Image: Pixabay',
-      },
-      {
-        type: 'ul',
-        items: [
-          'Publish qualification criteria on your site to reduce junk inbound.',
-          'Cap speculative hours per quarter like a real budget.',
-          'Use AI to draft declines and research — not to invent chemistry you do not have.',
-        ],
-      },
+    "slug": "agency-new-business-podcast-rfp",
+    "title": "Should an Agency Spend Its Last Free Week on This Pitch?",
+    "excerpt": "A request for proposals lands just before a client launch. The first calculation is how much work the pitch displaces.",
+    "read": "1 min read",
+    "ago": "",
+    "published": "Aug 22, 2026",
+    "author": "DesignsWorkLife Editorial Desk",
+    "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
+    "category": "Analysis",
+    "topics": [
+      "agencies",
+      "business",
+      "marketing"
     ],
-    keyFindings: [
-      'AI-generated RFPs are increasing volume without increasing fit.',
-      'Winning shops protect senior hours with explicit triage rules.',
-      'Public qualification criteria can reduce mismatched pursuits.',
+    "hero": "https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1280&q=80",
+    "heroAlt": "Notebook and planning materials",
+    "heroCredit": "Unsplash",
+    "body": [
+      {
+        "type": "p",
+        "text": "A strategist opens a brief asking for a positioning idea, sample creative and a twelve-month plan by Friday. The agency has a free week on the studio calendar. Its strategy lead, however, is due at a client workshop on Wednesday."
+      },
+      {
+        "type": "p",
+        "text": "That distinction matters. Five available desks cannot replace the person who has to interpret the research. Moving the workshop means asking a paying client to absorb part of the cost of the pitch."
+      },
+      {
+        "type": "h2",
+        "text": "Price the smallest credible response"
+      },
+      {
+        "type": "p",
+        "text": "Suppose a response needs 20 hours of strategy, 32 of design and eight of production. At an illustrative internal cost of $75 an hour, the team would spend $4,500 before travel or external research. That figure belongs beside the expected project margin, not just the contract value."
+      },
+      {
+        "type": "p",
+        "text": "Before assigning the work, ask the buyer who will evaluate it, whether the budget has been approved and which parts of the brief are still open to discussion. A short call might reveal that an existing case study answers the main question."
+      },
+      {
+        "type": "p",
+        "text": "If the buyer needs speculative work the team cannot deliver well this week, offer a narrower response with a clear date. A prompt decline also gives the buyer time to invite another studio."
+      },
+      {
+        "type": "h2",
+        "text": "What the calendar hides"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Identify the specialist every response depends on.",
+          "Include production and review hours in the estimate."
+        ]
+      }
     ],
-    ourTake:
-      'Saying no faster is the new competitive advantage in agency new business.',
-    agencyCta: { label: 'Get matched with agencies', to: '/marketplace/project-brief' },
+    "keyFindings": [],
+    "ourTake": "A free week is worth very little when the person needed on day one is already committed.",
+    "agencyCta": {
+      "label": "Get matched with agencies",
+      "to": "/marketplace/project-brief"
+    },
+    "verificationStatus": "editorial-analysis"
   },
   {
-    slug: 'print-still-matters-direct-mail',
-    title: 'Dimensional Mail Made a Comeback While Nobody Was Watching',
-    excerpt:
-      'Inbox chaos made tactile mail feel premium again. The playbook: small lists, high craft, and QR journeys that respect the object.',
-    read: '4 min read',
-    ago: '4 days ago',
-    published: 'Aug 22, 2026',
-    author: 'Lana Beciragic',
-    authorBio: 'Lana writes about design systems in public and cultural sectors.',
-    category: 'Design',
-    topics: ['design', 'marketing', 'ecommerce', 'creative'],
-    hero: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=1280&q=80',
-    heroAlt: 'Printed books and paper materials',
-    heroCredit: 'Photo via Pixabay',
-    body: [
-      {
-        type: 'p',
-        text: 'Dimensional mail is expensive per piece and cheap per memory. Brands using it well treat print as a VIP channel, not a spray-and-pray relic.',
-      },
-      {
-        type: 'image',
-        src: 'https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=1280&q=80',
-        alt: 'Premium product unboxing vibe',
-        caption: 'Craft is the targeting. Image: Pixabay',
-      },
-      {
-        type: 'ul',
-        items: [
-          'Start with customers who already love you, not cold lists.',
-          'Design the open as a ritual with a clear next digital step.',
-          'Measure assisted conversions, not only same-day QR spikes.',
-        ],
-      },
+    "slug": "print-still-matters-direct-mail",
+    "title": "A Direct Mail Piece Worth Keeping Beside the Till",
+    "excerpt": "A printed size guide can help a retailer place a repeat order months after a sales visit. Designing for that second use changes what goes in the envelope.",
+    "read": "1 min read",
+    "ago": "",
+    "published": "Aug 22, 2026",
+    "author": "DesignsWorkLife Editorial Desk",
+    "authorBio": "DesignsWorkLife publishes analysis of design, media and brand strategy.",
+    "category": "Design",
+    "topics": [
+      "design",
+      "marketing",
+      "ecommerce",
+      "creative"
     ],
-    keyFindings: [
-      'Print is returning as a high-touch loyalty tool for DTC brands.',
-      'Small, crafted drops outperform mass catalogs in brand lift.',
-      'QR journeys must honor the physical object’s pacing.',
+    "hero": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=1280&q=80",
+    "heroAlt": "Printed books and paper materials",
+    "heroCredit": "Unsplash",
+    "body": [
+      {
+        "type": "p",
+        "text": "Imagine a supplier selling paper bags to independent bakeries. Its catalogue lists widths, depths and paper weights. A shop owner trying to pack a tall cake box has a simpler question. Will the handles close over the lid?"
+      },
+      {
+        "type": "p",
+        "text": "A sample bag folded around a flat measuring card can answer that question at the counter. The owner can try an actual box, mark the size that fits and leave the card where the next shift will find it."
+      },
+      {
+        "type": "h2",
+        "text": "Design the part that stays behind"
+      },
+      {
+        "type": "p",
+        "text": "Print the reorder code on the card and the bag. Put the dimensions along the edges where someone can compare them with a box. Leave space for the shop’s own shorthand, such as “six pastries” or “large birthday cake.”"
+      },
+      {
+        "type": "p",
+        "text": "Before paying for a large run, send a small batch to shops with different counter layouts. Ask where the card ended up a week later. A card pinned beside the phone may need larger type. One kept in a drawer might need a visible tab."
+      },
+      {
+        "type": "p",
+        "text": "Compare reorders with a similar group that received the usual catalogue. Include packing labor and postage when deciding whether another mailing is worthwhile."
+      },
+      {
+        "type": "h2",
+        "text": "Check the physical sample"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Test the handles with a filled box.",
+          "Make the reorder code legible after folding."
+        ]
+      }
     ],
-    ourTake:
-      'When everything is a notification, paper becomes a luxury medium again.',
-    agencyCta: { label: 'Find print design agencies', to: '/agency/print-design' },
-  },
+    "keyFindings": [],
+    "ourTake": "A piece of print has a better chance of staying in the shop when the afternoon shift can use it without meeting the salesperson.",
+    "agencyCta": {
+      "label": "Find print design agencies",
+      "to": "/agency/print-design"
+    },
+    "verificationStatus": "editorial-analysis"
+  }
 ]

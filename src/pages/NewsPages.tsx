@@ -11,8 +11,8 @@ const newsSubnav = [
 
 const newsLandingNav = [
   { label: 'Latest', to: '/news' }, { label: 'Brands', to: '/news/topic/branding' },
-  { label: 'Agencies', to: '/news/topic/agencies' }, { label: 'Influencers', to: '/news/topic/interviews' },
-  { label: 'AI', to: '/news/topic/tech' }, { label: 'Creative', to: '/news/topic/creative' },
+  { label: 'Agencies', to: '/news/topic/agencies' }, { label: 'Interviews', to: '/news/topic/interviews' },
+  { label: 'AI', to: '/news/topic/ai' }, { label: 'Creative', to: '/news/topic/creative' },
   { label: 'Marketing', to: '/news/topic/marketing' }, { label: 'Ecommerce', to: '/news/topic/ecommerce' },
   { label: 'Tech', to: '/news/topic/tech' },
 ]
@@ -124,7 +124,7 @@ function NewsArchive({ articles, title, defaultSkip = 0 }: { articles: NewsArtic
         <label className="news-search-field"><span>Search news</span><span className="news-search-control"><input type="search" value={query} onChange={(event) => { setQuery(event.target.value); setVisibleCount(8) }} placeholder="Brands, AI, campaigns…" />{query && <button type="button" onClick={() => setQuery('')} aria-label="Clear news search">×</button>}</span></label>
       </div>
       <div className="news-latest-list">
-        {visible.map((item) => <Link className="news-latest-item" key={item.slug} to={`/news/${item.slug}`}><img src={item.hero} alt={item.heroAlt} loading="lazy" /><div><span className="news-category">{item.category}</span><h3>{item.title}</h3><p>{item.excerpt}</p><span className="meta">By {item.author} · {item.ago} · {item.read}</span></div></Link>)}
+        {visible.map((item) => <Link className="news-latest-item" key={item.slug} to={`/news/${item.slug}`}><img src={item.hero} alt={item.heroAlt} loading="lazy" /><div><span className="news-category">{item.category}</span><h3>{item.title}</h3><p>{item.excerpt}</p><span className="meta">By {item.author} · {item.published} · {item.read}</span></div></Link>)}
       </div>
       {visible.length === 0 && <div className="empty news-search-empty"><h3>No articles found</h3><p>Try another brand, topic, or campaign keyword.</p><button className="btn btn-ghost" type="button" onClick={() => setQuery('')}>Clear search</button></div>}
       {remaining > 0 && <button className="btn btn-ghost news-load-more" type="button" onClick={() => setVisibleCount((count) => count + 8)}>Load more <span aria-hidden="true">({remaining})</span></button>}
@@ -150,7 +150,7 @@ export function NewsIndexPage() {
           <div className="news-index-divider" />
           <section className="news-latest-layout">
             <NewsArchive articles={newsArticles} title="Latest News & Trends" defaultSkip={7} />
-            <aside className="news-index-side"><div className="side-card side-promo"><p className="side-promo-title"><strong>Promote</strong> your brand<br />&amp; generate <strong>results</strong></p><p className="side-promo-sub">On DesignsWorkLife</p><Link className="btn btn-primary btn-sm" to="/advertise">Contact us ›</Link></div><div className="side-card"><h3>Trending</h3><ul className="side-list">{newsArticles.slice(0, 6).map((item) => <li key={item.slug}><Link to={`/news/${item.slug}`}><img src={item.hero} alt="" /><span>{item.title}<span className="meta">{item.ago}</span></span></Link></li>)}</ul></div></aside>
+            <aside className="news-index-side"><div className="side-card side-promo"><p className="side-promo-title"><strong>Promote</strong> your brand<br />&amp; generate <strong>results</strong></p><p className="side-promo-sub">On DesignsWorkLife</p><Link className="btn btn-primary btn-sm" to="/advertise">Contact us ›</Link></div><div className="side-card"><h3>Trending</h3><ul className="side-list">{newsArticles.slice(0, 6).map((item) => <li key={item.slug}><Link to={`/news/${item.slug}`}><img src={item.hero} alt="" /><span>{item.title}<span className="meta">{item.published}</span></span></Link></li>)}</ul></div></aside>
           </section>
         </div>
       </main>
@@ -162,17 +162,17 @@ export function NewsIndexPage() {
 export function NewsTopicPage() {
   const { topic = '' } = useParams()
   const meta = newsTopics.find((t) => t.slug === topic)
-  const label = meta?.label ?? topic
+  const label = meta?.label ?? (topic === 'ai' ? 'AI News' : topic)
   const filtered =
     topic === 'latest-news'
       ? newsArticles
       : newsArticles.filter(
-          (n) => n.topics.includes(topic) || n.category.toLowerCase().includes(topic),
+          (n) => n.topics.includes(topic) || n.category.toLowerCase() === topic || (['agency', 'agencies'].includes(topic) && n.topics.some(tag => tag === 'agency' || tag === 'agencies')),
         )
-  const categoryArticles = filtered.length ? filtered : newsArticles
-  const pool = [...categoryArticles, ...newsArticles.filter((item) => !categoryArticles.some((match) => match.slug === item.slug))]
-  const lead = pool[0]
-  const featured = pool.slice(1, 7)
+  const categoryArticles = filtered
+  const lead = filtered[0]
+  if (!lead) return <main className="container"><h1>No stories in this topic yet</h1><Link to="/news">Browse all news</Link></main>
+  const featured = filtered.length > 7 ? filtered.slice(1, 7) : []
 
   return (
     <>
@@ -181,13 +181,13 @@ export function NewsTopicPage() {
       <main className="news-index-main"><div className="container">
         <div className="news-index-crumb">TRENDING BRAND NEWS <span>›</span> {label.toUpperCase()}</div>
         <Link className="news-index-banner" to="/advertise"><strong>TURN INSIGHT INTO MOMENTUM</strong><span>Connect strategy, creative thinking, and measurable brand growth</span><b>EXPLORE OPPORTUNITIES ›</b></Link>
-        <section className="news-feature-matrix" aria-label={`Featured ${label}`}>
+        {featured.length > 0 && <section className="news-feature-matrix" aria-label={`Featured ${label}`}>
           <Link className="news-feature-lead" to={`/news/${lead.slug}`}><img src={lead.hero} alt={lead.heroAlt} /><span className="news-category">{lead.category}</span><h2>{lead.title}</h2><p>{lead.excerpt}</p></Link>
           <div className="news-feature-minor-grid">{featured.map((item) => <Link className="news-feature-minor" key={item.slug} to={`/news/${item.slug}`}><img src={item.hero} alt={item.heroAlt} loading="lazy" /><span className="news-category">{item.category}</span><h3>{item.title}</h3></Link>)}</div>
-        </section>
+        </section>}
         <div className="news-index-divider" />
-        <section className="news-latest-layout"><NewsArchive key={topic} articles={categoryArticles} title={`Latest ${label}`} defaultSkip={1} />
-          <aside className="news-index-side"><div className="side-card side-promo"><p className="side-promo-title"><strong>Promote</strong> your brand<br />&amp; generate <strong>results</strong></p><p className="side-promo-sub">On DesignsWorkLife</p><Link className="btn btn-primary btn-sm" to="/advertise">Contact us ›</Link></div><div className="side-card"><h3>Trending in {label}</h3><ul className="side-list">{categoryArticles.slice(0, 6).map((item) => <li key={item.slug}><Link to={`/news/${item.slug}`}><img src={item.hero} alt="" /><span>{item.title}<span className="meta">{item.ago}</span></span></Link></li>)}</ul></div></aside>
+        <section className="news-latest-layout"><NewsArchive key={topic} articles={categoryArticles} title={`Latest ${label}`} defaultSkip={featured.length ? 7 : 0} />
+          <aside className="news-index-side"><div className="side-card side-promo"><p className="side-promo-title"><strong>Promote</strong> your brand<br />&amp; generate <strong>results</strong></p><p className="side-promo-sub">On DesignsWorkLife</p><Link className="btn btn-primary btn-sm" to="/advertise">Contact us ›</Link></div><div className="side-card"><h3>Trending in {label}</h3><ul className="side-list">{categoryArticles.slice(0, 6).map((item) => <li key={item.slug}><Link to={`/news/${item.slug}`}><img src={item.hero} alt="" /><span>{item.title}<span className="meta">{item.published}</span></span></Link></li>)}</ul></div></aside>
         </section>
       </div></main>
     </>
@@ -331,7 +331,7 @@ function ArticleDetail({ article }: { article: NewsArticle }) {
                 <span className="meta">Article by </span>
                 <strong>{article.author}</strong>
                 <p className="meta">
-                  Published {article.published} · Updated {article.ago}
+                  Published {article.published}
                 </p>
               </div>
               <div className="article-share">
@@ -454,7 +454,7 @@ function ArticleDetail({ article }: { article: NewsArticle }) {
                   slug={n.slug}
                   title={n.title}
                   excerpt={n.excerpt}
-                  meta={`${n.category} · ${n.ago} · ${n.read}`}
+                  meta={`${n.category} · ${n.published} · ${n.read}`}
                   image={n.hero}
                   imageAlt={n.heroAlt}
                 />
@@ -491,7 +491,7 @@ function ArticleDetail({ article }: { article: NewsArticle }) {
                       <img src={n.hero} alt={n.heroAlt} loading="lazy" />
                       <span>
                         {n.title}
-                        <span className="meta">{n.ago}</span>
+                        <span className="meta">{n.published}</span>
                       </span>
                     </Link>
                   </li>

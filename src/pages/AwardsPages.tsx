@@ -127,7 +127,7 @@ export function BestDesignsPage() {
                 <img className="news-thumb-img" src={n.hero} alt={n.heroAlt} loading="lazy" />
                 <div>
                   <h3>{n.title}</h3>
-                  <div className="meta">{n.ago}</div>
+                  <div className="meta">{n.published}</div>
                 </div>
               </Link>
             ))}
