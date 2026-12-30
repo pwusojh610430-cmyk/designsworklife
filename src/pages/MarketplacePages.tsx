@@ -1,5 +1,4 @@
-import { useState } from 'react'
-import type { FormEvent } from 'react'
+import { SubmissionForm } from '../components/SubmissionForm'
 import { Link } from 'react-router-dom'
 import { agencies, marketplaceProjects } from '../data'
 import { PageHero, Stars } from '../components/Layout'
@@ -9,7 +8,7 @@ export function MarketplaceHomePage() {
     <>
       <PageHero
         title="Marketplace"
-        subtitle="Get Connected With The Right Agency Partner & Receive Proposals for FREE"
+        subtitle="Prepare Your Project Brief & Receive Proposals for FREE"
         crumbs={[{ label: 'Home', to: '/' }, { label: 'Marketplace' }]}
       />
       <section className="section">
@@ -107,13 +106,12 @@ export function MarketplaceFaqsPage() {
             </details>
             <details>
               <summary>How long until I meet agencies?</summary>
-              <p>Typically 7–10 business days after the advisor call and Agreement Form.</p>
+              <p>Meeting dates depend on agency availability. A downloaded draft does not schedule a call.</p>
             </details>
             <details>
               <summary>Must I hire one of the shortlisted agencies?</summary>
               <p>
-                No. You must take an introductory call with each shortlisted agency, but you are not
-                obliged to hire.
+                No. Compare project scope and costs before choosing a partner.
               </p>
             </details>
           </div>
@@ -128,18 +126,11 @@ export function MarketplaceFaqsPage() {
 
 
 export function ProjectBriefPage() {
-  const [sent, setSent] = useState(false)
-
-  function onSubmit(e: FormEvent) {
-    e.preventDefault()
-    setSent(true)
-  }
-
   return (
     <>
       <PageHero
         title="Get Connected With The Right Agency Partner"
-        subtitle="Receive proposals from selected verified US and Global agencies"
+        subtitle="Organize your goals, budget and timeline before contacting agencies."
         crumbs={[
           { label: 'Home', to: '/' },
           { label: 'Marketplace' },
@@ -150,26 +141,21 @@ export function ProjectBriefPage() {
         <div className="container" style={{ display: 'grid', gap: '2rem', gridTemplateColumns: '1.1fr 0.9fr' }}>
           <div className="card">
             <h2>Tell Us About Your Project</h2>
-            <p className="meta">We&apos;ll Find The Best Agencies For You</p>
-            {sent ? (
-              <p style={{ color: 'var(--ok)', fontWeight: 600 }}>
-                Thanks — a DesignsWorkLife advisor will follow up within 1 business day.
-              </p>
-            ) : (
-              <form className="form" onSubmit={onSubmit}>
+            <p className="meta">Project details</p>
+            <SubmissionForm kind="project" label="Send project brief">
                 <div className="form-row">
-                  <label>
+              <label>
                     First Name*
-                    <input required name="first" />
+                    <input name="first" required />
                   </label>
                   <label>
                     Last Name*
-                    <input required name="last" />
+                    <input name="last" required />
                   </label>
                 </div>
                 <label>
                   Work Email*
-                  <input required type="email" name="email" />
+                  <input name="email" required type="email" />
                 </label>
                 <label>
                   Phone
@@ -177,23 +163,23 @@ export function ProjectBriefPage() {
                 </label>
                 <label>
                   Select Budget*
-                  <select required defaultValue="">
+                  <select name="budget" required defaultValue="">
                     <option value="" disabled>
                       Select Budget
                     </option>
-                    <option>Under $15,000</option>
+                    <option>$15,000 or less</option>
                     <option>$15,001 - $25,000</option>
                     <option>$25,001 - $50,000</option>
                     <option>$50,001 - $100,000</option>
                     <option>$100,001 - $250,000</option>
                     <option>$250,001 - $500,000</option>
-                    <option>$500,001 - $1,000,000</option>
+                    <option>$500,001 - $999,999</option>
                     <option>$1,000,000 and up</option>
                   </select>
                 </label>
                 <label>
                   Services Needed*
-                  <select required defaultValue="">
+                  <select name="service" required defaultValue="">
                     <option value="" disabled>
                       Services Needed
                     </option>
@@ -209,21 +195,17 @@ export function ProjectBriefPage() {
                 </label>
                 <label>
                   Project Description*
-                  <textarea required placeholder="Timeline, goals, must-haves…" />
+                  <textarea name="description" required placeholder="Timeline, goals, must-haves…" />
                 </label>
                 <label style={{ fontWeight: 500 }}>
                   <span style={{ display: 'flex', gap: '0.5rem', alignItems: 'center' }}>
-                    <input type="checkbox" /> I&apos;d like to receive occasional insights from DesignsWorkLife.
+                    <input name="newsletter" type="checkbox" /> I&apos;d like to receive occasional insights from DesignsWorkLife.
                   </span>
                 </label>
                 <p className="meta">
-                  By submitting this form, I agree to Terms of Use and Privacy Policy.
+                  Review the <Link to="/terms">Terms of Use</Link> and <Link to="/privacy">Privacy Policy</Link> before sharing project details.
                 </p>
-                <button className="btn btn-primary" type="submit">
-                  SUBMIT
-                </button>
-              </form>
-            )}
+            </SubmissionForm>
           </div>
           <div>
             <div className="hire-steps" style={{ marginBottom: '1.5rem' }}>
@@ -237,13 +219,13 @@ export function ProjectBriefPage() {
                 <div className="step-num" style={{ background: 'var(--purple-soft)', color: 'var(--purple)' }}>
                   2
                 </div>
-                <div>Our experts curate a list of up to 5 most qualified candidate agencies</div>
+                <div>Compare portfolios in the <Link to="/agency">agency directory</Link></div>
               </div>
               <div className="hire-step">
                 <div className="step-num" style={{ background: 'var(--purple-soft)', color: 'var(--purple)' }}>
                   3
                 </div>
-                <div>We connect you with them so you can choose the most suitable partner</div>
+                <div>Share your brief directly with the agencies on your shortlist</div>
               </div>
             </div>
             <div className="card">
@@ -251,11 +233,11 @@ export function ProjectBriefPage() {
               <div className="faq">
                 <details open>
                   <summary>Are there any hidden costs?</summary>
-                  <p>Marketplace matching is free for brands. You only sign an Agreement Form.</p>
+                  <p>Preparing a brief is free. Confirm project fees directly with each agency.</p>
                 </details>
                 <details>
                   <summary>When will I meet agencies?</summary>
-                  <p>After the advisor call and agreement, introductions typically take 7–10 business days.</p>
+                  <p>Meeting dates depend on agency availability. A downloaded draft does not schedule a call.</p>
                 </details>
               </div>
             </div>
@@ -352,8 +334,7 @@ export function BenefitsPage() {
           </p>
           <h2>Personalized Assistance</h2>
           <p>
-            Dedicated representatives help agencies build profiles, upload content, and track visits
-            and leads from a personal dashboard. Contact agencysupport@designsworklife.example.
+            Use the <Link to="/submit-agency">agency form</Link> to prepare your listing details.
           </p>
           <h2>Help Brands Find The Right Fit</h2>
           <p>

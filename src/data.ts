@@ -173,7 +173,7 @@ export const agencies: Agency[] = [
     clients: ['Smithsonian', 'NIH', 'Local DC Brands'],
     overview:
       'Design In DC builds future-ready digital experiences for organizations that need clarity, accessibility, and conversion-focused design across web and product interfaces.',
-    website: '#',
+    website: 'https://designindc.com',
     cover: '/designsworklife/images/pixabay/architecture-1868667_1280.jpg',
     portfolio: [
       { title: 'BioAstra', type: 'Web Design', year: 2026, image: '/designsworklife/images/pixabay/artificial-intelligence-3382507_640.jpg' },
@@ -208,7 +208,7 @@ export const agencies: Agency[] = [
     clients: ['Fortune 500 brands', 'National retailers'],
     overview:
       'Lounge Lizard has helped brands grow online since 1998 with web design, development, and performance marketing built around measurable business outcomes.',
-    website: '#',
+    website: 'https://www.loungelizard.com',
     cover: '/designsworklife/images/pixabay/teamwork-3213924_1280.jpg',
     portfolio: [
       { title: 'Retail Flagship Site', type: 'Web Development', year: 2025, image: '/designsworklife/images/pixabay/living-room-1835923_640.jpg' },
@@ -242,7 +242,7 @@ export const agencies: Agency[] = [
     industries: ['Fintech', 'Crypto', 'SaaS', 'Consumer'],
     clients: ['Sky', 'MakerDAO'],
     overview: 'Clay designs brands and digital products for companies that need distinctive identity systems and high-craft web experiences.',
-    website: '#',
+    website: 'https://clay.global',
     cover: '/designsworklife/images/pixabay/astronomy-1867616_1280.jpg',
     portfolio: [{ title: 'Sky', type: 'Web Design', year: 2025, image: '/designsworklife/images/pixabay/astronomy-1867616_640.jpg' }],
     team: [{ name: 'Studio Lead', role: 'Creative Director' }],
@@ -270,7 +270,7 @@ export const agencies: Agency[] = [
     industries: ['SaaS', 'Technology', 'Data'],
     clients: ['Cazena'],
     overview: 'GoingClear specializes in quiet-confidence SaaS marketing sites for technical buyers who distrust overproduced marketing.',
-    website: '#',
+    website: 'https://goingclear.com',
     cover: '/designsworklife/images/pixabay/code-1839406_1280.jpg',
     portfolio: [{ title: 'Cazena', type: 'Web Design', year: 2025, image: '/designsworklife/images/pixabay/startup-594090_640.jpg' }],
     team: [{ name: 'Product Designer', role: 'Design Lead' }],
@@ -298,7 +298,7 @@ export const agencies: Agency[] = [
     industries: ['Fashion', 'Food and Beverage', 'Culture'],
     clients: ['Pop Up Signatures'],
     overview: 'Toby Ng Design creates culturally rich print and packaging systems recognized by international design juries.',
-    website: '#',
+    website: 'https://www.toby-ng.com',
     cover: '/designsworklife/images/pixabay/books-2596809_1280.jpg',
     portfolio: [{ title: 'Pop Up Signatures: Fashion Unfolded', type: 'Print Design', year: 2026, image: '/designsworklife/images/pixabay/books-2596809_640.jpg' }],
     team: [{ name: 'Toby Ng', role: 'Founder' }],

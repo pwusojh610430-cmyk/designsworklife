@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState, type CSSProperties, type FormEvent, type KeyboardEvent, type PointerEvent, type ReactNode } from 'react'
+import { SubmissionForm } from './SubmissionForm'
+import { useEffect, useRef, useState, type CSSProperties, type KeyboardEvent, type PointerEvent, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { BrandMark } from './BrandMark'
 
@@ -224,8 +225,6 @@ const partnerLogos: PartnerLogo[] = [
 ]
 
 export function PreFooterBlock() {
-  const [email, setEmail] = useState('')
-  const [done, setDone] = useState(false)
   const [editorOpen, setEditorOpen] = useState(() => new URLSearchParams(window.location.search).get('logo-editor') === '1')
   const [selectedLogo, setSelectedLogo] = useState(0)
   const [logoConfig, setLogoConfig] = useState<LogoConfig[]>(loadLogoConfig)
@@ -292,10 +291,6 @@ export function PreFooterBlock() {
     URL.revokeObjectURL(url)
   }
 
-  function onSubscribe(e: FormEvent) {
-    e.preventDefault()
-    setDone(true)
-  }
 
   return (
     <section className="prefooter" aria-label="Newsletter and partner agencies">
@@ -317,10 +312,7 @@ export function PreFooterBlock() {
             </div>
           </div>
 
-          {done ? (
-            <p className="prefooter-done">Thanks — you&apos;re on the list.</p>
-          ) : (
-            <form className="prefooter-form" onSubmit={onSubscribe}>
+          <SubmissionForm kind="newsletter" label="Subscribe ›" compact>
               <label className="sr-only" htmlFor="prefooter-email">
                 Email
               </label>
@@ -334,18 +326,11 @@ export function PreFooterBlock() {
                     type="email"
                     required
                     placeholder="Enter your email"
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
+                    name="email"
                   />
                 </span>
               </div>
-              <button type="submit" className="prefooter-subscribe">
-                <span>
-                  Subscribe <span aria-hidden="true">›</span>
-                </span>
-              </button>
-            </form>
-          )}
+            </SubmissionForm>
         </div>
 
         <div className="prefooter-agency">

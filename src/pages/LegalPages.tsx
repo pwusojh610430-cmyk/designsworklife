@@ -1,4 +1,5 @@
-import { useState, type FormEvent, type ReactNode } from 'react'
+import { SubmissionForm } from '../components/SubmissionForm'
+import { type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { categories } from '../data'
 import { PageHero } from '../components/Layout'
@@ -167,7 +168,7 @@ export function TermsPage() {
       </p>
       <h2>7. Contact</h2>
       <p>
-        Legal questions: <strong>legal@designsworklife.example</strong> — or use our{' '}
+        For legal questions, see our{' '}
         <Link to="/contact-us">Contact</Link> form.
       </p>
     </LegalShell>
@@ -208,7 +209,7 @@ export function PrivacyPage() {
       <h2>Your choices</h2>
       <p>
         You may unsubscribe from marketing emails, request access or deletion of profile data, or
-        ask questions at <strong>privacy@designsworklife.example</strong>.
+        review available contact options on the <Link to="/contact-us">Contact page</Link>.
       </p>
       <h2>Security & retention</h2>
       <p>
@@ -244,9 +245,9 @@ export function AccessibilityPage() {
       </p>
       <h2>Feedback</h2>
       <p>
-        If you encounter a barrier, email <strong>accessibility@designsworklife.example</strong> or
+        If you encounter a barrier,
         use the <Link to="/contact-us">Contact</Link> form. Include the page URL and a short
-        description of the issue — we typically reply within 2 business days.
+        description of the issue.
       </p>
     </LegalShell>
   )
@@ -271,14 +272,13 @@ export function FraudProtectionPage() {
       </ul>
       <h2>Verify communications</h2>
       <p>
-        Official messages come from <strong>@designsworklife.example</strong> domains. When in
+        When in
         doubt, navigate directly to the site and use <Link to="/contact-us">Contact Us</Link>{' '}
         instead of clicking unexpected links.
       </p>
       <h2>Report suspicious activity</h2>
       <p>
-        Forward screenshots and headers to <strong>trust@designsworklife.example</strong>. We
-        investigate agency impersonation, review manipulation, and lead-selling abuse.
+        Keep a copy of the message and use your email provider’s reporting tools. Do not send passwords or payment details.
       </p>
       <h2>Marketplace safety tips</h2>
       <ul>
@@ -314,7 +314,7 @@ export function FaqsPage() {
     },
     {
       q: 'How do I report a fake review or scam?',
-      a: 'See Fraud Protection for red flags, then contact trust@designsworklife.example with evidence.',
+      a: 'Review Fraud Protection and report the message through your email provider.',
     },
   ]
 
@@ -432,13 +432,6 @@ export function SponsorshipPage() {
 }
 
 export function SubmitAgencyPage() {
-  const [sent, setSent] = useState(false)
-
-  function onSubmit(e: FormEvent) {
-    e.preventDefault()
-    setSent(true)
-  }
-
   return (
     <>
       <PageHero
@@ -449,37 +442,32 @@ export function SubmitAgencyPage() {
       <section className="section">
         <div className="container" style={{ maxWidth: 720 }}>
           <div className="card">
-            {sent ? (
-              <p style={{ color: 'var(--ok)', fontWeight: 600 }}>
-                Thanks — we received your submission and will review it shortly.
-              </p>
-            ) : (
-              <form className="form" onSubmit={onSubmit}>
-                <label>
+            <SubmissionForm kind="agency" label="Submit agency">
+              <label>
                   Agency Name*
-                  <input required placeholder="Your agency" />
+                  <input name="agency" required placeholder="Your agency" />
                 </label>
                 <label>
                   Website*
-                  <input required type="url" placeholder="https://" />
+                  <input name="website" required type="url" placeholder="https://" />
                 </label>
                 <div className="form-row">
                   <label>
                     Primary Contact*
-                    <input required />
+                    <input name="contact" required />
                   </label>
                   <label>
                     Work Email*
-                    <input required type="email" />
+                    <input name="email" required type="email" />
                   </label>
                 </div>
                 <label>
                   Headquarters
-                  <input placeholder="City, Country" />
+                  <input name="location" placeholder="City, Country" />
                 </label>
                 <label>
                   Top Services*
-                  <select required defaultValue="">
+                  <select name="service" required defaultValue="">
                     <option value="" disabled>
                       Select primary focus
                     </option>
@@ -493,13 +481,9 @@ export function SubmitAgencyPage() {
                 </label>
                 <label>
                   Short Pitch*
-                  <textarea required placeholder="Team size, specialties, standout clients…" />
+                  <textarea name="description" required placeholder="Team size, specialties, standout clients…" />
                 </label>
-                <button className="btn btn-primary" type="submit">
-                  Submit agency
-                </button>
-              </form>
-            )}
+            </SubmissionForm>
           </div>
           <p className="meta" style={{ marginTop: '1rem' }}>
             Prefer to review benefits first? See{' '}

@@ -1,3 +1,4 @@
+import { SubmissionForm } from '../components/SubmissionForm'
 import { Link, useParams } from 'react-router-dom'
 import {
   awardDesigns,
@@ -286,7 +287,7 @@ export function HowItWorksPage() {
               <strong>Submit your Design</strong> — between the 1st and 25th of each month.
             </li>
             <li>
-              <strong>Design Goes Live</strong> — within 7 days, reviewed by our team.
+              <strong>Submission Review</strong> — saving a draft does not enter the competition or publish a design.
             </li>
             <li>
               <strong>Internal Jury Evaluation</strong> — scored out of 10 and displayed live.
@@ -381,28 +382,22 @@ export function BecomeJudgePage() {
       <section className="section">
         <div className="container" style={{ maxWidth: 720 }}>
           <div className="card">
-            <form
-              className="form"
-              onSubmit={(e) => {
-                e.preventDefault()
-                alert('Thanks — our awards team will review your application.')
-              }}
-            >
+            <SubmissionForm kind="judge" label="Apply to judge">
               <label>
                 Full Name*
-                <input required />
+                <input name="name" required />
               </label>
               <label>
                 Email*
-                <input type="email" required />
+                <input name="email" type="email" required />
               </label>
               <label>
                 Company / Affiliation*
-                <input required />
+                <input name="company" required />
               </label>
               <label>
                 Expertise*
-                <select required defaultValue="">
+                <select name="expertise" required defaultValue="">
                   <option value="" disabled>
                     Select
                   </option>
@@ -416,12 +411,9 @@ export function BecomeJudgePage() {
               </label>
               <label>
                 Why do you want to judge?*
-                <textarea required />
+                <textarea name="motivation" required />
               </label>
-              <button className="btn btn-primary" type="submit">
-                Apply
-              </button>
-            </form>
+            </SubmissionForm>
           </div>
         </div>
       </section>
@@ -445,20 +437,14 @@ export function SubmitDesignPage() {
       <section className="section">
         <div className="container" style={{ maxWidth: 720 }}>
           <div className="card">
-            <form
-              className="form"
-              onSubmit={(e) => {
-                e.preventDefault()
-                alert('Submission received (demo).')
-              }}
-            >
+            <SubmissionForm kind="design" label="Submit design">
               <label>
                 Project Title*
-                <input required />
+                <input name="title" required />
               </label>
               <label>
                 Category*
-                <select required defaultValue="">
+                <select name="category" required defaultValue="">
                   <option value="" disabled>
                     Select category
                   </option>
@@ -469,20 +455,18 @@ export function SubmitDesignPage() {
               </label>
               <label>
                 Agency / Creator*
-                <input required />
+                <input name="creator" required />
               </label>
               <label>
                 Live URL*
-                <input required type="url" placeholder="https://" />
+                <input name="website" required type="url" placeholder="https://" />
               </label>
               <label>
                 Project Description*
-                <textarea required />
+                <textarea name="description" required />
               </label>
-              <button className="btn btn-primary" type="submit">
-                Submit Design
-              </button>
-            </form>
+              <label>Contact email*<input name="email" type="email" required /></label>
+            </SubmissionForm>
           </div>
         </div>
       </section>

@@ -1,5 +1,4 @@
-import { useState } from 'react'
-import type { FormEvent } from 'react'
+import { SubmissionForm } from '../components/SubmissionForm'
 import { Link } from 'react-router-dom'
 import { categories, team } from '../data'
 import { PageHero } from '../components/Layout'
@@ -53,7 +52,7 @@ export function AboutPage() {
           </div>
           <h2>Want to work here?</h2>
           <p>
-            Reach out to <strong>jobs@designsworklife.example</strong> or{' '}
+            For career inquiries, visit{' '}
             <Link to="/contact-us">Contact Us</Link>.
           </p>
           <h2>Verified agencies by service</h2>
@@ -146,30 +145,20 @@ export function MethodologyPage() {
 }
 
 export function ContactPage() {
-  const [sent, setSent] = useState(false)
-
-  function onSubmit(e: FormEvent) {
-    e.preventDefault()
-    setSent(true)
-  }
-
   return (
     <>
       <PageHero
         title="What Can We Help You With?"
-        subtitle="Finding an agency, listing your business, a story tip, or partnership help — we'll get back within 1 business day."
+        subtitle="Prepare a project inquiry, agency listing question, story tip or partnership proposal."
         crumbs={[{ label: 'Home', to: '/' }, { label: 'Contact Us' }]}
       />
       <section className="section">
         <div className="container" style={{ maxWidth: 720 }}>
           <div className="card">
-            {sent ? (
-              <p style={{ color: 'var(--ok)', fontWeight: 600 }}>Message sent. Talk soon.</p>
-            ) : (
-              <form className="form" onSubmit={onSubmit}>
-                <label>
+            <SubmissionForm kind="contact" label="Send message">
+              <label>
                   Inquiry Type*
-                  <select required defaultValue="">
+                  <select name="inquiry" required defaultValue="">
                     <option value="" disabled>
                       Select
                     </option>
@@ -183,38 +172,34 @@ export function ContactPage() {
                 <div className="form-row">
                   <label>
                     First Name*
-                    <input required />
+                    <input name="first" required />
                   </label>
                   <label>
                     Last Name*
-                    <input required />
+                    <input name="last" required />
                   </label>
                 </div>
                 <label>
                   Email*
-                  <input type="email" required />
+                  <input name="email" type="email" required />
                 </label>
                 <label>
                   Phone
-                  <input />
+                  <input name="phone" />
                 </label>
                 <label>
                   Company Name
-                  <input />
+                  <input name="company" />
                 </label>
                 <label>
                   Website
-                  <input />
+                  <input name="website" />
                 </label>
                 <label>
                   Tell Us More*
-                  <textarea required />
+                  <textarea name="message" required />
                 </label>
-                <button className="btn btn-primary" type="submit">
-                  Submit
-                </button>
-              </form>
-            )}
+            </SubmissionForm>
           </div>
         </div>
       </section>

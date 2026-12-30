@@ -1,3 +1,4 @@
+import { SubmissionForm } from './SubmissionForm'
 import { Link } from 'react-router-dom'
 import { useEffect, useRef, useState } from 'react'
 import { bestDesignLinks, categories } from '../data'
@@ -511,12 +512,10 @@ export function openNewsletter() {
 
 export function Newsletter() {
   const [open, setOpen] = useState(false)
-  const [done, setDone] = useState(false)
 
   useEffect(() => {
     function onOpen() {
       setOpen(true)
-      setDone(false)
     }
     window.addEventListener('dwl:open-newsletter', onOpen)
     return () => window.removeEventListener('dwl:open-newsletter', onOpen)
@@ -531,22 +530,9 @@ export function Newsletter() {
       </button>
       <h3>Get the DesignsWorkLife Newsletter</h3>
       <p className="meta">A concise weekly briefing for marketers, founders, and creative teams</p>
-      {done ? (
-        <p style={{ color: 'var(--ok)', fontWeight: 600 }}>Thanks — you&apos;re on the list.</p>
-      ) : (
-        <form
-          className="form"
-          onSubmit={(e) => {
-            e.preventDefault()
-            setDone(true)
-          }}
-        >
-          <input type="email" required placeholder="Work email" />
-          <button className="btn btn-primary" type="submit">
-            Subscribe
-          </button>
-        </form>
-      )}
+      <SubmissionForm kind="newsletter" label="Subscribe">
+        <input type="email" name="email" aria-label="Work email" required placeholder="Work email" />
+      </SubmissionForm>
     </aside>
   )
 }
