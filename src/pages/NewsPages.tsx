@@ -348,14 +348,19 @@ function ArticleDetail({ article }: { article: NewsArticle }) {
               </div>
             </div>
 
-            <div className={`article-verification ${draft.verificationStatus === 'source-reviewed' ? 'is-reviewed' : 'is-analysis'}`}>
+            {article.promotion ? (
+              <div className="article-verification">
+                <strong>Affiliate disclosure</strong>
+                <span>DesignsWorkLife may earn a commission if you buy through our {article.promotion.brand} links.</span>
+              </div>
+            ) : <div className={`article-verification ${draft.verificationStatus === 'source-reviewed' ? 'is-reviewed' : 'is-analysis'}`}>
               <strong>{draft.verificationStatus === 'source-reviewed' ? 'Source-Reviewed' : 'Editorial Analysis'}</strong>
               <span>
                 {draft.verificationStatus === 'source-reviewed'
                   ? `Checked against linked public reporting${draft.factChecked ? ` on ${draft.factChecked}` : ''}.`
                   : 'Interpretive editorial content; not presented as independently reported breaking news.'}
               </span>
-            </div>
+            </div>}
 
             {sections.length > 1 && (
               <nav className="article-toc" aria-label="In this article">
@@ -381,6 +386,11 @@ function ArticleDetail({ article }: { article: NewsArticle }) {
               </nav>
             )}
 
+            {article.promotion && (
+              <a className="partner-banner" href={article.promotion.url} target="_blank" rel="sponsored nofollow noopener">
+                <img src={article.promotion.banner} alt={`Explore ${article.promotion.brand} for WordPress (affiliate link)`} />
+              </a>
+            )}
             <ArticleBody blocks={draft.body} editing={editorOpen} onChange={updateBlock} />
 
             {hasFindings && <div className="article-callout" id="key-findings">
@@ -395,7 +405,14 @@ function ArticleDetail({ article }: { article: NewsArticle }) {
             {article.ourTake && <><h2 id="our-take">Our Take</h2>
             <p>{article.ourTake}</p></>}
 
-            <div className="article-cta">
+            {article.promotion ? (
+              <div className="article-cta">
+                <div><strong>Explore {article.promotion.brand} for WordPress</strong>
+                  <p className="meta">Affiliate link · We may earn a commission on purchases.</p>
+                </div>
+                <a className="btn btn-primary" href={article.promotion.url} target="_blank" rel="sponsored nofollow noopener">Visit {article.promotion.brand} →</a>
+              </div>
+            ) : <div className="article-cta">
               <div>
                 <strong>Looking for a partner on work like this?</strong>
                 <p className="meta">
@@ -405,7 +422,7 @@ function ArticleDetail({ article }: { article: NewsArticle }) {
               <Link className="btn btn-primary" to={article.agencyCta.to}>
                 {article.agencyCta.label}
               </Link>
-            </div>
+            </div>}
 
             <div className="article-tags">
               {article.topics.map((t) => (

@@ -1789,7 +1789,7 @@ p {
   max-width: 870px;
 }
 
-.article-prose > :not(.article-header):not(.article-topline):not(.article-hero):not(.article-byline) {
+.article-prose > :not(.article-header):not(.article-topline):not(.article-hero):not(.article-byline):not(.sr-only) {
   width: 100%;
   margin-left: 0;
 }
@@ -1954,6 +1954,7 @@ p {
 
 .article-byline {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.85rem;
   padding: 0.9rem 0;
@@ -5220,3 +5221,6 @@ textarea {
   .agency-preview-end { display: flex; justify-content: space-between; align-items: center; }
   .directory-showcase .dir-links ul { grid-template-columns: 1fr; }
 }
+
+.article-prose .partner-banner { display: block; margin-block: 1.5rem; }
+.partner-banner img { display: block; width: 100%; height: auto; }
