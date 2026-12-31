@@ -313,13 +313,12 @@ export function PreFooterBlock() {
           </div>
 
           <SubmissionForm kind="newsletter" label="Subscribe ›" compact>
-              <label className="sr-only" htmlFor="prefooter-email">
-                Email
-              </label>
-              <div className="prefooter-field">
+              <label className="prefooter-field" htmlFor="prefooter-email">
+                <span className="sr-only">Email</span>
                 <span className="prefooter-field-inner">
-                  <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                    <path d="M2 4h16v12H2V4zm1.5 1.5 6.5 5 6.5-5" />
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" aria-hidden="true">
+                    <rect x="2" y="4.5" width="20" height="15" rx="3" />
+                    <path d="m3 6 9 7 9-7" />
                   </svg>
                   <input
                     id="prefooter-email"
@@ -329,7 +328,7 @@ export function PreFooterBlock() {
                     name="email"
                   />
                 </span>
-              </div>
+              </label>
             </SubmissionForm>
         </div>
 
