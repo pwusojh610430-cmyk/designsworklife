@@ -388,6 +388,10 @@ export const marketplaceProjects = [
   },
 ]
 
+export function designSlug(title: string) {
+  return title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+}
+
 export const awardDesigns = [
   {
     title: 'Council of Architecture and Urbanism of Brazil Logo Design',

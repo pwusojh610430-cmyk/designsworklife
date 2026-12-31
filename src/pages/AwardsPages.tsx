@@ -1,7 +1,9 @@
+import { useLayoutEffect } from 'react'
 import { SubmissionForm } from '../components/SubmissionForm'
 import { Link, useParams } from 'react-router-dom'
 import {
   awardDesigns,
+  designSlug,
   bestDesignCategories,
   bestDesignLinks,
   jury,
@@ -10,10 +12,6 @@ import {
 import { PageHero, SubNav } from '../components/Layout'
 
 const awardSubnav = bestDesignLinks.slice(0, 9).map((l) => ({ label: l.label, to: l.to }))
-
-function designSlug(title: string) {
-  return title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
-}
 
 function AwardGrid({ items }: { items: typeof awardDesigns }) {
   if (!items.length) return <div className="empty">No designs in this category yet.</div>
@@ -141,6 +139,9 @@ export function BestDesignsPage() {
 
 export function BestDesignCategoryPage() {
   const { category = '' } = useParams()
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' })
+  }, [category])
   const meta = bestDesignCategories.find((c) => c.slug === category)
   const label = meta?.label ?? category
   const singular = meta?.singular ?? label
@@ -227,7 +228,11 @@ const categoryNarratives: Record<string, { challenge: string; strategy: string; 
 
 export function BestDesignDetailPage() {
   const { slug = '' } = useParams()
-  const design = awardDesigns.find((item) => designSlug(item.title) === slug) ?? awardDesigns[0]
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' })
+  }, [slug])
+  const design = awardDesigns.find((item) => designSlug(item.title) === slug)
+  if (!design) return <section className="container section"><h1>Design not found</h1><Link to="/best-designs">Browse all designs</Link></section>
   const narrative = categoryNarratives[design.category] ?? categoryNarratives.Website
   const related = awardDesigns.filter((item) => item.title !== design.title && item.category === design.category).slice(0, 3)
 

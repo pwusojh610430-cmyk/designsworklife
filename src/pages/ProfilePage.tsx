@@ -1,10 +1,13 @@
 import { Link, useParams } from 'react-router-dom'
-import { useState } from 'react'
+import { useLayoutEffect, useState } from 'react'
 import { getAgency } from '../data'
 import { PageHero, Stars } from '../components/Layout'
 
 export function AgencyProfilePage() {
   const { slug = '' } = useParams()
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' })
+  }, [slug])
   const agency = getAgency(slug)
   const [tab, setTab] = useState('Overview')
 

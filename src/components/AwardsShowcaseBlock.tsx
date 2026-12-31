@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { awardDesigns } from '../data'
+import { agencies, awardDesigns, designSlug } from '../data'
 import { BrandMark } from './BrandMark'
 
 const awardTabs = [
@@ -129,28 +129,33 @@ export function AwardsShowcaseBlock() {
         </div>
 
         <div className="awards-showcase-grid" key={tab}>
-          {showcase.map((d) => (
-            <article key={d.title} className="awards-showcase-card">
-              <Link to={`/best-designs/${active.slug}`} className="awards-showcase-media">
-                <img src={d.image} alt="" loading="lazy" />
-              </Link>
-              <h3>
-                <Link to={`/best-designs/${active.slug}`}>{d.title}</Link>
-              </h3>
-              <div className="awards-showcase-by">
-                <span className="awards-agency-avatar" aria-hidden="true">
-                  {agencyInitials(d.agency)}
-                </span>
-                <span>
-                  Designed by{' '}
-                  <Link to={`/best-designs/${active.slug}`} className="awards-agency-link">
-                    {d.agency}
-                    <span aria-hidden="true">↗</span>
-                  </Link>
-                </span>
-              </div>
-            </article>
-          ))}
+          {showcase.map((d) => {
+            const project = '/best-designs/project/' + designSlug(d.title)
+            const agency = agencies.find(item => item.name === d.agency)
+            return (
+              <article key={d.title} className="awards-showcase-card">
+                <Link to={project} aria-label={d.title} className="awards-showcase-media">
+                  <img src={d.image} alt="" loading="lazy" />
+                </Link>
+                <h3>
+                  <Link to={project}>{d.title}</Link>
+                </h3>
+                <div className="awards-showcase-by">
+                  <span className="awards-agency-avatar" aria-hidden="true">
+                    {agencyInitials(d.agency)}
+                  </span>
+                  <span>
+                    Designed by{' '}
+                    {agency ? (
+                      <Link to={`/agency/profile/${agency.slug}`} className="awards-agency-link">
+                        {d.agency} <span aria-hidden="true">↗</span>
+                      </Link>
+                    ) : <strong>{d.agency}</strong>}
+                  </span>
+                </div>
+              </article>
+            )
+          })}
         </div>
 
         <div className="awards-showcase-cta">
