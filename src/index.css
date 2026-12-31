@@ -1826,6 +1826,12 @@ p {
   font-size: 1.5rem;
 }
 
+.article-prose p a[rel~="sponsored"] {
+  color: #481cff;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
 .article-prose .meta,
 .article-prose figcaption {
   font-size: 0.86rem;

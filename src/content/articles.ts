@@ -4,7 +4,7 @@ import { expandedNewsArticles } from './expandedArticles'
 import { currentNewsArticles } from './currentArticles'
 
 export type ArticleBlock =
-  | { type: 'p'; text: string }
+  | { type: 'p'; text: string; affiliateText?: string }
   | { type: 'h2'; text: string }
   | { type: 'quote'; text: string; cite?: string }
   | { type: 'image'; src: string; alt: string; caption: string }

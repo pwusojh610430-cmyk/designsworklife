@@ -38,11 +38,24 @@ function EditableText({ as: Tag, children, editing, className, id, onSave }: {
   )
 }
 
-function ArticleBody({ blocks, editing, onChange }: { blocks: ArticleBlock[]; editing: boolean; onChange: (index: number, block: ArticleBlock) => void }) {
+function ArticleBody({ blocks, editing, onChange, affiliateUrl }: { blocks: ArticleBlock[]; editing: boolean; onChange: (index: number, block: ArticleBlock) => void; affiliateUrl?: string }) {
   return (
     <>
       {blocks.map((block, i) => {
-        if (block.type === 'p') return <EditableText as="p" key={i} editing={editing} onSave={(text) => onChange(i, { ...block, text })}>{block.text}</EditableText>
+        if (block.type === 'p') {
+          const { text, affiliateText } = block
+          if (!editing && affiliateUrl && affiliateText && text.includes(affiliateText)) {
+            const start = text.indexOf(affiliateText)
+            return (
+              <p key={i}>
+                {text.slice(0, start)}
+                <a href={affiliateUrl} target="_blank" rel="sponsored nofollow noopener">{affiliateText}</a>
+                {text.slice(start + affiliateText.length)}
+              </p>
+            )
+          }
+          return <EditableText as="p" key={i} editing={editing} onSave={(value) => onChange(i, { ...block, text: value })}>{text}</EditableText>
+        }
         if (block.type === 'h2')
           return (
             <EditableText as="h2" key={i} id={slugifyHeading(block.text)} editing={editing} onSave={(text) => onChange(i, { ...block, text })}>{block.text}</EditableText>
@@ -395,7 +408,7 @@ function ArticleDetail({ article }: { article: NewsArticle }) {
                 <img src={article.promotion.banner} alt={`Explore ${article.promotion.brand} for WordPress (affiliate link)`} />
               </a>
             )}
-            <ArticleBody blocks={draft.body} editing={editorOpen} onChange={updateBlock} />
+            <ArticleBody blocks={draft.body} editing={editorOpen} onChange={updateBlock} affiliateUrl={article.promotion?.url} />
 
             {hasFindings && <div className="article-callout" id="key-findings">
               <h2>Key Findings</h2>
