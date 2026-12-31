@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { agencies, categories, type Agency } from '../data'
 import { Stars } from './Layout'
@@ -176,28 +176,27 @@ export function FeaturedAgencyCard({ agency }: { agency: Agency }) {
   )
 }
 
-export function AgencyDirectoryBlock({ agencyLimit = 3 }: { agencyLimit?: number }) {
+export function AgencyDirectoryBlock({ agencyLimit = 3, showcase = false }: { agencyLimit?: number; showcase?: boolean }) {
   const [active, setActive] = useState('featured')
   const activeGroup = categories.find((g) => g.name === active)
   const links = active === 'featured' ? featuredLinks : (activeGroup?.items ?? featuredLinks)
-  const featured = useMemo(() => filterAgencies(active, agencyLimit), [active, agencyLimit])
+  const featured = filterAgencies(active, agencyLimit)
 
   return (
-    <section className="agency-directory-block" aria-labelledby="agency-directory-heading">
+    <section className={showcase ? 'agency-directory-block directory-showcase' : 'agency-directory-block'} aria-labelledby="agency-directory-heading">
       <div className="container">
         <div className="dir-header">
           <h2 id="agency-directory-heading" className="dir-title">
             Agency Directory
           </h2>
-          <p className="dir-header-lead">
-            Looking for a <strong>reliable digital agency</strong> to grow your presence and
-            revenue? We ranked the <strong>top-rated</strong> full service digital agencies.
-          </p>
+          {showcase ? <Link className="directory-all" to="/agency">Explore directory →</Link> : (
+            <p className="dir-header-lead">Compare agencies by location, services and expertise.</p>
+          )}
         </div>
 
         <div className="dir-layout">
           <div className="dir-browser">
-            <h3 className="dir-browser-title">Verified Agencies by Service Categories</h3>
+            <h3 className="dir-browser-title">Browse by service</h3>
             <div className="dir-browser-inner">
               <aside className="dir-cats" aria-label="Service categories">
                 <ul className="dir-cat-list">
@@ -256,7 +255,20 @@ export function AgencyDirectoryBlock({ agencyLimit = 3 }: { agencyLimit?: number
             <h3 className="dir-featured-title">Featured Agencies</h3>
             <div className="feat-agency-stack" key={active}>
               {featured.map((a) => (
-                <FeaturedAgencyCard key={a.id} agency={a} />
+                showcase ? (
+                  <Link className="agency-preview" key={a.id} to={`/agency/profile/${a.slug}`}>
+                    <img src={a.cover} loading="lazy" alt="" />
+                    <div>
+                      <h4>{a.name}</h4>
+                      <span className="agency-place"><PinIcon />{a.city}, {a.state || a.country}</span>
+                      <span className="agency-skills">{a.expertise.slice(0, 3).join(' · ')}</span>
+                    </div>
+                    <span className="agency-preview-end">
+                      <span><b aria-hidden="true">★</b> {a.rating.toFixed(1)}</span>
+                      <span className="agency-arrow" aria-hidden="true">→</span>
+                    </span>
+                  </Link>
+                ) : <FeaturedAgencyCard key={a.id} agency={a} />
               ))}
             </div>
           </div>
