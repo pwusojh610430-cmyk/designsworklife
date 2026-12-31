@@ -169,10 +169,14 @@ export function NewsTopicPage() {
       : newsArticles.filter(
           (n) => n.topics.includes(topic) || n.category.toLowerCase() === topic || (['agency', 'agencies'].includes(topic) && n.topics.some(tag => tag === 'agency' || tag === 'agencies')),
         )
-  const categoryArticles = filtered
-  const lead = filtered[0]
+  const recommendations = filtered.filter(article => !article.promotion).slice(0, 7)
+  const showMatrix = filtered.length > 7 && recommendations.length === 7
+  const categoryArticles = showMatrix
+    ? [...recommendations, ...filtered.filter(article => !recommendations.includes(article))]
+    : filtered
+  const lead = categoryArticles[0]
   if (!lead) return <main className="container"><h1>No stories in this topic yet</h1><Link to="/news">Browse all news</Link></main>
-  const featured = filtered.length > 7 ? filtered.slice(1, 7) : []
+  const featured = showMatrix ? recommendations.slice(1) : []
 
   return (
     <>

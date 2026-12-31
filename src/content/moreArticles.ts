@@ -1,4 +1,5 @@
 import type { NewsArticle } from './articles'
+import { elementorGuide } from './elementorGuide'
 
 export const moreNewsArticles: NewsArticle[] = [
   {
@@ -728,6 +729,7 @@ export const moreNewsArticles: NewsArticle[] = [
     },
     "verificationStatus": "editorial-analysis"
   },
+  elementorGuide,
   {
     "slug": "airbnb-photo-standards-hosts",
     "title": "The Airbnb Photograph That Explains Where the Second Bed Goes",

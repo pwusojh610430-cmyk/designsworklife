@@ -1,4 +1,3 @@
-import { elementorGuide } from './elementorGuide'
 import { moreNewsArticles } from './moreArticles'
 import { extraNewsArticles } from './extraArticles'
 import { expandedNewsArticles } from './expandedArticles'
@@ -39,7 +38,6 @@ export type NewsArticle = {
 
 
 const baseNewsArticles: NewsArticle[] = [
-  elementorGuide,
   ...currentNewsArticles,
   {
     slug: 'kfc-hot-ranch-big-dip-ishowspeed-campaign',
