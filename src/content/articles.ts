@@ -33,6 +33,7 @@ export type NewsArticle = {
   factChecked?: string
   sources?: { title: string; publisher: string; url: string }[]
   promotion?: { brand: string; url: string; banner: string }
+  hideFromHome?: boolean
   contentRevision?: number
 }
 

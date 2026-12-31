@@ -16,10 +16,12 @@ const newsTabs = [
   { id: 'technology', label: 'Technology', topicPath: '/news/topic/tech' },
 ] as const
 
+const homeArticles = newsArticles.filter(article => !article.hideFromHome)
+
 function filterNews(tab: string) {
-  if (tab === 'latest') return newsArticles
+  if (tab === 'latest') return homeArticles
   const topic = tab === 'technology' ? 'tech' : tab
-  return newsArticles.filter(n => n.topics.includes(topic) || n.category.toLowerCase() === topic)
+  return homeArticles.filter(n => n.topics.includes(topic) || n.category.toLowerCase() === topic)
 }
 
 const projectArt: Record<string, string> = {
@@ -33,7 +35,7 @@ export function HomePage() {
   const [tab, setTab] = useState<string>('latest')
   const activeTab = newsTabs.find((t) => t.id === tab) ?? newsTabs[0]
   const filtered = filterNews(tab)
-  const list = filtered.length ? filtered : newsArticles
+  const list = filtered.length ? filtered : homeArticles
   const featured = list[0]
   const side = list.slice(1, 7)
 

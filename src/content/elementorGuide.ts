@@ -3,6 +3,7 @@ import type { NewsArticle } from './articles'
 const images = '/designsworklife/images/elementor/'
 
 export const elementorGuide: NewsArticle = {
+  hideFromHome: true,
   slug: 'elementor-one-wordpress-photography-website',
   title: 'From Portfolio to Booking Page: Building a Photography Site With Elementor',
   excerpt: 'A visitor loves your photographs. Can they find a price, ask about a date and get a reply? Here’s where Elementor One can help, and when the free WordPress editor is enough.',
