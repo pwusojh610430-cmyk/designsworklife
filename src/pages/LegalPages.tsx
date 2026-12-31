@@ -1,6 +1,6 @@
 import { SubmissionForm } from '../components/SubmissionForm'
-import { type ReactNode } from 'react'
-import { Link } from 'react-router-dom'
+import { useLayoutEffect, type ReactNode } from 'react'
+import { Link, useLocation } from 'react-router-dom'
 import { categories } from '../data'
 import { PageHero } from '../components/Layout'
 
@@ -432,6 +432,12 @@ export function SponsorshipPage() {
 }
 
 export function SubmitAgencyPage() {
+  const { key } = useLocation()
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' })
+    document.getElementById('main')?.focus({ preventScroll: true })
+  }, [key])
+
   return (
     <>
       <PageHero
