@@ -187,27 +187,9 @@ export function Header() {
       ref={headerRef}
       aria-label="Site"
     >
-      <div className="header-top">
-        <div className="container header-top-inner">
-          <Logo />
-          <div className="header-utility">
-            <Link to="/benefits" className="util-link">
-              List Your Agency
-            </Link>
-            <button
-              className="menu-toggle"
-              aria-label="Menu"
-              aria-expanded={mobileOpen}
-              onClick={() => setMobileOpen((v) => !v)}
-            >
-              ☰
-            </button>
-          </div>
-        </div>
-      </div>
-
       <div className="header-main">
         <div className="container header-main-inner">
+          <Logo />
           <nav className={`main-nav ${mobileOpen ? 'open' : ''}`} aria-label="Primary">
             <div
               className={`nav-item ${openMenu === 'news' ? 'open' : ''}`}
@@ -373,6 +355,19 @@ export function Header() {
             </Link>
           </nav>
 
+          <div className="header-utility">
+            <Link to="/benefits" className="util-link">
+              List Your Agency
+            </Link>
+            <button
+              className="menu-toggle"
+              aria-label="Menu"
+              aria-expanded={mobileOpen}
+              onClick={() => setMobileOpen((v) => !v)}
+            >
+              ☰
+            </button>
+          </div>
           <Link to="/marketplace/project-brief" className="btn btn-green header-find">
             <span>Find an Agency</span>
           </Link>
