@@ -11,7 +11,7 @@ export const elementorGuide: NewsArticle = {
   topics: ['creative', 'design', 'tech', 'marketing'],
   author: 'DesignsWorkLife Editorial Desk',
   authorBio: 'We write about design decisions and the tools behind them.',
-  published: 'Dec 31, 2026',
+  published: 'Aug 22, 2026',
   ago: '',
   read: '',
   hero: images + 'one.png',
