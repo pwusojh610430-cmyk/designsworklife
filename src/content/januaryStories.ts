@@ -11,7 +11,8 @@ const stories = [
       "marketing",
       "tech"
     ],
-    "heroAlt": "A carry-on bag beside a measuring scale",
+    "photoId": "1008155",
+    "heroAlt": "Traveler pulling a suitcase through an airport terminal",
     "url": "https://advertising.amazon.com/en-gb/library/news/branded-conversations-review-requests",
     "paragraphs": [
       "A shopper has a flight on Friday. She likes the green weekender, but the airline gives her 18 inches under the seat and the listing says 17.5. Does that include the handles?",
@@ -34,7 +35,8 @@ const stories = [
       "marketing",
       "branding"
     ],
-    "heroAlt": "A red soda can surrounded by sound waves",
+    "photoId": "164938",
+    "heroAlt": "Recording studio with a mixing desk and speakers",
     "url": "https://news.designrush.com/25-best-ads-2026",
     "paragraphs": [
       "A homemade tune about Dr Pepper made it all the way to the College Football Playoff championship broadcast. The brand licensed the fan’s recording for a 15-second commercial, according to DesignRush’s year-end roundup.",
@@ -56,7 +58,8 @@ const stories = [
       "creative",
       "design"
     ],
-    "heroAlt": "A large circular countdown dial",
+    "photoId": "1178684",
+    "heroAlt": "Hourglass on a desk beside books",
     "url": "https://news.designrush.com/screen-time-app-neurodivergent-users-pivot",
     "paragraphs": [
       "Imagine opening a focus app to finish a paragraph and finding a list of everything you failed to finish yesterday. You now have two tasks. Write the paragraph. Decide what to do about the list.",
@@ -79,7 +82,8 @@ const stories = [
       "tech",
       "marketing"
     ],
-    "heroAlt": "Two speech bubbles and a shopping tag",
+    "photoId": "5082579",
+    "heroAlt": "Shopper using a phone in front of a laptop",
     "url": "https://openai.com/index/reimagining-advertising-with-ai/",
     "paragraphs": [
       "A customer asks for a birthday gift that can arrive by Thursday. The store has the right item, in the right color, at the right price. The warehouse that stocks it ships on Fridays.",
@@ -103,7 +107,8 @@ const stories = [
       "ecommerce",
       "advertising"
     ],
-    "heroAlt": "A potato field with a golden sun",
+    "photoId": "2286776",
+    "heroAlt": "A close view of harvested potatoes",
     "url": "https://news.designrush.com/25-best-ads-2026",
     "paragraphs": [
       "One Lay’s commercial follows a daughter and her father on a potato farm. Another gives viewers a deadline for getting chips. On a media plan, the two spots share a logo. In an edit suite, they run on completely different clocks.",
@@ -125,7 +130,8 @@ const stories = [
       "creative",
       "design"
     ],
-    "heroAlt": "An open citrus laptop against dark blue",
+    "photoId": "205421",
+    "heroAlt": "Open silver laptop on a wooden desk",
     "url": "https://www.apple.com/newsroom/2026/03/say-hello-to-macbook-neo/",
     "paragraphs": [
       "A new designer starts on Monday. The spare monitor works, the desk is clear and a laptop is sitting in the cupboard. Nobody remembers where the adapter went.",
@@ -149,7 +155,8 @@ const stories = [
       "branding",
       "creative"
     ],
-    "heroAlt": "Three skincare bottles with different fill levels",
+    "photoId": "6621462",
+    "heroAlt": "Amber skincare bottles arranged on a light surface",
     "url": "https://news.designrush.com/brand-deaths-closures-of-2026",
     "paragraphs": [
       "A cleanser runs out on Monday. The serum still has three weeks left and the moisturizer is barely halfway down the jar. What should the next email from the shop offer?",
@@ -172,7 +179,8 @@ const stories = [
       "creative",
       "tech"
     ],
-    "heroAlt": "A striped coffee cup inside a film frame",
+    "photoId": "312418",
+    "heroAlt": "Coffee with latte art in a dark cup",
     "url": "https://blog.google/innovation-and-ai/technology/ai/io-2026-keynote-moment-videos/",
     "paragraphs": [
       "Put a striped coffee cup on a table. Ask for a rainy afternoon outside the window. When the new shot comes back, count the stripes.",
@@ -196,7 +204,8 @@ const stories = [
       "tech",
       "agency"
     ],
-    "heroAlt": "A stockroom shelf and a rising arrow",
+    "photoId": "4483610",
+    "heroAlt": "Warehouse aisle lined with stocked shelves",
     "url": "https://advertising.amazon.com/en-gb/library/news/amazon-ads-agent",
     "paragraphs": [
       "An ad for a blue jacket is selling beautifully. There are six mediums left and the next shipment is two weeks away. The warehouse has a hundred in yellow.",
@@ -220,7 +229,8 @@ const stories = [
       "marketing",
       "advertising"
     ],
-    "heroAlt": "A director’s clapperboard with a speech bubble",
+    "photoId": "274937",
+    "heroAlt": "A film clapperboard on a script",
     "url": "https://news.designrush.com/25-best-ads-2026",
     "paragraphs": [
       "For a few seconds, a viewer can take the advice seriously. A person asks for help and gets an attentive response. Then the answer slips into a sales pitch.",
@@ -243,7 +253,8 @@ const stories = [
       "tech",
       "marketing"
     ],
-    "heroAlt": "A product tag and a magnifying glass",
+    "photoId": "2529148",
+    "heroAlt": "Colorful athletic shoes against a pale background",
     "url": "https://blog.google/products/ads-commerce/google-marketing-live-2026-collection/",
     "paragraphs": [
       "A shoe shop sees paid orders fall on Tuesday. Traffic looks ordinary. The landing page works on the manager’s laptop. In the shop, someone remembers that the last pair of size eight sold on Monday afternoon.",
@@ -267,7 +278,8 @@ const stories = [
       "marketing",
       "tech"
     ],
-    "heroAlt": "A framed product photo and two crop marks",
+    "photoId": "1571460",
+    "heroAlt": "A furnished living room with a low table and sofa",
     "url": "https://openai.com/index/reimagining-advertising-with-ai/",
     "paragraphs": [
       "A furniture shop has a wonderful picture of a reading corner. The curtains catch the afternoon light, a novel lies open and the brass lamp throws a small pool of gold onto the page. The product for sale is the side table.",
@@ -289,7 +301,8 @@ const stories = [
       "ecommerce",
       "tech"
     ],
-    "heroAlt": "A boxed set with a descending price chart",
+    "photoId": "821749",
+    "heroAlt": "Camera bodies and lenses laid out together",
     "url": "https://news.designrush.com/biggest-tech-ai-launches-2026",
     "paragraphs": [
       "A camera costs $800 on Monday. On Friday the shop offers it for $850 with a spare battery and a bag. A customer who has been watching the price for weeks has one question. Would I have bought that bag?",
@@ -304,7 +317,7 @@ const stories = [
   }
 ]
 
-export const januaryStories: NewsArticle[] = stories.map(({ paragraphs, url, ...story }) => ({
+export const januaryStories: NewsArticle[] = stories.map(({ paragraphs, url, photoId, ...story }) => ({
   ...story,
   author: 'DesignsWorkLife Editorial Desk',
   authorBio: 'We cover the design and business decisions behind brands and digital products.',
@@ -312,8 +325,8 @@ export const januaryStories: NewsArticle[] = stories.map(({ paragraphs, url, ...
   read: '',
   ago: '',
   excerpt: paragraphs[0],
-  hero: '/designsworklife/images/january/' + story.slug + '.svg',
-  heroCredit: 'DesignsWorkLife',
+  hero: '/designsworklife/images/january/' + story.slug + '.jpg',
+  heroCredit: 'https://www.pexels.com/photo/' + photoId + '/',
   body: paragraphs.map(line => line.startsWith('#')
     ? { type: 'h2', text: line.slice(1) }
     : { type: 'p', text: line }),
