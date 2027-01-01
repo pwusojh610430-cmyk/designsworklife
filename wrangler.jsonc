@@ -1,0 +1,11 @@
+{
+  "name": "designsworklife",
+  "compatibility_date": "2026-08-01",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "designsworklife.com/*", "zone_name": "designsworklife.com" },
+    { "pattern": "www.designsworklife.com/*", "zone_name": "designsworklife.com" }
+  ],
+  "build": { "command": "npm run build -- --mode cloudflare" },
+  "assets": { "directory": "./dist" }
+}
