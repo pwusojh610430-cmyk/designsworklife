@@ -8,7 +8,7 @@ export function Logo() {
   return (
     <Link to="/" className="logo">
       <span className="logo-mark" aria-hidden="true">
-        <BrandMark size={30} />
+        <BrandMark size={34} />
       </span>
       <span className="logo-text">DesignsWorkLife</span>
     </Link>

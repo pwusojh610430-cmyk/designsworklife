@@ -5,18 +5,16 @@ type BrandMarkProps = {
   size?: number
 } & Omit<SVGProps<SVGSVGElement>, 'width' | 'height' | 'viewBox'>
 
-/** Crisp vector brand mark — native aspect 174×148, no raster fringe. */
+/** Center the original artwork in a square without stretching the paths. */
 export function BrandMark({ className = '', size = 28, ...rest }: BrandMarkProps) {
-  const height = size
-  const width = Math.round(size * (174 / 148))
   const uid = useId().replace(/:/g, '')
 
   return (
     <svg
       className={`brand-mark ${className}`.trim()}
-      width={width}
-      height={height}
-      viewBox="0 0 174 148"
+      width={size}
+      height={size}
+      viewBox="18 4 148 148"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
