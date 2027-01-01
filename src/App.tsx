@@ -1,4 +1,5 @@
-import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
+import { useLayoutEffect } from 'react'
+import { HashRouter, Navigate, Route, Routes, useLocation, useNavigationType } from 'react-router-dom'
 import { Footer, Header, Newsletter } from './components/Layout'
 import { PreFooterBlock } from './components/PreFooterBlock'
 import { HomePage } from './pages/HomePage'
@@ -34,9 +35,27 @@ import {
   TermsPage,
 } from './pages/LegalPages'
 
+function RoutePosition() {
+  const { key, hash } = useLocation()
+  const navigation = useNavigationType()
+  useLayoutEffect(() => {
+    const section = hash && document.getElementById(hash.slice(1))
+    if (section) {
+      section.scrollIntoView({ behavior: 'instant' })
+    } else if (navigation !== 'POP') {
+      window.scrollTo({ top: 0, behavior: 'instant' })
+    } else {
+      return
+    }
+    document.getElementById('main')?.focus({ preventScroll: true })
+  }, [key, hash, navigation])
+  return null
+}
+
 export default function App() {
   return (
     <HashRouter>
+      <RoutePosition />
       <a className="skip-link" href="#main">
         Skip to main content
       </a>

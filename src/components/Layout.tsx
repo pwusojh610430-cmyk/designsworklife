@@ -407,7 +407,7 @@ export function Footer() {
 
           <div className="footer-col">
             <h4>For Businesses</h4>
-            <Link to="/agency">Agency Categories</Link>
+            <Link to="/agency#agency-directory-heading">Agency Categories</Link>
             <Link to="/methodology">Agency Ranking Methodology</Link>
             <Link to="/news">Latest Trends and Insights</Link>
             <Link to="/faqs">FAQs</Link>
@@ -419,7 +419,7 @@ export function Footer() {
             <Link to="/benefits">Benefits Of Listing With Us</Link>
             <Link to="/submit-agency">Submit An Agency</Link>
             <Link to="/sponsorship">Sponsorship</Link>
-            <Link to="/agency">All Agencies</Link>
+            <Link to="/agency#agency-search-results">All Agencies</Link>
           </div>
 
           <div className="footer-col">
@@ -429,22 +429,22 @@ export function Footer() {
 
             <h4 className="footer-ai-title">Ask AI about DesignsWorkLife</h4>
             <div className="footer-ai-icons" aria-label="Ask AI shortcuts">
-              <a href="https://chatgpt.com" target="_blank" rel="noreferrer" aria-label="ChatGPT">
+              <a href="https://chatgpt.com" target="_blank" rel="noreferrer" aria-label="ChatGPT" title="Open ChatGPT in a new tab">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M12 2l2.4 6.8L22 12l-7.6 3.2L12 22l-2.4-6.8L2 12l7.6-3.2L12 2z" />
                 </svg>
               </a>
-              <a href="https://gemini.google.com" target="_blank" rel="noreferrer" aria-label="Gemini">
+              <a href="https://gemini.google.com" target="_blank" rel="noreferrer" aria-label="Gemini" title="Open Gemini in a new tab">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M12 3l3 6 6 3-6 3-3 6-3-6-6-3 6-3 3-6z" />
                 </svg>
               </a>
-              <a href="https://claude.ai" target="_blank" rel="noreferrer" aria-label="Claude">
+              <a href="https://claude.ai" target="_blank" rel="noreferrer" aria-label="Claude" title="Open Claude in a new tab">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm0 3.2a1.8 1.8 0 0 1 1.8 1.8v2.4h2.4a1.8 1.8 0 1 1 0 3.6h-2.4v2.4a1.8 1.8 0 1 1-3.6 0v-2.4H7.8a1.8 1.8 0 1 1 0-3.6h2.4V9A1.8 1.8 0 0 1 12 7.2z" />
                 </svg>
               </a>
-              <a href="https://www.perplexity.ai" target="_blank" rel="noreferrer" aria-label="Perplexity">
+              <a href="https://www.perplexity.ai" target="_blank" rel="noreferrer" aria-label="Perplexity" title="Open Perplexity in a new tab">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                   <path d="M4 12a8 8 0 0 1 8-8" />
                   <path d="M20 12a8 8 0 0 1-8 8" />

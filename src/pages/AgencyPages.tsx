@@ -1,5 +1,5 @@
-import { useState, type FormEvent } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { useLayoutEffect, useState, type FormEvent } from 'react'
+import { Link, useLocation, useParams } from 'react-router-dom'
 import { agencies, getCategoryLabel } from '../data'
 import { AgencyDirectoryBlock, FeaturedAgencyCard } from '../components/AgencyDirectoryBlock'
 import { PageHero } from '../components/Layout'
@@ -7,6 +7,10 @@ import { PageHero } from '../components/Layout'
 export function AgencyIndexPage() {
   const [serviceQuery, setServiceQuery] = useState('')
   const [locationQuery, setLocationQuery] = useState('')
+  const { hash, key } = useLocation()
+  useLayoutEffect(() => {
+    if (hash === '#agency-search-results') clearSearch()
+  }, [hash, key])
   const normalizedService = serviceQuery.trim().toLowerCase()
   const normalizedLocation = locationQuery.trim().toLowerCase()
   const filteredAgencies = agencies.filter((agency) => {
