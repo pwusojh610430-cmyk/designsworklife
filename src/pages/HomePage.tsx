@@ -106,6 +106,7 @@ export function HomePage() {
 
   return (
     <>
+      <div className="home-intro">
       <section className="hero hero-home" aria-labelledby="home-hero-title">
         <div className="container hero-home-inner">
           <p className="hero-kicker">B2B Discovery Platform for Brands & Agencies</p>
@@ -201,6 +202,7 @@ export function HomePage() {
         </div>
       </section>
 
+      </div>
       <section className="stats-banner">
         <div className="container stats-banner-inner">
           <div className="stats-banner-items">
