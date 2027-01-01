@@ -99,7 +99,7 @@ export function AwardsShowcaseBlock() {
             <strong>AWARDS</strong>
             <span>★★★</span>
           </div>
-          <h2 id="awards-showcase-title">Explore Award-Winning Creative Work</h2>
+          <h2 id="awards-showcase-title">Explore Award-Winning<br />Creative Work</h2>
           <p>
             We spotlight exceptional design so brands can learn from standout work and connect with
             the teams behind it.
