@@ -205,20 +205,29 @@ export function HomePage() {
         <div className="container stats-banner-inner">
           <div className="stats-banner-items">
             <div className="stats-banner-item">
-              <strong>Independent</strong>
-              <span>Editorial analysis</span>
+              <svg viewBox="0 0 56 54" aria-hidden="true">
+                <path d="M30 11H8v34h32V27M15 35h9M15 28h4M15 21h8" />
+                <path d="M26 30l2-8L43 7l6 6-15 15Z M39 11l6 6" />
+              </svg>
+              <div><strong>Independent</strong><span>Editorial analysis</span></div>
             </div>
             <div className="stats-banner-item">
-              <strong>Industry</strong>
-              <span>News & trends</span>
+              <svg viewBox="0 0 56 54" aria-hidden="true">
+                <path d="M7 8v36h41M15 36v-6M26 36V25M37 36V21M47 36V18" />
+                <path d="M10 22l12-10 9 4L47 5M38 5h9v9" />
+              </svg>
+              <div><strong>Industry</strong><span>News & trends</span></div>
             </div>
             <div className="stats-banner-item">
-              <strong>Practical</strong>
-              <span>Strategy guides</span>
+              <svg viewBox="0 0 56 54" aria-hidden="true">
+                <path d="M29 6a21 21 0 1 1-1 0M28 10v2M28 42v2M11 27h2M43 27h2" />
+                <path d="M38 17l-6 14-14 6 6-14Z M26 26l4 3" />
+              </svg>
+              <div><strong>Practical</strong><span>Strategy guides</span></div>
             </div>
           </div>
           <Link to="/benefits" className="btn btn-green">
-            Get Featured <span aria-hidden="true">›</span>
+            Get Featured <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" /></svg>
           </Link>
         </div>
       </section>
