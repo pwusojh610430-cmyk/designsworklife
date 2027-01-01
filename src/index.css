@@ -651,45 +651,37 @@ p {
 
 /* Hero — DesignRush-style centered */
 .home-intro {
+  --edge: clamp(160px, 50vw - 720px, 740px);
+  background: linear-gradient(#f8f8ff, white 320px);
   position: relative;
   isolation: isolate;
-  background:
-    radial-gradient(ellipse 40% 65% at 0 10%, #eeeaff, transparent),
-    radial-gradient(ellipse 40% 70% at 100% 18%, #e1f3ff, transparent),
-    linear-gradient(#fafaff, white 48%);
 }
 
-.home-intro::before,
-.home-intro::after {
+.home-intro::before, .home-intro::after {
   content: '';
   position: absolute;
-  z-index: -1;
   pointer-events: none;
   inset: 0 auto 0 0;
-  width: max(19%, calc((100% - var(--max)) / 2));
-  background: url('./assets/intro-wave.svg') left top / 100% 100% no-repeat;
-  mask-image: linear-gradient(to right, black, transparent 98%);
+  width: var(--edge);
+  z-index: -1;
+  background: url('./assets/intro-fold.svg') center / 100% 100% no-repeat;
 }
-
 .home-intro::after {
-  left: auto;
-  right: 0;
-  transform: scaleX(-1);
-  filter: hue-rotate(-35deg);
-  background-position: left 45px;
+  inset: 0 0 0 auto;
+  transform: rotate(180deg);
+  filter: hue-rotate(-22deg);
 }
 
-@media (max-width: 1900px) {
-  .home-intro {
-    background-size: 100% 460px;
-    background-repeat: no-repeat;
+@media (max-width: 1770px) {
+  .home-intro { --edge: 22vw; }
+  .home-intro::after, .home-intro::before {
+    height: 250px;
+    opacity: .52;
+    mask-image: linear-gradient(black, transparent);
   }
-  .home-intro::before, .home-intro::after {
-    height: 255px;
-    opacity: .65;
-    mask-image: radial-gradient(ellipse at top left, black, transparent 73%);
+  .home-intro::after {
+    transform: scaleX(-1);
   }
-  .home-intro::after { background-position: left top; }
 }
 
 .hero-home {
