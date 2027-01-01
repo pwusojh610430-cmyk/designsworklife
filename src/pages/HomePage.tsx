@@ -17,11 +17,61 @@ const newsTabs = [
 ] as const
 
 const homeArticles = newsArticles.filter(article => !article.hideFromHome)
+const picks: Record<string, string[]> = {
+  ai: [
+    'gemini-omni-continuity',
+    'chatgpt-sponsored-agent-store',
+    'claude-comedy-cut',
+    'amazon-agent-stock',
+    'google-ask-advisor-feed',
+    'shopify-chatgpt-ad-crop',
+    'alexa-shopping-product-fit',
+  ],
+  creative: [
+    'dr-pepper-fan-song-edit',
+    'lays-farm-two-commercials',
+    'claude-comedy-cut',
+    'gemini-omni-continuity',
+    'focus-timer-empty-screen',
+    'macbook-neo-studio-desk',
+    'shopify-chatgpt-ad-crop',
+  ],
+  marketing: [
+    'lays-farm-two-commercials',
+    'amazon-agent-stock',
+    'covey-skincare-reorder',
+    'dr-pepper-fan-song-edit',
+    'google-ask-advisor-feed',
+    'chatgpt-sponsored-agent-store',
+    'claude-comedy-cut',
+  ],
+  ecommerce: [
+    'covey-skincare-reorder',
+    'alexa-price-history-bundle',
+    'shopify-chatgpt-ad-crop',
+    'alexa-shopping-product-fit',
+    'google-ask-advisor-feed',
+    'amazon-agent-stock',
+    'chatgpt-sponsored-agent-store',
+  ],
+  technology: [
+    'focus-timer-empty-screen',
+    'macbook-neo-studio-desk',
+    'gemini-omni-continuity',
+    'google-ask-advisor-feed',
+    'alexa-price-history-bundle',
+    'chatgpt-sponsored-agent-store',
+    'amazon-agent-stock',
+  ],
+}
 
 function filterNews(tab: string) {
   if (tab === 'latest') return homeArticles
   const topic = tab === 'technology' ? 'tech' : tab
-  return homeArticles.filter(n => n.topics.includes(topic) || n.category.toLowerCase() === topic)
+  const matches = homeArticles.filter(n => n.topics.includes(topic) || n.category.toLowerCase() === topic)
+  const preferred = picks[tab] ?? []
+  const rank = (slug: string) => preferred.includes(slug) ? preferred.indexOf(slug) : preferred.length
+  return matches.sort((a, b) => rank(a.slug) - rank(b.slug))
 }
 
 const projectArt: Record<string, string> = {

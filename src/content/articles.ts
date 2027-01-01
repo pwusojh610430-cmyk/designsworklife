@@ -1,3 +1,4 @@
+import { januaryStories } from './januaryStories'
 import { moreNewsArticles } from './moreArticles'
 import { extraNewsArticles } from './extraArticles'
 import { expandedNewsArticles } from './expandedArticles'
@@ -38,6 +39,7 @@ export type NewsArticle = {
 
 
 const baseNewsArticles: NewsArticle[] = [
+  ...januaryStories,
   ...currentNewsArticles,
   {
     slug: 'kfc-hot-ranch-big-dip-ishowspeed-campaign',

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#ffb92e"/><stop offset="1" stop-color="#ed7433"/></linearGradient><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle r="1.5" fill="white" opacity=".25"/></pattern></defs>
+<rect width="640" height="360" fill="url(#bg)"/><g transform="translate(320 180) rotate(0)">
+<circle r="240" fill="#ed7433" opacity=".23"/><circle cx="221" cy="-109" r="140" fill="url(#dots)"/><circle cx="-226" cy="155" r="124" fill="#e7ed79" opacity=".48"/>
+<ellipse cy="134" rx="163" ry="16" fill="#100e32" opacity=".25"/><path d="M-180 35Q-60 -18 180 40" stroke="#e7ed79" stroke-width="14" fill="none" stroke-linecap="round"/><circle cy="-52" r="65" fill="#ffed99"/><path d="M-210 78Q-135 -6 210 30V155H-210Z" fill="#266654"/><path d="M0 27L-190 160" stroke="#d5e87c" stroke-width="14"/><path d="M0 27L-95 160" stroke="#d5e87c" stroke-width="14"/><path d="M0 27L0 160" stroke="#d5e87c" stroke-width="14"/><path d="M0 27L95 160" stroke="#d5e87c" stroke-width="14"/><path d="M0 27L190 160" stroke="#d5e87c" stroke-width="14"/></g></svg>

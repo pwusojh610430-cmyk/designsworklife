@@ -186,7 +186,11 @@ export function NewsTopicPage() {
   const showMatrix = filtered.length > 7 && recommendations.length === 7
   const categoryArticles = showMatrix
     ? [...recommendations, ...filtered.filter(article => !recommendations.includes(article))]
-    : filtered
+    : [...filtered]
+  if (topic === 'creative' && showMatrix) {
+    const guide = categoryArticles.findIndex(item => item.promotion?.brand === 'Elementor')
+    if (guide >= 7) categoryArticles.splice(11, 0, ...categoryArticles.splice(guide, 1))
+  }
   const lead = categoryArticles[0]
   if (!lead) return <main className="container"><h1>No stories in this topic yet</h1><Link to="/news">Browse all news</Link></main>
   const featured = showMatrix ? recommendations.slice(1) : []
