@@ -252,8 +252,8 @@ export function MembershipPage() {
   return (
     <>
       <PageHero
-        title="Get Pre-Vetted Leads Delivered To Your Agency"
-        subtitle="Receive up to 30 RFPs monthly for projects ranging from $10,000 to $250,000."
+        title="Agency Membership"
+        subtitle="Compare project access, directory visibility and personal support. Request a quote for the plan that fits your agency."
         crumbs={[
           { label: 'Home', to: '/' },
           { label: 'Marketplace' },
@@ -261,17 +261,19 @@ export function MembershipPage() {
         ]}
       />
       <section className="section">
-        <div className="container">
+        <div className="container membership-plans">
           <div className="pricing-grid">
             {[
               {
                 name: 'Basic',
-                price: '$200',
+                intro: 'For agencies that want to find and bid on new projects.',
+                icon: 'M3 7h18v13H3z M8 7V4h8v3 M3 11l9 3 9-3 M12 12v4',
                 features: ['Bid on exclusive Marketplace projects', 'Live feed of US Gov & Edu projects'],
               },
               {
                 name: 'Advanced',
-                price: '$300',
+                intro: 'For teams researching prospects and building directory visibility.',
+                icon: 'M3 3v18h18 M6 15l5-6 4 3 6-8 M15 4h6v6',
                 featured: true,
                 features: [
                   'Everything in Basic',
@@ -282,7 +284,8 @@ export function MembershipPage() {
               },
               {
                 name: 'Premium',
-                price: '$500',
+                intro: 'For agencies that want hands-on help finding the right leads.',
+                icon: 'M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z',
                 features: [
                   'Everything in Advanced',
                   'Dedicated Relationship Manager',
@@ -291,25 +294,26 @@ export function MembershipPage() {
               },
             ].map((tier) => (
               <div className={`price-card ${tier.featured ? 'featured' : ''}`} key={tier.name}>
-                <h3>{tier.name}</h3>
-                <div className="price">
-                  {tier.price}
-                  <span>/month</span>
-                </div>
-                <p className="meta">1 year minimum — secured upfront</p>
+                <h2>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d={tier.icon} /></svg>
+                  {tier.name}
+                </h2>
+                <p>{tier.intro}</p>
                 <ul className="checklist">
                   {tier.features.map((f) => (
                     <li key={f}>{f}</li>
                   ))}
                 </ul>
-                <Link className="btn btn-primary" to="/contact-us">
-                  GET STARTED NOW
+                <Link className={tier.featured ? 'btn btn-primary' : 'btn btn-outline'}
+                  to={`/contact-us?plan=${tier.name}`}>
+                  Request a {tier.name} quote →
+
                 </Link>
               </div>
             ))}
           </div>
           <p className="meta" style={{ marginTop: '1rem' }}>
-            * Top positions are subject to category availability.
+            All plans require a minimum one-year commitment, paid upfront. * Top positions depend on category availability.
           </p>
         </div>
       </section>

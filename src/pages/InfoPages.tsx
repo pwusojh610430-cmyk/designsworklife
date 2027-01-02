@@ -1,5 +1,5 @@
 import { SubmissionForm } from '../components/SubmissionForm'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { categories } from '../data'
 import { PageHero } from '../components/Layout'
 
@@ -134,6 +134,10 @@ export function MethodologyPage() {
 }
 
 export function ContactPage() {
+  const [params] = useSearchParams()
+  const requested = params.get('plan') ?? ''
+  const plan = ['Basic', 'Advanced', 'Premium'].includes(requested) ? requested : ''
+  const inquiry = plan ? plan + ' membership quote' : ''
   return (
     <>
       <PageHero
@@ -144,10 +148,11 @@ export function ContactPage() {
       <section className="section">
         <div className="container" style={{ maxWidth: 720 }}>
           <div className="card">
-            <SubmissionForm kind="contact" label="Send message">
+            <SubmissionForm key={plan} kind="contact" label="Send message">
               <label>
                   Inquiry Type*
-                  <select name="inquiry" required defaultValue="">
+                  <select name="inquiry" required defaultValue={inquiry}>
+                    {plan && <option>{inquiry}</option>}
                     <option value="" disabled>
                       Select
                     </option>

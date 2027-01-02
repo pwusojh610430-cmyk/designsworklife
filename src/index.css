@@ -4506,38 +4506,46 @@ textarea {
   gap: 1rem;
 }
 
+.membership-plans { max-width: 1180px; }
 .pricing-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.4rem;
 }
-
 .price-card {
+  display: flex;
+  flex-direction: column;
   border: 1px solid var(--line);
-  border-radius: 16px;
-  padding: 1.5rem;
+  border-radius: 18px;
+  padding: clamp(1.25rem, 2vw, 2rem);
   background: #fff;
 }
-
 .price-card.featured {
-  border-color: var(--purple);
-  box-shadow: var(--shadow);
+  border-color: #9880ff;
+  background: linear-gradient(#f2efff, white 70%);
+  box-shadow: 0 12px 32px #40269810;
 }
-
-.price-card h3 {
-  margin-bottom: 0.25rem;
+.price-card h2 { display: flex; align-items: center; gap: .85rem; font-size: 1.55rem; margin: 0; }
+.price-card svg {
+  width: 46px;
+  height: 46px;
+  padding: 11px;
+  border-radius: 13px;
+  background: #f1eeff;
+  stroke: var(--purple);
+  fill: none;
+  stroke-width: 1.7;
+  stroke-linejoin: round;
+  stroke-linecap: round;
 }
-
-.price {
-  font-size: 2rem;
-  font-family: var(--display);
-  color: var(--purple);
-  margin: 0.5rem 0 1rem;
-}
-
-.price span {
-  font-size: 0.95rem;
-  color: var(--muted);
+.price-card.featured svg { background: var(--purple); stroke: white; }
+.price-card p { color: #506080; margin: 1rem 0; line-height: 1.55; }
+.price-card .checklist { gap: .7rem; padding-top: 1.25rem; border-top: 1px solid var(--line); margin-bottom: 2rem; }
+.price-card .checklist li { display: flex; gap: .6rem; }
+.price-card .btn { margin-top: auto; white-space: normal; text-align: center; }
+@media (max-width: 960px) {
+  .membership-plans .pricing-grid { grid-template-columns: 1fr; max-width: 560px; margin: auto; }
+  .membership-plans .meta { max-width: 560px; margin-inline: auto; }
 }
 
 .checklist {
@@ -4818,7 +4826,6 @@ textarea {
   .agency-grid,
   .award-grid,
   .card-grid,
-  .pricing-grid,
   .portfolio-grid,
   .kv {
     grid-template-columns: 1fr 1fr;
@@ -4985,7 +4992,6 @@ textarea {
   .agency-grid,
   .award-grid,
   .card-grid,
-  .pricing-grid,
   .portfolio-grid,
   .kv,
   .form-row,
