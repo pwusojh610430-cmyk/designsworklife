@@ -426,6 +426,7 @@ export function Footer() {
             <h4>About DesignsWorkLife</h4>
             <Link to="/about-us">Team &amp; Story</Link>
             <Link to="/contact-us">Contact Us</Link>
+            <p className="footer-slogan">Find the people behind <span>the work you love.</span></p>
           </div>
         </div>
 
