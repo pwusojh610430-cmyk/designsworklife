@@ -1,75 +1,64 @@
 import { SubmissionForm } from '../components/SubmissionForm'
 import { Link } from 'react-router-dom'
-import { categories, team } from '../data'
+import { categories } from '../data'
 import { PageHero } from '../components/Layout'
+
+const teams = [
+  ['Editorial', 'We follow campaigns from the first idea to the finished ad and explain the choices behind them.', '/news', 'Read brand stories'],
+  ['Design Curation', 'We look closely at typography, layout and usability across websites, apps, packaging and print.', '/best-designs', 'Explore Best Designs'],
+  ['Agency Research', 'We compare portfolios, client reviews and service specialties to help brands build a shortlist.', '/agency', 'Browse the directory'],
+  ['Marketplace', 'We help brands turn an early idea into a project brief with a clear scope, budget and timeline.', '/marketplace', 'Visit the marketplace'],
+] as const
 
 export function AboutPage() {
   return (
     <>
       <PageHero
         title="Team & Story"
-        subtitle="A B2B marketplace helping brands discover agencies across software, design, and marketing."
+        subtitle="Meet the teams behind DesignsWorkLife."
         crumbs={[{ label: 'Home', to: '/' }, { label: 'Team & Story' }]}
       />
-      <section className="section">
-        <div className="container prose">
-          <h2>What is DesignsWorkLife?</h2>
-          <p>
-            DesignsWorkLife researches and ranks service providers so brands can discover, compare,
-            and shortlist the right agencies — covering digital marketing, web design, branding,
-            software, and tech.
-          </p>
-          <h2>Our story</h2>
-          <p>
-            DesignsWorkLife is building an independent discovery platform for creative and digital
-            services. We combine curated directory profiles, Marketplace matching, Best Designs
-            selections, and practical B2B analysis in one consistent research experience.
-          </p>
-          <h2>What we run</h2>
-          <ul>
-            <li>
-              <strong>Agency Directory</strong> — category rankings grounded in a transparent Base
-              Score methodology
-            </li>
-            <li>
-              <strong>Marketplace</strong> — free brand matching with vetted agency introductions
-            </li>
-            <li>
-              <strong>Best Designs</strong> — award showcases that elevate standout creative work
-            </li>
-            <li>
-              <strong>News</strong> — trends and insights for decision-makers growing brands
-            </li>
-          </ul>
-          <h2>Meet the team</h2>
-          <div className="card-grid">
-            {team.map((m) => (
-              <div className="card" key={m.name}>
-                <h3>{m.name}</h3>
-                <div className="meta">{m.role}</div>
+      <div className="container about-content">
+        <section className="about-story">
+          <div>
+            <span className="agency-index-kicker">Our story</span>
+            <h2>Who made that?</h2>
+            <p>Sometimes a project starts with a screenshot. A shop owner saves a checkout page that feels effortless. A founder brings a piece of packaging to a meeting. The next question is often the same. Who could do that for us?</p>
+            <p>We built DesignsWorkLife to connect those moments of inspiration with the search for a creative partner. Here you can study the work, compare agencies and write a brief while the idea is still fresh.</p>
+            <Link to="/methodology">How we rank agencies →</Link>
+          </div>
+          <img src={import.meta.env.BASE_URL + 'images/pixabay/teamwork-3213924_1280.jpg'} alt="A group working together around a table" />
+        </section>
+        <section className="about-teams">
+          <h2>How we work together</h2>
+          <div className="about-roles">
+            {teams.map(([title, description, path, link]) => (
+              <div key={path}>
+                <h3>{title}</h3>
+                <p>{description}</p>
+                <Link to={path}>{link} →</Link>
               </div>
             ))}
           </div>
-          <h2>Want to work here?</h2>
-          <p>
-            For career inquiries, visit{' '}
-            <Link to="/contact-us">Contact Us</Link>.
-          </p>
-          <h2>Verified agencies by service</h2>
-          {categories.map((g) => (
-            <div key={g.name} style={{ marginBottom: '1rem' }}>
-              <h3>{g.name}</h3>
+        </section>
+        <div className="about-contact">
+          <h2>Interested in working with us?</h2>
+          <Link className="btn btn-primary" to="/contact-us">Contact Us →</Link>
+        </div>
+        <section className="about-services">
+          <h2>Browse agencies by service</h2>
+          {categories.map(group => (
+            <details key={group.name}>
+              <summary>{group.name}</summary>
               <div className="chip-row">
-                {g.items.map((i) => (
-                  <Link className="chip" key={i.slug} to={`/agency/${i.slug}`}>
-                    {i.label}
-                  </Link>
+                {group.items.map(item => (
+                  <Link className="chip" key={item.slug} to={`/agency/${item.slug}`}>{item.label}</Link>
                 ))}
               </div>
-            </div>
+            </details>
           ))}
-        </div>
-      </section>
+        </section>
+      </div>
     </>
   )
 }

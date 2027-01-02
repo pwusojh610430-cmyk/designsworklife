@@ -642,18 +642,6 @@ export const jury = [
   { name: 'Kitty Lai', location: 'United Kingdom' },
 ]
 
-export const team = [
-  { name: 'Avery Lang', role: 'General Manager' },
-  { name: 'Mariana Delgado', role: 'Marketing Director' },
-  { name: 'Nikola Djuric', role: 'Marketing & Sales Director, Brand Stories' },
-  { name: 'Lana Beciragic', role: 'Director of Global Operations' },
-  { name: 'Andrija Savic', role: 'Director of Client Relationships' },
-  { name: 'Sergio Oliviera', role: 'Director of Development' },
-  { name: 'Karen Sosoban', role: 'Content Director' },
-  { name: 'Robin Fishley', role: 'SEO Director' },
-  { name: 'Mirjana Stevuljevic', role: 'Head of Marketplace' },
-]
-
 export const newsTopics = [
   { label: 'Branding News', slug: 'branding' },
   { label: 'Advertising News', slug: 'advertising' },
